@@ -1,0 +1,248 @@
+{
+  "date": "2026-11-29",
+  "title": "Builder Signals · 2026-11-29",
+  "generatedAt": "2026-11-28T23:00:18.352Z",
+  "feedGeneratedAt": "2026-11-28T06:27:35.385Z",
+  "summary": "Follow Builders 今日捕捉到 22 条 X 动态、1 集播客、0 篇博客；本站精选 7 条高信号内容。",
+  "stats": {
+    "xBuilders": 10,
+    "totalTweets": 22,
+    "selectedXTweets": 6,
+    "podcastEpisodes": 1,
+    "blogPosts": 0,
+    "selectedItems": 7
+  },
+  "featured": [
+    {
+      "id": "digest-x-0-QWFyb24gTG",
+      "kind": "x",
+      "source": "X",
+      "sourceName": "Aaron Levie",
+      "handle": "levie",
+      "title": "Aaron Levie · Box CEO",
+      "summaryEn": "Box CEO Aaron Levie summed up AI diffusion in a nutshell: most people will get stuck on the use-cases that first wowed them, and many organizations will settle for \"satisfying\" AI gains long before reaching background agents or agent swarms that tackle complex, ambiguous problems. The blocker is implementation complexity — systems work, data pipelines, MCPs and security — and even after that, workflows must be redesigned end to end. That creates a big edge for organizations that figure it out early, and a massive…",
+      "insightZh": "Box CEO Aaron Levie 把 AI 扩散的难点讲得很透：多数人会停留在最初让他们惊艳的那几个用例上，缺乏动力去探索下一层生产力；很多组织也会因为对现有 AI 收益“满意”而止步，远没走到能在后台干活的 agent 或能处理复杂模糊问题的 agent 集群。他认为症结在于架构实施的技术复杂度——系统工程、数据管道、MCP、安全都要打通，打通之后还得整体重构流程才能吃到 agent 的全部红利。因此谁先搞明白谁就有巨大机会，同时服务商和 FDE（前置部署工程师）的市场空间也会非常大，因为大多数公司没法靠自己完成。",
+      "tags": [
+        "Agent",
+        "Infrastructure"
+      ],
+      "url": "https://x.com/levie/status/2126389098227376238",
+      "publishedAt": "2026-11-27T18:54:02.000Z",
+      "metrics": {
+        "likes": 232,
+        "retweets": 16,
+        "replies": 92,
+        "score": 480
+      }
+    },
+    {
+      "id": "digest-x-1-UnlvIEx1IM",
+      "kind": "x",
+      "source": "X",
+      "sourceName": "Ryo Lu",
+      "handle": "ryolu_",
+      "title": "Ryo Lu · Cursor 设计负责人，前 Notion / Stripe",
+      "summaryEn": "Ryo Lu, designer of Cursor, Notion and Stripe, posted a long essay, \"the race is not inevitable.\" Last year the models weren't good enough so he drove every detail; now roles have flipped and we just describe and watch things come back finished. Big labs race toward recursive self-improvement, justified by \"someone else might get there first,\" \"the company must survive,\" and \"too much money is committed\" — calling it inevitable so nobody has to answer for it. Yet a race is made of decisions: someone approves the b…",
+      "insightZh": "曾设计 Cursor、Notion、Stripe 的 Ryo Lu 发了一篇长文《the race is not inevitable》。他说去年模型还不够好，他得亲自把控每个细节；如今角色反转，人只是描述需求、看着成品回来。大实验室在竞相冲向递归自我改进，而“别人可能先到、公司要活下去、钱已经投进去了”成了加速的理由，于是大家把它叫作“不可避免”，也就没人需要为此负责。但竞赛是由一个个决策组成的：有人批预算，有人决定让下一个模型帮着造再下一个。他引用《庄子》“大知闲闲，小知閒閒”、无用之木、庖丁解牛遇到难处时放慢速度，说自己搬到台北放慢生活；他希望我们造出来的东西始终对那些要与之共存、却永远不在会议室里的人负责——“茶馆通宵营业”。",
+      "tags": [
+        "Product",
+        "Research"
+      ],
+      "url": "https://x.com/ryolu_/status/2126382660780167304",
+      "publishedAt": "2026-11-27T18:28:27.000Z",
+      "metrics": {
+        "likes": 1744,
+        "retweets": 188,
+        "replies": 90,
+        "score": 2676
+      }
+    },
+    {
+      "id": "digest-podcast-0-TGF0ZW50IF",
+      "kind": "podcast",
+      "source": "Podcast",
+      "sourceName": "Latent Space",
+      "title": "Inside the AI Training Data Market — Gabe Greenberg, G2i",
+      "summaryEn": "The AI training-data market has shifted from high-volume gig labeling chasing correctness to staff-level engineers, taste and partnership-style iteration — post-training is getting thicker and data's share of compute budgets is rising. Gabe Greenberg, CEO of G2i, spoke with swyx at AIE Code. G2i supplies human data and computer-use infrastructure to frontier labs across coding and computer use, expanding into 3D models, STEM and mechanical engineering. Revenue went from $15M last year to about $100M this year, with no VC and profitable, selling to roughly five or six frontier labs. Only one lab has a truly mature in-house human-data operation. Projects in 2023–24 used ~6,000 mid-level gig engineers; now it's staff-level engineers doing complex, taste-driven dataset work. He noted SWE-bench originally had bad instructions and was essentially an undergrad project. For RL environments, tas…",
+      "insightZh": "AI 训练数据市场正从“堆人头、求正确率”转向“资深工程师 + 品味 + 伙伴式迭代”，后训练越来越厚，数据在算力预算中的占比正在上升。 G2i CEO Gabe Greenberg 在 AIE Code 现场接受 swyx 访谈。G2i 为前沿实验室提供人类数据与 computer use 基础设施，覆盖编码、computer use，并扩展到 3D 模型、STEM、机械工程。公司去年收入 1500 万美元，今年约 1 亿美元，无 VC、盈利，客户基本就是五六家前沿实验室。他透露只有一家实验室拥有非常成熟的内部人类数据运营体系。2023–24 年的项目动辄 6000 名中级工程师、偏零工；如今需要的是 staff 级工程师，做复杂数据集和带“品味”的工作。他还说 SWE-bench 起初的指令漏洞很多，本质上是个本科生项目。构建 RL 环境的关键是把任务难度设在“模型当前能力往上几步”：太难就成了 eval，太简单则毫无价值。 买方侧和企业完全相反：没有竞争性 RFP，研究员可以 60 秒内花掉 1000 万美元；而财富 100 强的采购动辄 6–12 个月以上，这也是“AI 转型”其实没真正发生的原因。实验室现在要的是伙伴、gap 分析、行为与品味，质量远比 20% 的价格折扣重要。安全是最大风险（供应链、朝鲜人员混入、指令泄露、同一人同时为竞争对手做项目）。定价按 AHT（平均处理时长），staff 工程师时薪约 250 美元。现成数据（off-the-shelf）可多家售卖、价格更低，是主流模式，但定制化独家数据正在增加。swyx 估计数据开支占算力预算的比例正从 2–3% 升到 4–6%。实验室不自建数据团队，主要是因为管理成千上万外包人员带来的法律、IP 与复杂度负担。 对明年的预测：机器人、3D 世界模型、CAD/机械工程、芯片设计等“非软件类工程”是热点，法律、金融和 computer use 仍有大量空间；跨 Slack、邮件、GitHub、Linear 的连贯企业数据（规模需数 TB、10 人以上）很受欢迎；会出现更多 neolab 和垂直 har…",
+      "tags": [
+        "Agent",
+        "Coding",
+        "Product",
+        "Eval"
+      ],
+      "url": "https://www.youtube.com/@LatentSpacePod",
+      "publishedAt": "2026-11-27T22:19:18.000Z",
+      "handle": ""
+    }
+  ],
+  "sections": [
+    {
+      "key": "x",
+      "label": "X Signals",
+      "description": "来自 builders / founders / researchers 的实时短信号。",
+      "items": [
+        {
+          "id": "digest-x-0-QWFyb24gTG",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Aaron Levie",
+          "handle": "levie",
+          "title": "Aaron Levie · Box CEO",
+          "summaryEn": "Box CEO Aaron Levie summed up AI diffusion in a nutshell: most people will get stuck on the use-cases that first wowed them, and many organizations will settle for \"satisfying\" AI gains long before reaching background agents or agent swarms that tackle complex, ambiguous problems. The blocker is implementation complexity — systems work, data pipelines, MCPs and security — and even after that, workflows must be redesigned end to end. That creates a big edge for organizations that figure it out early, and a massive…",
+          "insightZh": "Box CEO Aaron Levie 把 AI 扩散的难点讲得很透：多数人会停留在最初让他们惊艳的那几个用例上，缺乏动力去探索下一层生产力；很多组织也会因为对现有 AI 收益“满意”而止步，远没走到能在后台干活的 agent 或能处理复杂模糊问题的 agent 集群。他认为症结在于架构实施的技术复杂度——系统工程、数据管道、MCP、安全都要打通，打通之后还得整体重构流程才能吃到 agent 的全部红利。因此谁先搞明白谁就有巨大机会，同时服务商和 FDE（前置部署工程师）的市场空间也会非常大，因为大多数公司没法靠自己完成。",
+          "tags": [
+            "Agent",
+            "Infrastructure"
+          ],
+          "url": "https://x.com/levie/status/2126389098227376238",
+          "publishedAt": "2026-11-27T18:54:02.000Z",
+          "metrics": {
+            "likes": 232,
+            "retweets": 16,
+            "replies": 92,
+            "score": 480
+          }
+        },
+        {
+          "id": "digest-x-1-UnlvIEx1IM",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Ryo Lu",
+          "handle": "ryolu_",
+          "title": "Ryo Lu · Cursor 设计负责人，前 Notion / Stripe",
+          "summaryEn": "Ryo Lu, designer of Cursor, Notion and Stripe, posted a long essay, \"the race is not inevitable.\" Last year the models weren't good enough so he drove every detail; now roles have flipped and we just describe and watch things come back finished. Big labs race toward recursive self-improvement, justified by \"someone else might get there first,\" \"the company must survive,\" and \"too much money is committed\" — calling it inevitable so nobody has to answer for it. Yet a race is made of decisions: someone approves the b…",
+          "insightZh": "曾设计 Cursor、Notion、Stripe 的 Ryo Lu 发了一篇长文《the race is not inevitable》。他说去年模型还不够好，他得亲自把控每个细节；如今角色反转，人只是描述需求、看着成品回来。大实验室在竞相冲向递归自我改进，而“别人可能先到、公司要活下去、钱已经投进去了”成了加速的理由，于是大家把它叫作“不可避免”，也就没人需要为此负责。但竞赛是由一个个决策组成的：有人批预算，有人决定让下一个模型帮着造再下一个。他引用《庄子》“大知闲闲，小知閒閒”、无用之木、庖丁解牛遇到难处时放慢速度，说自己搬到台北放慢生活；他希望我们造出来的东西始终对那些要与之共存、却永远不在会议室里的人负责——“茶馆通宵营业”。",
+          "tags": [
+            "Product",
+            "Research"
+          ],
+          "url": "https://x.com/ryolu_/status/2126382660780167304",
+          "publishedAt": "2026-11-27T18:28:27.000Z",
+          "metrics": {
+            "likes": 1744,
+            "retweets": 188,
+            "replies": 90,
+            "score": 2676
+          }
+        },
+        {
+          "id": "digest-x-2-TmlrdW5qIE",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Nikunj Kothari",
+          "handle": "nikunj",
+          "title": "Nikunj Kothari · FPV Ventures 合伙人",
+          "summaryEn": "FPV Ventures partner Nikunj Kothari called out what he sees as Silicon Valley's unspoken tragedy: startups whose core business isn't compute are reselling compute and booking it as revenue. In the race to show \"annualized run rate\" growth, revenue definitions keep getting more creative — first low-margin GMV-like revenue, then negative-gross-margin inference, now straight compute resale, all lumped into a tidy \"ARR.\" Naive investors will lap it up to get deals through IC and celebrate markups, but \"zero shot this…",
+          "insightZh": "FPV Ventures 合伙人 Nikunj Kothari 点名硅谷一个“没人愿意谈的悲剧”：一些主营业务并不是卖算力的初创公司，正在把直接转售算力的收入算进营收——不是推理服务，就是把算力卖给别家。在人人都要展示高 ARR 增长的时代，“收入”的口径越来越有创意：先是低毛利的类 GMV 收入，再是负毛利的推理收入，现在干脆转售算力，全部打包成一个漂亮的 ARR。天真的投资人会照单全收，因为这能帮他们过投委会、种子轮投资人也能庆祝估值上调，但他断言这“零概率有好结局”。他还补充说，如果自己是报道热门公司营收数据的记者，这会是头号要问的问题。",
+          "tags": [
+            "Startup"
+          ],
+          "url": "https://x.com/nikunj/status/2126326428522442812",
+          "publishedAt": "2026-11-27T14:45:00.000Z",
+          "metrics": {
+            "likes": 711,
+            "retweets": 50,
+            "replies": 73,
+            "score": 1057
+          }
+        },
+        {
+          "id": "digest-x-3-VGhhcmlxIM",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Thariq",
+          "handle": "trq212",
+          "title": "Thariq · OpenAI，前 Anthropic Claude Code",
+          "summaryEn": "Thariq, now at OpenAI and formerly on Claude Code at Anthropic, argued models should be scored like an RPG stat sheet rather than a leaderboard. Asking both Claude and Codex to generate images for his tweet, he found Claude's looked better and thought more about the problem (+creativity, +endurance), while Codex stuck closer to the spirit of what he wanted (+wisdom, +alignment). He framed it as a call for evals along these dimensions.",
+          "insightZh": "刚从 Anthropic Claude Code 团队去到 OpenAI 的 Thariq 提出：模型评分应该更像 RPG 角色属性表，而不是排行榜。他举例让 Claude 和 Codex 为同一条推文生成配图：Claude 的图更好看、对问题想得更多（创造力、耐力加分），而 Codex 更贴近他想要的本意（智慧、对齐加分）。他同时呼吁大家做这类多维度的 eval。",
+          "tags": [
+            "Claude",
+            "OpenAI",
+            "Coding",
+            "Eval"
+          ],
+          "url": "https://x.com/trq212/status/2126386932989210714",
+          "publishedAt": "2026-11-27T18:45:25.000Z",
+          "metrics": {
+            "likes": 4791,
+            "retweets": 196,
+            "replies": 254,
+            "score": 6083
+          }
+        },
+        {
+          "id": "digest-x-4-TWF0dCBUdX",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Matt Turck",
+          "handle": "mattturck",
+          "title": "Matt Turck · FirstMark Capital 合伙人、MAD Podcast 主持人",
+          "summaryEn": "FirstMark VC Matt Turck used Thanksgiving to explain why agents will accelerate the economy: without agents it's food coma, Netflix, a bit of work, too tired; with agents it's all that plus emailing electricians for an overdue home project, Black Friday shopping, and more. Multiply that by millions of people and the economic impact is gigantic.",
+          "insightZh": "FirstMark 投资人 Matt Turck 用感恩节举了个例子说明 agent 为什么会加速经济：没有 agent 时，大家吃撑、看 Netflix、干点活、累了；有了 agent，除了这些，还能顺手给一堆电工发邮件推进拖了很久的家装项目、搞定黑五购物等等。把这乘以几百万人，经济影响非常可观。",
+          "tags": [
+            "Agent"
+          ],
+          "url": "https://x.com/mattturck/status/2126477464947892367",
+          "publishedAt": "2026-11-28T00:45:10.000Z",
+          "metrics": {
+            "likes": 35,
+            "retweets": 3,
+            "replies": 15,
+            "score": 77
+          }
+        },
+        {
+          "id": "digest-x-5-RGFuIFNoaX",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Dan Shipper",
+          "handle": "danshipper",
+          "title": "Dan Shipper · Every CEO",
+          "summaryEn": "Every CEO Dan Shipper wrote about the exponential AI-capability graphs many view with awe and foreboding: they are an effective way to measure AI capabilities in a lab, but nonsense when used to predict the future of human work.",
+          "insightZh": "Every CEO Dan Shipper 写了一篇文章，讨论那些呈指数增长的 AI 能力曲线图：他认为这些图在实验室里衡量 AI 能力是有效的，但用来预测人类工作的未来则是“胡扯”。",
+          "tags": [],
+          "url": "https://x.com/danshipper/status/2126397711033438535",
+          "publishedAt": "2026-11-27T19:28:15.000Z",
+          "metrics": {
+            "likes": 114,
+            "retweets": 15,
+            "replies": 34,
+            "score": 242
+          }
+        }
+      ]
+    },
+    {
+      "key": "podcast",
+      "label": "Podcasts",
+      "description": "长访谈与播客，适合判断技术路线和战略假设。",
+      "items": [
+        {
+          "id": "digest-podcast-0-TGF0ZW50IF",
+          "kind": "podcast",
+          "source": "Podcast",
+          "sourceName": "Latent Space",
+          "title": "Inside the AI Training Data Market — Gabe Greenberg, G2i",
+          "summaryEn": "The AI training-data market has shifted from high-volume gig labeling chasing correctness to staff-level engineers, taste and partnership-style iteration — post-training is getting thicker and data's share of compute budgets is rising. Gabe Greenberg, CEO of G2i, spoke with swyx at AIE Code. G2i supplies human data and computer-use infrastructure to frontier labs across coding and computer use, expanding into 3D models, STEM and mechanical engineering. Revenue went from $15M last year to about $100M this year, with no VC and profitable, selling to roughly five or six frontier labs. Only one lab has a truly mature in-house human-data operation. Projects in 2023–24 used ~6,000 mid-level gig engineers; now it's staff-level engineers doing complex, taste-driven dataset work. He noted SWE-bench originally had bad instructions and was essentially an undergrad project. For RL environments, tas…",
+          "insightZh": "AI 训练数据市场正从“堆人头、求正确率”转向“资深工程师 + 品味 + 伙伴式迭代”，后训练越来越厚，数据在算力预算中的占比正在上升。 G2i CEO Gabe Greenberg 在 AIE Code 现场接受 swyx 访谈。G2i 为前沿实验室提供人类数据与 computer use 基础设施，覆盖编码、computer use，并扩展到 3D 模型、STEM、机械工程。公司去年收入 1500 万美元，今年约 1 亿美元，无 VC、盈利，客户基本就是五六家前沿实验室。他透露只有一家实验室拥有非常成熟的内部人类数据运营体系。2023–24 年的项目动辄 6000 名中级工程师、偏零工；如今需要的是 staff 级工程师，做复杂数据集和带“品味”的工作。他还说 SWE-bench 起初的指令漏洞很多，本质上是个本科生项目。构建 RL 环境的关键是把任务难度设在“模型当前能力往上几步”：太难就成了 eval，太简单则毫无价值。 买方侧和企业完全相反：没有竞争性 RFP，研究员可以 60 秒内花掉 1000 万美元；而财富 100 强的采购动辄 6–12 个月以上，这也是“AI 转型”其实没真正发生的原因。实验室现在要的是伙伴、gap 分析、行为与品味，质量远比 20% 的价格折扣重要。安全是最大风险（供应链、朝鲜人员混入、指令泄露、同一人同时为竞争对手做项目）。定价按 AHT（平均处理时长），staff 工程师时薪约 250 美元。现成数据（off-the-shelf）可多家售卖、价格更低，是主流模式，但定制化独家数据正在增加。swyx 估计数据开支占算力预算的比例正从 2–3% 升到 4–6%。实验室不自建数据团队，主要是因为管理成千上万外包人员带来的法律、IP 与复杂度负担。 对明年的预测：机器人、3D 世界模型、CAD/机械工程、芯片设计等“非软件类工程”是热点，法律、金融和 computer use 仍有大量空间；跨 Slack、邮件、GitHub、Linear 的连贯企业数据（规模需数 TB、10 人以上）很受欢迎；会出现更多 neolab 和垂直 har…",
+          "tags": [
+            "Agent",
+            "Coding",
+            "Product",
+            "Eval"
+          ],
+          "url": "https://www.youtube.com/@LatentSpacePod",
+          "publishedAt": "2026-11-27T22:19:18.000Z",
+          "handle": ""
+        }
+      ]
+    },
+    {
+      "key": "blog",
+      "label": "Blogs",
+      "description": "工程博客与长文，关注能力边界、复盘和落地经验。",
+      "items": []
+    }
+  ]
+}

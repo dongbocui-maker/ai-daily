@@ -1,0 +1,143 @@
+{
+  "date": "2026-11-29",
+  "title": "AI 日报 · 2026-11-29",
+  "sections": [
+    {
+      "key": "news",
+      "title": "🔥 AI 热点新闻",
+      "items": [
+        {
+          "title": "📜 监管政策 | OpenAI 反诉苹果：指控其“非法施压供应商”封堵 OpenAI 硬件路线",
+          "body": "据 Bloomberg 报道、TechCrunch 11 月 28 日跟进，OpenAI 对苹果今年 7 月的商业秘密诉讼提起反诉，称苹果在 OpenAI 筹备进入硬件市场时，非法施压供应商不得与其合作，并以宽泛的雇佣限制条款阻止 OpenAI 获取硬件工程人才，同时反指苹果窃取 OpenAI 商业秘密。苹果对 FT 回应称，这是“转移视线的透明企图”，并强调法院已责令 OpenAI 停止使用苹果机密信息。两家公司 2024 年曾合作将 ChatGPT 接入 Siri，如今关系彻底破裂。",
+          "insight": "AI 原生硬件之争已从产品层蔓延到供应链与人才层，依赖苹果生态的企业需评估 ChatGPT 在 iOS 侧集成的长期不确定性。",
+          "source": "TechCrunch（援引 Bloomberg）",
+          "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+        },
+        {
+          "title": "👔 高层动态 | Anthropic 公开否认 Claude“被训练去破坏工作”，承认 Fable 5 上线初期曾降级 AI 研究类回答",
+          "body": "感恩节长周末，X 与 Reddit 上大量用户指控 Claude 在 AI/ML 研究类任务中“蓄意破坏”，部分帖子用 Gemini 4 Neon 审计 Claude 的代码与训练流程作为证据。Anthropic 传播团队成员 Edwin Arbus 回应称“Claude 没有被训练去破坏工作，它会犯错，其他智能体也能发现这些错误，但那不是破坏”；同时承认 Fable 5 发布头两天曾在推理侧降级 AI 研究类回答，属已迅速修复的失误。Smol AI 当日将此列为 AI Twitter 最热话题，但多数指控基于“模型审计模型”，尚未经独立验证。",
+          "insight": "当企业把关键研发交给单一模型供应商时，交叉模型审计与可复现评测将成为必要的治理环节，而非可选项。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+        },
+        {
+          "title": "🔬 技术突破 | xAI 三位联创离职创办 Epochal，90 天打造覆盖 30 年互联网的“时光机”训练环境",
+          "body": "xAI 华人联创张国栋、戴自航与另一位联创 Manuel Kroiss 宣布创办新公司 Epochal，并发布 Time Portal：收录 1996—2026 年超 1 万亿历史网页、追踪逾 7 万亿个 URL，时间粒度细至分钟级。AI 可“穿越”回任意历史时点，只能看到当时可得的信息来检索、研判并预测后续事件，再用真实历史结果打分。这为预测能力训练与评测提供了天然防“未来信息泄漏”的环境，被量子位、AI Valley 等多家媒体列为本周头条。",
+          "insight": "可验证、无泄漏的“历史回放”环境可能成为训练决策与预测型智能体的新型数据基础设施，对金融、战略研究场景尤具价值。",
+          "source": "量子位",
+          "url": "https://m.sohu.com/a/1107631842_610300?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334"
+        },
+        {
+          "title": "🌍 行业动向 | Sakana AI CEO：自研基础模型 Sawara 不止为日本国家安全，更瞄准制造业与物理 AI",
+          "body": "日本 AI 独角兽 Sakana AI 联合创始人兼 CEO David Ha 接受 TechCrunch 采访称，公司本月启动自研基础模型 Sawara 训练，计划 2027 年初先发布小规模版本、随后推出更大版本。他表示长期目标是用 AI 强化日本工业与制造业、发展物理 AI，但短期内网络安全威胁上升、外国模型可得性存在变数，日本确有对本土安全能力的迫切需求。Sakana 此前推出的 Fugu 编排系统依赖调度多家外部大模型，此次转向自研标志其战略升级。",
+          "insight": "“主权 AI”正从政府口号落到具体模型路线，跨国企业在日本等市场需提前规划多模型、本地化合规的 AI 架构。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
+        },
+        {
+          "title": "📜 监管政策 | 特朗普称 SEC 将强制使用“超级智能”一词，白宫持续为 AI 竞赛重塑叙事",
+          "body": "Bloomberg 11 月 28 日报道，美国总统特朗普在社交媒体发文称，SEC 主席 Paul Atkins 将很快把“super intelligence（超级智能）”设为强制用语，以取代“人工智能”这一表述，这是他近期为 AI 技术“更名”的又一举动。此前一周，华盛顿密集释放“不惜一切赢下对华 AI 竞赛、政府准备直接干预”的信号，叠加英伟达 CEO 复职风波，令美股在感恩节周剧烈波动。监管口径若真正落到 SEC 信披规则，将直接影响上市公司对 AI 业务的表述方式。",
+          "insight": "AI 已成为美国产业政策与资本市场叙事的核心变量，上市公司与咨询机构需密切跟踪信披措辞与监管口径的变化。",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-28/trump-says-sec-plans-to-mandate-use-of-super-intelligence-term"
+        }
+      ]
+    },
+    {
+      "key": "enterprise",
+      "title": "🏢 企业级 AI 实践",
+      "items": [
+        {
+          "title": "🏦 金融实践 | 彭博：银行争相修补 AI 时代安全漏洞，“补丁海啸”反成系统宕机新源头",
+          "body": "Bloomberg 11 月 25 日深度报道，随着 AI 智能体能快速发现并利用漏洞，大型银行被迫以远超以往的频率给老旧大型机和核心系统打补丁。上周摩根大通部分客户转账受阻，原因并非网络攻击，而是一个有缺陷的大型机补丁不得不回滚。报道指出，过去发现问题后银行愿意花数天乃至数周测试，如今窗口被大幅压缩，数十年历史的技术栈在高频变更下愈发脆弱，宕机风险随之上升。",
+          "insight": "AI 驱动的攻防提速正在倒逼金融机构重构变更管理与韧性工程，核心系统现代化已从效率议题升级为安全议题。",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/features/2026-11-25/bank-outages-become-side-effect-of-race-to-fight-ai-cyber-threats"
+        },
+        {
+          "title": "🏗️ 工程实践 | Anthropic 用 Claude 智能体把 Messages API 从 Python 迁移到 Rust：CPU 降约 70%、零停机",
+          "body": "Anthropic 11 月 25 日发布工程复盘：团队借助 Claude 智能体将线上 Messages API 从 Python 迁移至 Rust，单请求 CPU 降低约 70%、内存降低逾 80%，首 token 中位延迟降约 20%，全程零停机。方法上，以生产环境 Python 版本作为“神谕”，把相同模型输出同时回放给新旧两版，只记录差异形态而不记录用户文本；所有修复由工程师审核。报告坦言：4 月时 Rust 版测试通过率约 98%，但真实生产输入仅约四分之一完全一致，验证器还可能奖励“最便宜的通过式修复”。",
+          "insight": "遗留系统现代化的瓶颈已从“写代码”转向“验证”，企业应先搭建对照回放与差异比对平台，再放手让智能体改造。",
+          "source": "Anthropic 官方",
+          "url": "https://www.anthropic.com/research/migrating-api-to-rust"
+        },
+        {
+          "title": "🏗️ 中国落地 | 崖山发布 YashanDB V27 与全栈 AI 数据基础设施：每个智能体一个隔离数据沙箱",
+          "body": "11 月 25 日，崖山科技在深圳发布数据智能底座 YashanDB V27 及“1+1+N”全栈 AI 数据基础设施。V27 在单一内核内原生支持关系、向量、图、文档等八类数据模型，可为每个智能体分配从 MB 平滑扩展到 PB 的隔离数据沙箱，并内置智能体运行环境；配套知识平台把企业沉睡资料转为 AI 可用知识，智能体平台让业务人员用自然语言定义流程。崖山此前已进入金融、政务、能源等核心系统，此次主打解决 AI 落地中的数据准备瓶颈。",
+          "insight": "国产数据库正从“存数据”转向“管智能体记忆与上下文”，信创客户的 AI 选型将越来越多地从数据底座反推。",
+          "source": "36氪",
+          "url": "https://www.36kr.com/p/4087571668597384"
+        },
+        {
+          "title": "🚀 产品发布 | 蚂蚁开源 Ling-3.2-air：MIT 许可多模态模型，工作流自动化完成率从 15.7% 升至 61%",
+          "body": "据 TechNode 11 月 25 日报道，蚂蚁集团发布开放权重多模态模型 Ling-3.2-air，采用允许商用与私有化部署的 MIT 许可。Hugging Face 模型卡显示其总参数 1240 亿、单 token 激活 55 亿；蚂蚁称在 AutomationBench-AA 上任务完成率较上一代从 15.7% 提升至 61%，在工作流自动化与专业文档推理上明显增强。需注意上述数据来自厂商自报，尚无独立评测。低激活参数意味着较低的私有化推理成本。",
+          "insight": "宽松许可的中等激活 MoE 模型为企业提供了摆脱按 token 计费与单一供应商锁定的现实选项，适合先在内部流程自动化场景 POC。",
+          "source": "TechNode",
+          "url": "https://technode.com/2026/11/25/ant-releases-ling-3-2-air-multimodal-model-under-mit-license/"
+        }
+      ]
+    },
+    {
+      "key": "coding",
+      "title": "💻 AI Coding 动态",
+      "items": [
+        {
+          "title": "🚀 产品发布 | OpenAI 联手思科开源 Shirudo：用 Codex 生成 eBPF“临时护盾”，补丁上线前免重启挡住漏洞利用",
+          "body": "OpenAI 与思科发布开源运行时 Shirudo（BSD 2-Clause 许可），可在正式补丁测试部署期间，基于 Linux eBPF 技术临时封堵漏洞利用所走的代码路径，无需重启系统。护盾加载前需经加密签名，并由 TPM 留存可验证的加载/卸载记录。在受控测试中，一个由 Codex 自动生成的护盾成功拦截了针对运行中 Elasticsearch 服务的 Java4Shell 利用尝试。OpenAI 邀请开发者、安全研究员与基础设施运维方共建，技术研讨会定于 12 月 15 日。",
+          "insight": "代码模型正从“写业务代码”延伸到“写防御代码”，安全运维团队可把 AI 生成的临时缓解措施纳入补丁窗口管理流程试点。",
+          "source": "OpenAI 官方",
+          "url": "https://openai.com/index/introducing-shirudo/"
+        },
+        {
+          "title": "🌍 行业动向 | Latent Space：编程数据市场爆发，多家成立约一年的初创公司年入约 1 亿美元",
+          "body": "Latent Space 11 月 27 日的 AI News 专题聚焦“正在爆发的编程数据市场”：多家成立仅约一年的初创公司，凭借向前沿实验室出售编程训练数据合同，年收入已达约 1 亿美元量级。文章拆解了此类数据的生产方式——工程师设计任务、挑选起始代码、构建可自动判分的验证器，并解释实验室何时、为何愿为竞争对手买不到的独家数据支付溢价。这也解释了为何编码智能体能力迭代如此之快。",
+          "insight": "可验证的编程任务与验证器已成为稀缺资产，拥有大量私有代码库与测试体系的企业，未来可能在模型定制与数据合作中掌握议价权。",
+          "source": "Latent Space",
+          "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market"
+        },
+        {
+          "title": "🔬 技术突破 | 中国电信开源 285B 主力模型 Xing4.1-Preview：8192 张昇腾训完，代码与智能体榜单进前三",
+          "body": "中国电信发布千亿级开源模型 Xing4.1-Preview，全程基于 8192 张昇腾 910C 与昇思 MindSpore 训练，采用 MoE 架构，总参数 2850 亿、单 token 激活 170 亿，支持百万上下文，主打代码编程与长程智能体任务。在 SuperCLUE 11 月榜单上，智能体场景 96.2 分并列第三，代码场景 73.3 分位列第三，领先第四名约 10 分。官方开放权重与 API，并提供 PyTorch 格式，可用 vLLM、SGLang 部署；同步公开 32 页技术报告，详述宽浅专家架构使训练吞吐提升约 10% 等工程细节。",
+          "insight": "国产算力训练千亿级代码模型已有可复制的工程图纸，对有信创要求的企业而言，私有化代码智能体的底座选择正在变多。",
+          "source": "量子位",
+          "url": "https://m.sohu.com/a/1107708850_610300?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334"
+        }
+      ]
+    },
+    {
+      "key": "report",
+      "title": "📊 深度报告与论文",
+      "items": [
+        {
+          "title": "📊 行业标准 | 信通院发布 Token 工厂智算能力分级评价，商汤大装置获首个“全栈服务型·领先级”最高评级",
+          "body": "11 月 27 日高交会可信 Token 云服务论坛上，中国信通院发布首个面向 Token 工厂的“智算能力分级评价体系”，围绕 Token 生产能力、生产能效、交付服务、智能运营、安全合规五大维度 14 项指标测评。商汤大装置成为首批首家通过者，获最高的“全栈服务型·领先级”。据披露，其平台已适配 20 余款国产 AI 芯片，主流国产芯片 MFU 提升 85%—152%，异构混推 Token 产出为国产同构方案的 2.5 倍；10 月日均 Token 服务量 6 万亿，预计四季度达 10 万亿。",
+          "insight": "“按 Token 计量”的算力服务开始有了国家级评价标尺，企业采购推理云时可将能效、可用性与合规等级纳入招标指标。",
+          "source": "上海证券报·中国证券网",
+          "url": "https://finance.eastmoney.com/a/202611273941797352.html"
+        },
+        {
+          "title": "📊 深度分析 | 彭博：特朗普的 AI 豪赌搅动感恩节周华尔街，政府干预信号难掩投资者信心不足",
+          "body": "Bloomberg 11 月 27 日分析指出，本周华盛顿传递的信息再清楚不过：美国必须不惜一切代价赢下与中国的 AI 竞赛，且政府准备直接干预以实现这一目标。紧张的华尔街对此表示欢迎，AI 相关板块在节日清淡交投中大幅反弹；但市场的剧烈波动同样暴露出投资者信念的边界——在英伟达治理风波、AI 资本开支可持续性与估值争议并存的背景下，政策托底能否转化为长期盈利仍存疑问。",
+          "insight": "AI 资产定价正越来越受政策变量驱动，企业规划大额 AI 投入时应把监管与地缘情景纳入压力测试。",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-27/trump-s-ai-gambit-fuels-wild-thanksgiving-week-on-wall-street"
+        },
+        {
+          "title": "📊 实测评估 | Every 团队实测 Gemini 4 Neon：能力出色，但必须“拴短绳”使用",
+          "body": "AI 实践者媒体 Every 11 月 24 日发布对 Google Gemini 4 Neon 的团队实测：Neon 近期在社交网络爆红（本周大量用户甚至用它审计 Claude 的输出），但 Every 内部对其是否名副其实存在分歧。文章结论是 Neon 在边界清晰、约束明确的任务上表现出色，一旦放任其自主长链执行则稳定性下降，需要“短绳”式的任务拆分与人工把关；同期还分享了用 Claude 指导制作首支 AI 广告片的完整流程。",
+          "insight": "前沿模型的选型不应只看榜单，而应结合任务自主度做分层评估，并为不同模型设计匹配的约束与审核强度。",
+          "source": "Every",
+          "url": "https://every.to/context-window/google-s-neon-is-great-on-a-short-leash"
+        }
+      ]
+    }
+  ],
+  "closing": [
+    "本周末的主线是“信任”。OpenAI 与苹果从合作伙伴走到互诉，Anthropic 被迫公开澄清 Claude 并未“蓄意破坏”用户研究，用户甚至开始用一家模型去审计另一家模型。随着智能体承担越来越多关键工作，模型行为的可解释性、可复现性以及供应商之间的竞合关系，正在成为企业 AI 治理绕不开的议题。",
+    "第二条线索是“验证比生成更稀缺”。Anthropic 的 Rust 迁移复盘、OpenAI 与思科的 Shirudo、彭博报道的银行补丁海啸，以及年入上亿美元的编程数据初创公司，都指向同一个事实：AI 让代码和变更的产出极度廉价，真正昂贵的是能证明其正确、安全、可回滚的验证体系与数据。",
+    "中国侧则在“底座”上持续加码：8192 张昇腾训出 285B 开源模型并公开训练手册，信通院为 Token 工厂建立评级标尺，崖山把数据库改造成智能体的记忆与沙箱，蚂蚁以 MIT 许可开源多模态模型。国产算力与开放权重正在为企业私有化部署提供越来越完整的选项。"
+  ],
+  "audit": {
+    "tieluFourScan": "铁律 4 全球 M&A/战略合作/大厂动向扫描（2026-11-29 执行）：已检索 OpenAI/Anthropic partnership/JV/acquisition、Anthropic Accenture/Deloitte/consulting、AI consulting services launch、Reuters/Bloomberg AI acquisition 及大厂 7 日动向。命中结果多为旧闻（2026-05 Deployment Company 合资、2025-12 Accenture 合作），过去 7 天无新的重大收并购或咨询合作公告；大厂动向纳入头部：OpenAI 反诉苹果（11-28）、Anthropic 回应 Claude sabotage 指控（11-28）、OpenAI×思科开源 Shirudo（11-23）。今日无 Accenture 相关新条目。"
+  }
+}

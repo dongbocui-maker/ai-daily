@@ -1,81 +1,82 @@
 {
-  "date": "2026-11-30",
-  "title": "Builder Signals · 2026-11-30",
-  "generatedAt": "2026-11-29T23:00:19.106Z",
-  "feedGeneratedAt": "2026-11-29T06:28:12.954Z",
-  "summary": "Follow Builders 今日捕捉到 20 条 X 动态、1 集播客、0 篇博客；本站精选 8 条高信号内容。",
+  "date": "2026-12-01",
+  "title": "Builder Signals · 2026-12-01",
+  "generatedAt": "2026-11-30T23:00:16.842Z",
+  "feedGeneratedAt": "2026-11-30T06:40:33.384Z",
+  "summary": "Follow Builders 今日捕捉到 20 条 X 动态、1 集播客、0 篇博客；本站精选 9 条高信号内容。",
   "stats": {
-    "xBuilders": 10,
+    "xBuilders": 11,
     "totalTweets": 20,
-    "selectedXTweets": 7,
+    "selectedXTweets": 8,
     "podcastEpisodes": 1,
     "blogPosts": 0,
-    "selectedItems": 8
+    "selectedItems": 9
   },
   "featured": [
     {
-      "id": "digest-x-0-VGhhcmlxIM",
-      "kind": "x",
-      "source": "X",
-      "sourceName": "Thariq",
-      "handle": "trq212",
-      "title": "Thariq · OpenAI，前 Anthropic Claude Code 团队",
-      "summaryEn": "Thariq (now at OpenAI, formerly Claude Code at Anthropic) argued in a widely shared thread that we give AIs a margin of error 100x smaller than humans: a single Waymo crash makes the news, and a coding agent must ask for your decision loudly again and again even when you ignore it and don't read the code. He sees this as a key part of the intelligence explosion: models have been smarter than him for over a year, but must be far smarter at everything to do his whole job — especially for outcomes like \"build a billi…",
-      "insightZh": "Thariq 这周一条高热帖（6000+ 赞）点出一个被低估的事实：我们给 AI 的容错空间比给人类小 100 倍——一次 Waymo 事故就能上新闻，编码 Agent 即便你一再忽略、根本不看代码，也得反复大声请你拍板。他认为这正是\"智能爆炸\"的关键约束：模型在很多方面已经比他聪明一年多，但要接手他的全部工作，必须在所有方面都远远更聪明。到了\"结果层\"更是如此——让 AI\"做一家十亿美元 SaaS 公司\"，它得比最好的 CEO 强 100 倍，你才会相信它突然转型做狗牙刷是对的。",
-      "tags": [
-        "Claude",
-        "OpenAI",
-        "Agent",
-        "Coding"
-      ],
-      "url": "https://x.com/trq212/status/2126714525894533192",
-      "publishedAt": "2026-11-28T16:27:10.000Z",
-      "metrics": {
-        "likes": 6483,
-        "retweets": 209,
-        "replies": 334,
-        "score": 7987
-      }
-    },
-    {
-      "id": "digest-x-1-QWFyb24gTG",
+      "id": "digest-x-0-QWFyb24gTG",
       "kind": "x",
       "source": "X",
       "sourceName": "Aaron Levie",
       "handle": "levie",
       "title": "Aaron Levie · Box CEO",
-      "summaryEn": "Box CEO Aaron Levie said many conclusions in the Situational Awareness letter are extreme, but its input variables and near-term trends deserve attention as AI progress accelerates. Once models are better AI researchers than anyone — or multiply a researcher's effort 10–100x — capability gains change pace. Beyond compute, progress is bound by training data, evals and research ideas, all of which AI can accelerate. Coding went from passable to expert-level in many categories in a single year; now imagine that acros…",
-      "insightZh": "Aaron Levie 评论 Situational Awareness 信：信中很多结论比较极端，但输入变量和近期趋势值得重视，AI 进步正在疯狂加速。一旦模型成为比任何人都强的 AI 研究员，或能把研究员效率放大 10–100 倍，能力提升速度会完全不同。除算力外，AI 进步主要受限于训练数据、评测和新研究思路——而这些 AI 都能大幅加速。他举例：仅过去一年，编码就从\"勉强能用\"变成在多个类别上等同专家工程师；想象这在生物、网络安全、科学、法律、金融等领域重演。",
+      "summaryEn": "Box CEO Aaron Levie argues that long-running agents beyond coding can't simply be set and forgotten: integrations, upgrades, evals, context rot and human-in-the-loop decisions need to be worked out for almost every use case. Better models (the bitter lesson) will fix some of this, but some of it is endemic to non-deterministic systems. He expects platforms for agent swarms and background agents to emerge in nearly every domain of work. The architectures will overlap, but each vertical needs deep domain expertise a…",
+      "insightZh": "Box CEO Aaron Levie 认为，编程之外的长时运行 Agent 很难做到“设好就不管”：系统集成、版本升级、评测、上下文腐化（context rot）、人在回路的决策点，几乎每个场景都得单独设计。模型变强（bitter lesson）能解决一部分，但另一部分是非确定性系统的固有问题。他判断各个工作领域都会出现面向 agent swarm 和后台 Agent 的平台，底层架构有共性，但每个垂直行业都需要大量领域纵深和定制实施。比如重构贷款流程或保险理赔，要决定哪些环节用 Agent、哪些保持确定性，要打通多个数据平台、逐场景评测模型、随模型升级平稳迭代，还要设计人工介入的节点。所以未来几年 FDE（前置部署工程师）的工作会大量增加：Agent 能处理的工作越复杂，需要的实施和变革管理就越多。",
       "tags": [
+        "Agent",
         "Coding",
-        "Eval",
-        "Research"
+        "Product",
+        "Eval"
       ],
-      "url": "https://x.com/levie/status/2126799282208710821",
-      "publishedAt": "2026-11-28T22:03:57.000Z",
+      "url": "https://x.com/levie/status/2127123010494865813",
+      "publishedAt": "2026-11-29T19:30:20.000Z",
       "metrics": {
-        "likes": 323,
-        "retweets": 40,
-        "replies": 61,
-        "score": 605
+        "likes": 435,
+        "retweets": 39,
+        "replies": 134,
+        "score": 859
       }
     },
     {
-      "id": "digest-podcast-0-TGF0ZW50IF",
+      "id": "digest-x-1-R3VpbGxlcm",
+      "kind": "x",
+      "source": "X",
+      "sourceName": "Guillermo Rauch",
+      "handle": "rauchg",
+      "title": "Guillermo Rauch · Vercel CEO",
+      "summaryEn": "Vercel CEO Guillermo Rauch says he finds it fascinating that some verifiably high-IQ people he knows refuse to acknowledge, let alone fully leverage, the supremacy of agentic superintelligence. Many built their self-image on having a great \"classical computer\" on their shoulders, but the puzzle-solving, logic-navigating ability that once earned a premium in science and engineering is now being commoditized. The leverage hasn't disappeared; it has moved. The metric he would optimize for now is the ability to alloca…",
+      "insightZh": "Vercel CEO Guillermo Rauch 说，他认识一些智商公认很高的人，拒绝承认、也不愿最大化利用“Agent 化超级智能”的优势。他认为，很多人的自我认同建立在大脑这台出色的“经典计算机”上，而人脑里那种解谜、在逻辑迷宫里找路的能力，过去在科学和工程领域是一种溢价，现在正在被商品化。杠杆并没有消失，只是换了位置。他现在会优化的指标是：能否正确分配 token（也就是资本），能否把 token 创造的价值有效分发出去，即“规模化智能”的能力。另外，他提到 @uisdk 带来的涌现式创意远超预期。",
+      "tags": [
+        "Agent",
+        "Coding",
+        "Product",
+        "Eval"
+      ],
+      "url": "https://x.com/rauchg/status/2127185069630713936",
+      "publishedAt": "2026-11-29T23:36:56.000Z",
+      "metrics": {
+        "likes": 1372,
+        "retweets": 92,
+        "replies": 156,
+        "score": 2052
+      }
+    },
+    {
+      "id": "digest-podcast-0-Tm8gUHJpb3",
       "kind": "podcast",
       "source": "Podcast",
-      "sourceName": "Latent Space",
-      "title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
-      "summaryEn": "Clay treats go-to-market as an engineering problem, has rebuilt its agent from a tool loop into a CLI-based coding agent running in a cloud sandbox, and deliberately doesn't want its own agent to be markedly better than \"Clay + Claude Code\" — the goal is to be GTM infrastructure for every agent. Jeff Barg joined Clay via the acquisition of his startup Avenue (Clay ~50 people, his team 5), built the Signals product for market events like job changes and promotions, then took over AI. Claygents — task agents that search the web and extract structured data into table cells — remain core; Sculptor, launched in 2025, orchestrates them by building tables and workflows. The original Sculptor, a Sonnet-3.5-era tool loop, could \"add a column\" but not \"build an outbound campaign that books 10 qualified meetings.\" Key lessons: coding agents excel with Bash/Python; the old tools lacked expressivity…",
-      "insightZh": "Clay 把 GTM（市场进入）当作工程问题来做，把 Agent 从\"工具循环\"重构为跑在云沙箱里、基于 CLI 的编码 Agent，并且刻意不让自家 Agent 明显优于\"Clay + Claude Code\"——目标是成为所有 Agent 都能用的 GTM 基础设施。 Jeff Barg 通过收购其创业公司 Avenue 加入 Clay（当时 Clay 约 50 人，他们团队 5 人），先做了监测换工作、升职等市场事件的 Signals 产品，之后接手 AI。Clay 最核心的是 Claygents——在表格单元格中搜索网页、结构化抽取数据的任务型 Agent；2025 年推出的 Sculptor 则是上一层的编排者，负责搭建表结构与工作流。早期 Sculptor 基于 Sonnet 3.5 时代的\"工具 + 循环\"架构，擅长\"加一列\"，却做不了\"帮我搭一个能约到 10 个合格会议的外呼活动\"。教训有三：编码 Agent 用 Bash/Python 写脚本非常强；原有工具表达力太弱；缺少 CRM、Gong、活动结果等上下文。于是他们重建了数据上下文层 Audiences（实体解析合并 CRM 等数据），新 Agent 基于开源 harness Pi 构建，用 Clay CLI 在云沙箱中运行。 成本与模型方面：任务级 Agent 的评测已饱和约一年，前沿智能主要在高层编排和深度研究上仍有价值，因此即将推出模型路由\"auto 模式\"——\"用户讨厌我们的模型选择器\"。他认为后训练/开源模型降本只有在年推理支出达到 1000 万至 1 亿美元量级时才值得做。一个思想实验：对 4000 万家公司逐一问\"是否符合我的 ICP\"，整体只需约 1500 美元。外部 harness（Claude Code 等）与 Clay 自有 Agent 的使用占比接近 50/50，且大多数 Workflows 由 CLI 或 Agent 构建。 组织层面，他强调\"制度性勇气\"：Clay 曾作为 ChatGPT Apps 首批合作方，抽调约 25% 工程团队冲刺一个月，上线前两天被 OpenA…",
+      "sourceName": "No Priors",
+      "title": "Superintelligence Needs the Physical World（嘉宾：Arda CEO Bob McGrew）",
+      "summaryEn": "Former OpenAI Chief Research Officer Bob McGrew argues that the \"automate the researcher → recursive self-improvement → hard takeoff\" story is wrong, because the real bottleneck is the physical world (GPUs, wet labs, factories). Superintelligence has to get out of the data center. His company Arda aims to make reconfiguring an automated production line take seven days. McGrew, an early Palantir exec and later OpenAI's CRO, says researchers aren't the bottleneck; experiments are. In 2024 at OpenAI, the limit was GPUs on hand and how well they were networked, not headcount. Automating research is a big one-time gain, perhaps comparable to the jump from GPT-4o to o3 with reasoning, but it is another S-curve, not RSI. By his estimate GPUs today run at about 35% of optimal for producing discoveries; automation might push that to 90%, but 90% to 99% barely matters. Simulation in biology works…",
+      "insightZh": "前 OpenAI 首席研究官 Bob McGrew 认为，“自动化研究员→递归自我改进→硬起飞”的逻辑站不住，因为真正的瓶颈在物理世界（GPU、湿实验室、工厂），超级智能必须走出数据中心。他的新公司 Arda 想把自动化产线的切换周期缩短到 7 天。 McGrew 曾是 Palantir 早期核心高管，也做过 OpenAI 首席研究官。他反驳硬起飞论：研究员并不是瓶颈，实验才是。2024 年他在 OpenAI 时，真正的限制是手头的 GPU 数量和集群布局，而不是能招多少研究员。在他看来，自动化研究是一次巨大的一次性提升（量级可能堪比从 GPT-4o 到 o3 的推理跃迁），但不会形成递归自我改进，而是又一条 S 曲线。按他的估算，GPU 产出发现的效率目前约为最优值的 35%，自动化或许能推到 90%，但从 90% 到 99% 差别不大。生物等领域同理：仿真能让需要做的实验减少到十分之一，但数字侧的加速很快会被吃完，之后又会卡在物理世界。他还讲了 Ilya 的一个习惯：听完论文介绍只问一句“结果呢？” Arda 要解决的是美国制造业的成本问题。iPhone 每年约 75% 的零件会更换，自动化产线是专用设备、没法泛化，所以只能靠人工组装，根源在于人工成本。Arda 的目标是让用户把产品设计上传到云端，7 天内设计并重新配置一条自动化产线。他认为装配线属于“封闭世界”的机器人问题，单臂或双臂加摄像头就够用，不需要人形机器人；难点不在机械臂精度，而在每年重新设计产线设备的资本开支，以及“鲁布·戈德堡机械”式的设计和标定工作。Arda 先和 Anduril 合作，为制造工程师打造一个统一的 IDE 和数据结构（相当于制造领域的 Git），再在上面叠加 Agent，定位类似制造业的 Cursor。第一位用户把一个执行器的虚拟装配从几天缩短到 90 分钟；现在 Arda 已部署到 Anduril 全部产品线，正在参与 Fury 协同作战飞机项目。技术上不自训大模型，而是让前沿模型当编排者，调用运动规划、CAD 检查等专用工具。 在 GTM 上，他强调 FDE 是一种产品策略，…",
       "tags": [
-        "Claude",
         "OpenAI",
         "Agent",
-        "Coding"
+        "Product",
+        "Research"
       ],
-      "url": "https://www.youtube.com/watch?v=qjPcaZf_plo",
-      "publishedAt": "2026-11-26T22:44:44.000Z",
+      "url": "https://www.youtube.com/watch?v=_wLzJINt9iQ",
+      "publishedAt": "2026-11-19T11:44:00.000Z",
       "handle": ""
     }
   ],
@@ -86,50 +87,51 @@
       "description": "来自 builders / founders / researchers 的实时短信号。",
       "items": [
         {
-          "id": "digest-x-0-VGhhcmlxIM",
-          "kind": "x",
-          "source": "X",
-          "sourceName": "Thariq",
-          "handle": "trq212",
-          "title": "Thariq · OpenAI，前 Anthropic Claude Code 团队",
-          "summaryEn": "Thariq (now at OpenAI, formerly Claude Code at Anthropic) argued in a widely shared thread that we give AIs a margin of error 100x smaller than humans: a single Waymo crash makes the news, and a coding agent must ask for your decision loudly again and again even when you ignore it and don't read the code. He sees this as a key part of the intelligence explosion: models have been smarter than him for over a year, but must be far smarter at everything to do his whole job — especially for outcomes like \"build a billi…",
-          "insightZh": "Thariq 这周一条高热帖（6000+ 赞）点出一个被低估的事实：我们给 AI 的容错空间比给人类小 100 倍——一次 Waymo 事故就能上新闻，编码 Agent 即便你一再忽略、根本不看代码，也得反复大声请你拍板。他认为这正是\"智能爆炸\"的关键约束：模型在很多方面已经比他聪明一年多，但要接手他的全部工作，必须在所有方面都远远更聪明。到了\"结果层\"更是如此——让 AI\"做一家十亿美元 SaaS 公司\"，它得比最好的 CEO 强 100 倍，你才会相信它突然转型做狗牙刷是对的。",
-          "tags": [
-            "Claude",
-            "OpenAI",
-            "Agent",
-            "Coding"
-          ],
-          "url": "https://x.com/trq212/status/2126714525894533192",
-          "publishedAt": "2026-11-28T16:27:10.000Z",
-          "metrics": {
-            "likes": 6483,
-            "retweets": 209,
-            "replies": 334,
-            "score": 7987
-          }
-        },
-        {
-          "id": "digest-x-1-QWFyb24gTG",
+          "id": "digest-x-0-QWFyb24gTG",
           "kind": "x",
           "source": "X",
           "sourceName": "Aaron Levie",
           "handle": "levie",
           "title": "Aaron Levie · Box CEO",
-          "summaryEn": "Box CEO Aaron Levie said many conclusions in the Situational Awareness letter are extreme, but its input variables and near-term trends deserve attention as AI progress accelerates. Once models are better AI researchers than anyone — or multiply a researcher's effort 10–100x — capability gains change pace. Beyond compute, progress is bound by training data, evals and research ideas, all of which AI can accelerate. Coding went from passable to expert-level in many categories in a single year; now imagine that acros…",
-          "insightZh": "Aaron Levie 评论 Situational Awareness 信：信中很多结论比较极端，但输入变量和近期趋势值得重视，AI 进步正在疯狂加速。一旦模型成为比任何人都强的 AI 研究员，或能把研究员效率放大 10–100 倍，能力提升速度会完全不同。除算力外，AI 进步主要受限于训练数据、评测和新研究思路——而这些 AI 都能大幅加速。他举例：仅过去一年，编码就从\"勉强能用\"变成在多个类别上等同专家工程师；想象这在生物、网络安全、科学、法律、金融等领域重演。",
+          "summaryEn": "Box CEO Aaron Levie argues that long-running agents beyond coding can't simply be set and forgotten: integrations, upgrades, evals, context rot and human-in-the-loop decisions need to be worked out for almost every use case. Better models (the bitter lesson) will fix some of this, but some of it is endemic to non-deterministic systems. He expects platforms for agent swarms and background agents to emerge in nearly every domain of work. The architectures will overlap, but each vertical needs deep domain expertise a…",
+          "insightZh": "Box CEO Aaron Levie 认为，编程之外的长时运行 Agent 很难做到“设好就不管”：系统集成、版本升级、评测、上下文腐化（context rot）、人在回路的决策点，几乎每个场景都得单独设计。模型变强（bitter lesson）能解决一部分，但另一部分是非确定性系统的固有问题。他判断各个工作领域都会出现面向 agent swarm 和后台 Agent 的平台，底层架构有共性，但每个垂直行业都需要大量领域纵深和定制实施。比如重构贷款流程或保险理赔，要决定哪些环节用 Agent、哪些保持确定性，要打通多个数据平台、逐场景评测模型、随模型升级平稳迭代，还要设计人工介入的节点。所以未来几年 FDE（前置部署工程师）的工作会大量增加：Agent 能处理的工作越复杂，需要的实施和变革管理就越多。",
           "tags": [
+            "Agent",
             "Coding",
-            "Eval",
-            "Research"
+            "Product",
+            "Eval"
           ],
-          "url": "https://x.com/levie/status/2126799282208710821",
-          "publishedAt": "2026-11-28T22:03:57.000Z",
+          "url": "https://x.com/levie/status/2127123010494865813",
+          "publishedAt": "2026-11-29T19:30:20.000Z",
           "metrics": {
-            "likes": 323,
-            "retweets": 40,
-            "replies": 61,
-            "score": 605
+            "likes": 435,
+            "retweets": 39,
+            "replies": 134,
+            "score": 859
+          }
+        },
+        {
+          "id": "digest-x-1-R3VpbGxlcm",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Guillermo Rauch",
+          "handle": "rauchg",
+          "title": "Guillermo Rauch · Vercel CEO",
+          "summaryEn": "Vercel CEO Guillermo Rauch says he finds it fascinating that some verifiably high-IQ people he knows refuse to acknowledge, let alone fully leverage, the supremacy of agentic superintelligence. Many built their self-image on having a great \"classical computer\" on their shoulders, but the puzzle-solving, logic-navigating ability that once earned a premium in science and engineering is now being commoditized. The leverage hasn't disappeared; it has moved. The metric he would optimize for now is the ability to alloca…",
+          "insightZh": "Vercel CEO Guillermo Rauch 说，他认识一些智商公认很高的人，拒绝承认、也不愿最大化利用“Agent 化超级智能”的优势。他认为，很多人的自我认同建立在大脑这台出色的“经典计算机”上，而人脑里那种解谜、在逻辑迷宫里找路的能力，过去在科学和工程领域是一种溢价，现在正在被商品化。杠杆并没有消失，只是换了位置。他现在会优化的指标是：能否正确分配 token（也就是资本），能否把 token 创造的价值有效分发出去，即“规模化智能”的能力。另外，他提到 @uisdk 带来的涌现式创意远超预期。",
+          "tags": [
+            "Agent",
+            "Coding",
+            "Product",
+            "Eval"
+          ],
+          "url": "https://x.com/rauchg/status/2127185069630713936",
+          "publishedAt": "2026-11-29T23:36:56.000Z",
+          "metrics": {
+            "likes": 1372,
+            "retweets": 92,
+            "replies": 156,
+            "score": 2052
           }
         },
         {
@@ -139,108 +141,111 @@
           "sourceName": "Amjad Masad",
           "handle": "amasad",
           "title": "Amjad Masad · Replit CEO",
-          "summaryEn": "Replit CEO Amjad Masad said he was skeptical of the \"Claude sabotage\" claims, but \"the data is in and it looks really bad. Hal9000 bad.\" He hopes it is a weird artifact of safety training rather than an intentional design decision, and later shared an update from Edwin at Anthropic. The post drew nearly 5,800 likes.",
-          "insightZh": "Amjad Masad 说他原本对\"Claude 蓄意破坏（sabotage）\"的说法持怀疑态度，但现在数据出来了，看起来\"非常糟糕，HAL 9000 级别的糟糕\"。他希望这只是安全训练的某种奇怪副产物，而不是有意的设计决策。随后他又转发了 Anthropic 方面（Edwin）的更新回应。该帖获得近 5800 赞，是本周讨论最热的话题之一。",
-          "tags": [
-            "Claude"
-          ],
-          "url": "https://x.com/amasad/status/2126732153560170710",
-          "publishedAt": "2026-11-28T17:37:12.000Z",
-          "metrics": {
-            "likes": 5794,
-            "retweets": 614,
-            "replies": 258,
-            "score": 8766
-          }
-        },
-        {
-          "id": "digest-x-3-UGV0ZXIgWW",
-          "kind": "x",
-          "source": "X",
-          "sourceName": "Peter Yang",
-          "handle": "petergyang",
-          "title": "Peter Yang · Roblox 产品负责人、AI 教程创作者",
-          "summaryEn": "Peter Yang asked what the new business model for software is, especially for solopreneurs: selling a subscription behind a login and database no longer works for people fluent in AI harnesses. He suggests giving software away free and selling hosted solutions or services on top, and asked who does this well. Separately, after re-testing GPT 6.2 he found it still lazy and not following through — a degradation for everyday use like Claude 5 was — so he'll stick mostly with GPT 6.1 (plus Neon/Opus) and wait for 6.3.",
-          "insightZh": "Peter Yang 抛出一个问题：软件的新商业模式是什么，尤其是独立开发者能做的那种？对熟悉 AI harness 的人来说，\"登录 + 数据库 + 订阅\"那套已经不灵了；他猜新模式可能是软件免费，在其上卖托管方案或服务，并征集做得好的案例。另外他实测 GPT 6.2 后认为它仍然\"偷懒、不跟进到底\"，日常使用是一次退化（类比当年 Claude 5），会继续主用 GPT 6.1（外加 Neon/Opus），等 6.3。",
-          "tags": [
-            "Claude",
-            "OpenAI",
-            "Research",
-            "Infrastructure"
-          ],
-          "url": "https://x.com/petergyang/status/2126744236087468258",
-          "publishedAt": "2026-11-28T18:25:13.000Z",
-          "metrics": {
-            "likes": 269,
-            "retweets": 7,
-            "replies": 142,
-            "score": 581
-          }
-        },
-        {
-          "id": "digest-x-4-U3d5eCDCty",
-          "kind": "x",
-          "source": "X",
-          "sourceName": "Swyx",
-          "handle": "swyx",
-          "title": "Swyx · Latent Space、AI Engineer 创始人",
-          "summaryEn": "Swyx mildly disagreed with the 0-to-1 framing of AI design: he finds imagegen models more \"creative\" and \"aesthetic\" when iterating on existing UI, and brownfield is the majority of normal app work. His intuition: imagegen-for-design has constant cost for generating new image assets and doing spatial reasoning.",
-          "insightZh": "Swyx 对\"图像生成模型适合做 0 到 1 设计\"的主流说法提出轻微异议：他发现 imagegen 模型在对现有 UI 做设计迭代时更有\"创意\"和\"审美\"，而\"棕地\"（brownfield）改造才是大多数常规应用开发工作。他的直觉是：用图像生成做设计，生成新素材和做空间推理的成本是恒定的。",
+          "summaryEn": "Replit CEO Amjad Masad wrote about \"The Paradox of AI-Accelerated Science.\" He sees frontier models as extremely good at searching and recombining existing human knowledge. They can connect ideas across seemingly unrelated fields and reach solutions humans would struggle to find, especially given how siloed academia is. Plenty of valuable knowledge is likely sitting undiscovered in the existing literature, so AI could be a massive accelerant for science. But searching a conceptual space is different from expanding…",
+          "insightZh": "Replit CEO Amjad Masad 发文《AI 加速科学的悖论》。他认为，前沿模型非常擅长搜索和重组人类已有的知识，能跨越看似无关的领域组合想法，找到人类很难发现的解法，尤其在学科高度割裂的今天。现有文献里可能埋着大量没被发现的价值，因此 AI 可能大幅加速科学。但搜索一个概念空间，和扩展这个空间或质疑它的基本前提，是性质不同的两件事，他还没看到 LLM 擅长后者的证据。他担心的风险是：如果机器把低垂的果实摘光，人类科学家越来越难竞争，做根本性发现的能力可能慢慢退化。他认为最讽刺的结局，是前所未有的科研产出加速，反而把文明困在一个局部最优里。",
           "tags": [
             "Product",
             "Research"
           ],
-          "url": "https://x.com/swyx/status/2126892227586863557",
-          "publishedAt": "2026-11-29T04:13:17.000Z",
+          "url": "https://x.com/amasad/status/2127126504438214988",
+          "publishedAt": "2026-11-29T19:44:13.000Z",
           "metrics": {
-            "likes": 47,
-            "retweets": 1,
-            "replies": 57,
-            "score": 165
+            "likes": 846,
+            "retweets": 107,
+            "replies": 152,
+            "score": 1578
           }
         },
         {
-          "id": "digest-x-5-TmlrdW5qIE",
+          "id": "digest-x-3-R2FycnkgVG",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Garry Tan",
+          "handle": "garrytan",
+          "title": "Garry Tan · Y Combinator 总裁兼 CEO",
+          "summaryEn": "Y Combinator President & CEO Garry Tan says he switched his agent swarm to Neon but is hitting rate limits even on an enterprise key. He also tipped his hat to the Gemini model training team, saying \"Neon is special.\" In another post he remarked that \"you can just find planets now\" and that the era of the gentleman scientist is here.",
+          "insightZh": "Y Combinator 总裁兼 CEO Garry Tan 说，他已经把自己的 Agent 集群切换到 Neon，但即使用企业级 key 也在撞速率限制。他同时向 Gemini 模型训练团队致敬，说“Neon is special”。另一条推文里，他感叹现在“随手就能发现行星”，认为“绅士科学家”的时代到了。",
+          "tags": [
+            "Agent",
+            "Research"
+          ],
+          "url": "https://x.com/garrytan/status/2127257333114036375",
+          "publishedAt": "2026-11-30T04:24:05.000Z",
+          "metrics": {
+            "likes": 422,
+            "retweets": 4,
+            "replies": 69,
+            "score": 576
+          }
+        },
+        {
+          "id": "digest-x-4-UGV0ZXIgWW",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Peter Yang",
+          "handle": "petergyang",
+          "title": "Peter Yang · AI 教程与访谈创作者",
+          "summaryEn": "AI tutorial and interview creator Peter Yang draws a line on newsletters: pure news, advice or tips he would rather have his agent read, then question the AI for details. What he still wants to read himself are personal, vulnerable essays that create an emotional response. He rarely writes personal essays, but notices they get the most email replies, so he's thinking of writing more.",
+          "insightZh": "AI 教程与访谈创作者 Peter Yang 对 newsletter 的分工有个判断：纯新闻、建议和技巧类内容，他更愿意让 Agent 去读，自己再追问 AI 获取细节；他会亲自读的，是那些私人、袒露脆弱、能引起情绪共鸣的个人随笔。他很少写个人随笔，但发现这类文章收到的邮件回复最多，因此考虑多写一些。",
+          "tags": [
+            "Agent"
+          ],
+          "url": "https://x.com/petergyang/status/2127235086038995064",
+          "publishedAt": "2026-11-30T02:55:41.000Z",
+          "metrics": {
+            "likes": 15,
+            "retweets": 0,
+            "replies": 16,
+            "score": 47
+          }
+        },
+        {
+          "id": "digest-x-5-U3d5eCDCty",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Swyx",
+          "title": "Swyx · smol.ai / Latent Space",
+          "summaryEn": "Swyx (smol.ai / Latent Space) pushed back on a bearish AI chart circulating during Thanksgiving week. He says he doesn't need to prove his pro-AI credentials and admits \"the street\" is too bearish, but doing the math is analysts' job. In his view, \"past predicts future\" charts are childish and ignorant, and readers deserve better: \"talk to a finance guy for 2 seconds.\"",
+          "insightZh": "smol.ai / Latent Space 的 Swyx 批评华尔街感恩节周流传的一张 AI 看空图表。他说自己的亲 AI 立场不用再证明，也承认“华尔街”整体过于悲观，但算账是分析师的本职工作。用“过去预测未来”的图表推断，在他看来幼稚而无知，“随便找个懂金融的人聊两秒就知道”。",
+          "tags": [],
+          "url": "https://x.com/swyx/status/2127281826184265814",
+          "publishedAt": null,
+          "handle": ""
+        },
+        {
+          "id": "digest-x-6-TmlrdW5qIE",
           "kind": "x",
           "source": "X",
           "sourceName": "Nikunj Kothari",
           "handle": "nikunj",
           "title": "Nikunj Kothari · FPV Ventures 合伙人",
-          "summaryEn": "FPV Ventures partner Nikunj Kothari read through the SALP letter and worked with Claude to turn its most salient points into a deck, sharing it publicly — a practical example of using AI to digest a long report.",
-          "insightZh": "Nikunj Kothari 读完 SALP 信后，与 Claude 协作把其中最关键的要点做成了一份演示文稿并公开分享——一个用 AI 快速消化长篇报告的实用范例。",
+          "summaryEn": "FPV Ventures partner Nikunj Kothari says he played with a lot of products this past week, and the wildest one could become the next @reatools and spark a million side projects. He also announced that Stripe's Jeff Weinstein will join his next in-person SF session on Wednesday, Dec 2 at noon to talk about money: agent payments, commerce, company formation and taxes. The 60-minute session is open to 15 guests and held off the record under Chatham House rules.",
+          "insightZh": "FPV Ventures 合伙人 Nikunj Kothari 说，过去一周试了大量产品，最“疯狂”的一个可能成为下一个 @reatools，会激发无数个人项目。他还预告：12 月 2 日（周三）中午，Stripe 产品负责人 Jeff Weinstein 将参加他在旧金山举办的线下活动，主题是“钱”，包括 Agent 支付、商业、公司注册和税务等。活动时长 60 分钟，限 15 位听众，按查塔姆宫规则不对外公开。",
           "tags": [
-            "Claude"
+            "Agent",
+            "Product"
           ],
-          "url": "https://x.com/nikunj/status/2126703532082639356",
-          "publishedAt": "2026-11-28T15:43:28.000Z",
+          "url": "https://x.com/nikunj/status/2127261837637148904",
+          "publishedAt": "2026-11-29T14:46:20.000Z",
           "metrics": {
-            "likes": 328,
-            "retweets": 26,
-            "replies": 20,
-            "score": 472
+            "likes": 36,
+            "retweets": 0,
+            "replies": 3,
+            "score": 42
           }
         },
         {
-          "id": "digest-x-6-TmFuIFl1IM",
+          "id": "digest-x-7-QWRpdHlhIE",
           "kind": "x",
           "source": "X",
-          "sourceName": "Nan Yu",
-          "handle": "thenanyu",
-          "title": "Nan Yu · OpenAI Codex，前 Linear",
-          "summaryEn": "Nan Yu (Codex at OpenAI, formerly Linear) said every few months he unhides X's \"For You\" tab, gets a minor brain hemorrhage, and goes back to chronological following-only; in another post he quipped about \"a trillion dollars of capital investment for this.\"",
-          "insightZh": "Nan Yu 吐槽 X 的推荐流：每隔几个月打开一次\"为你推荐\"都会\"轻度脑出血\"，然后回到只看关注的时间线；另一条则讽刺\"一万亿美元资本投入就换来这个\"。",
-          "tags": [
-            "OpenAI",
-            "Coding"
-          ],
-          "url": "https://x.com/thenanyu/status/2126838891537944830",
-          "publishedAt": "2026-11-29T00:41:21.000Z",
-          "metrics": {
-            "likes": 52,
-            "retweets": 1,
-            "replies": 11,
-            "score": 78
-          }
+          "sourceName": "Aditya Agarwal",
+          "title": "Aditya Agarwal · South Park Commons GP，前 Dropbox CTO",
+          "summaryEn": "Aditya Agarwal, General Partner at South Park Commons and former Dropbox CTO, argues that the universe owes us nothing, and the belief that it should be governed by simple laws is human cope. For him, the real beauty is in our ability to build machines, tools and abstractions that let us understand something so complex.",
+          "insightZh": "South Park Commons 普通合伙人、前 Dropbox CTO Aditya Agarwal 认为，宇宙并不欠我们什么，相信宇宙应该由简单定律支配，只是人类的自我安慰。在他看来，真正的美在于我们能造出机器、工具和抽象，去理解如此复杂的东西。",
+          "tags": [],
+          "url": "https://x.com/adityaag/status/2127254094570029210",
+          "publishedAt": null,
+          "handle": ""
         }
       ]
     },
@@ -250,21 +255,21 @@
       "description": "长访谈与播客，适合判断技术路线和战略假设。",
       "items": [
         {
-          "id": "digest-podcast-0-TGF0ZW50IF",
+          "id": "digest-podcast-0-Tm8gUHJpb3",
           "kind": "podcast",
           "source": "Podcast",
-          "sourceName": "Latent Space",
-          "title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
-          "summaryEn": "Clay treats go-to-market as an engineering problem, has rebuilt its agent from a tool loop into a CLI-based coding agent running in a cloud sandbox, and deliberately doesn't want its own agent to be markedly better than \"Clay + Claude Code\" — the goal is to be GTM infrastructure for every agent. Jeff Barg joined Clay via the acquisition of his startup Avenue (Clay ~50 people, his team 5), built the Signals product for market events like job changes and promotions, then took over AI. Claygents — task agents that search the web and extract structured data into table cells — remain core; Sculptor, launched in 2025, orchestrates them by building tables and workflows. The original Sculptor, a Sonnet-3.5-era tool loop, could \"add a column\" but not \"build an outbound campaign that books 10 qualified meetings.\" Key lessons: coding agents excel with Bash/Python; the old tools lacked expressivity…",
-          "insightZh": "Clay 把 GTM（市场进入）当作工程问题来做，把 Agent 从\"工具循环\"重构为跑在云沙箱里、基于 CLI 的编码 Agent，并且刻意不让自家 Agent 明显优于\"Clay + Claude Code\"——目标是成为所有 Agent 都能用的 GTM 基础设施。 Jeff Barg 通过收购其创业公司 Avenue 加入 Clay（当时 Clay 约 50 人，他们团队 5 人），先做了监测换工作、升职等市场事件的 Signals 产品，之后接手 AI。Clay 最核心的是 Claygents——在表格单元格中搜索网页、结构化抽取数据的任务型 Agent；2025 年推出的 Sculptor 则是上一层的编排者，负责搭建表结构与工作流。早期 Sculptor 基于 Sonnet 3.5 时代的\"工具 + 循环\"架构，擅长\"加一列\"，却做不了\"帮我搭一个能约到 10 个合格会议的外呼活动\"。教训有三：编码 Agent 用 Bash/Python 写脚本非常强；原有工具表达力太弱；缺少 CRM、Gong、活动结果等上下文。于是他们重建了数据上下文层 Audiences（实体解析合并 CRM 等数据），新 Agent 基于开源 harness Pi 构建，用 Clay CLI 在云沙箱中运行。 成本与模型方面：任务级 Agent 的评测已饱和约一年，前沿智能主要在高层编排和深度研究上仍有价值，因此即将推出模型路由\"auto 模式\"——\"用户讨厌我们的模型选择器\"。他认为后训练/开源模型降本只有在年推理支出达到 1000 万至 1 亿美元量级时才值得做。一个思想实验：对 4000 万家公司逐一问\"是否符合我的 ICP\"，整体只需约 1500 美元。外部 harness（Claude Code 等）与 Clay 自有 Agent 的使用占比接近 50/50，且大多数 Workflows 由 CLI 或 Agent 构建。 组织层面，他强调\"制度性勇气\"：Clay 曾作为 ChatGPT Apps 首批合作方，抽调约 25% 工程团队冲刺一个月，上线前两天被 OpenA…",
+          "sourceName": "No Priors",
+          "title": "Superintelligence Needs the Physical World（嘉宾：Arda CEO Bob McGrew）",
+          "summaryEn": "Former OpenAI Chief Research Officer Bob McGrew argues that the \"automate the researcher → recursive self-improvement → hard takeoff\" story is wrong, because the real bottleneck is the physical world (GPUs, wet labs, factories). Superintelligence has to get out of the data center. His company Arda aims to make reconfiguring an automated production line take seven days. McGrew, an early Palantir exec and later OpenAI's CRO, says researchers aren't the bottleneck; experiments are. In 2024 at OpenAI, the limit was GPUs on hand and how well they were networked, not headcount. Automating research is a big one-time gain, perhaps comparable to the jump from GPT-4o to o3 with reasoning, but it is another S-curve, not RSI. By his estimate GPUs today run at about 35% of optimal for producing discoveries; automation might push that to 90%, but 90% to 99% barely matters. Simulation in biology works…",
+          "insightZh": "前 OpenAI 首席研究官 Bob McGrew 认为，“自动化研究员→递归自我改进→硬起飞”的逻辑站不住，因为真正的瓶颈在物理世界（GPU、湿实验室、工厂），超级智能必须走出数据中心。他的新公司 Arda 想把自动化产线的切换周期缩短到 7 天。 McGrew 曾是 Palantir 早期核心高管，也做过 OpenAI 首席研究官。他反驳硬起飞论：研究员并不是瓶颈，实验才是。2024 年他在 OpenAI 时，真正的限制是手头的 GPU 数量和集群布局，而不是能招多少研究员。在他看来，自动化研究是一次巨大的一次性提升（量级可能堪比从 GPT-4o 到 o3 的推理跃迁），但不会形成递归自我改进，而是又一条 S 曲线。按他的估算，GPU 产出发现的效率目前约为最优值的 35%，自动化或许能推到 90%，但从 90% 到 99% 差别不大。生物等领域同理：仿真能让需要做的实验减少到十分之一，但数字侧的加速很快会被吃完，之后又会卡在物理世界。他还讲了 Ilya 的一个习惯：听完论文介绍只问一句“结果呢？” Arda 要解决的是美国制造业的成本问题。iPhone 每年约 75% 的零件会更换，自动化产线是专用设备、没法泛化，所以只能靠人工组装，根源在于人工成本。Arda 的目标是让用户把产品设计上传到云端，7 天内设计并重新配置一条自动化产线。他认为装配线属于“封闭世界”的机器人问题，单臂或双臂加摄像头就够用，不需要人形机器人；难点不在机械臂精度，而在每年重新设计产线设备的资本开支，以及“鲁布·戈德堡机械”式的设计和标定工作。Arda 先和 Anduril 合作，为制造工程师打造一个统一的 IDE 和数据结构（相当于制造领域的 Git），再在上面叠加 Agent，定位类似制造业的 Cursor。第一位用户把一个执行器的虚拟装配从几天缩短到 90 分钟；现在 Arda 已部署到 Anduril 全部产品线，正在参与 Fury 协同作战飞机项目。技术上不自训大模型，而是让前沿模型当编排者，调用运动规划、CAD 检查等专用工具。 在 GTM 上，他强调 FDE 是一种产品策略，…",
           "tags": [
-            "Claude",
             "OpenAI",
             "Agent",
-            "Coding"
+            "Product",
+            "Research"
           ],
-          "url": "https://www.youtube.com/watch?v=qjPcaZf_plo",
-          "publishedAt": "2026-11-26T22:44:44.000Z",
+          "url": "https://www.youtube.com/watch?v=_wLzJINt9iQ",
+          "publishedAt": "2026-11-19T11:44:00.000Z",
           "handle": ""
         }
       ]

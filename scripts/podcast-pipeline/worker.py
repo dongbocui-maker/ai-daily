@@ -69,6 +69,32 @@ def now_iso() -> str:
     return datetime.now(SHANGHAI).isoformat(timespec="seconds")
 
 
+def openclaw_env() -> dict[str, str]:
+    """openclaw CLI 是 node 脚本；系统 crontab 的 PATH 里没有 nvm 装的 node，
+    直接调用会报 `exec: node: not found`（2026-10-26、2026-11-29 通知发不出去的原因）。
+    这里找到 node 所在目录并前置到 PATH，只作用于 openclaw 子进程。"""
+    node = shutil.which("node")
+    if not node:
+        candidates = sorted(Path("/root/.nvm/versions/node").glob("*/bin/node"), reverse=True)
+        candidates += [Path("/usr/local/bin/node"), Path("/usr/bin/node")]
+        for cand in candidates:
+            if cand.is_file() and os.access(cand, os.X_OK):
+                node = str(cand)
+                break
+    if not node:
+        return {}
+    return {"PATH": f"{Path(node).parent}{os.pathsep}{os.environ.get('PATH', '')}"}
+
+
+def send_feishu_to_jason(message: str) -> CmdResult:
+    return run([
+        "openclaw", "message", "send",
+        "--channel", "feishu",
+        "--target", JASON_FEISHU_TARGET,
+        "--message", message,
+    ], timeout=60, env_extra=openclaw_env())
+
+
 def append_agent_action(state: dict, action: str, status: str, summary: str, notes: str | None = None) -> None:
     """把 worker 关键动作写入跨 session 行动日志。失败不影响主流程。"""
     try:
@@ -112,12 +138,7 @@ def notify_intervention(state: dict, status: str) -> None:
         f"错误: {last_error[:500]}\n"
         f"已停止自动重试，避免误发布。"
     )
-    r = run([
-        "openclaw", "message", "send",
-        "--channel", "feishu",
-        "--target", JASON_FEISHU_TARGET,
-        "--message", message,
-    ], timeout=60)
+    r = send_feishu_to_jason(message)
     if r.ok:
         data["intervention_notified"] = True
         S.save_atomic(state)
@@ -497,12 +518,7 @@ def notify_published(state: dict) -> None:
         f"页面: https://aidigest.club/reads/{slug}/\n"
         f"（站点部署约需 1-3 分钟生效）"
     )
-    r = run([
-        "openclaw", "message", "send",
-        "--channel", "feishu",
-        "--target", JASON_FEISHU_TARGET,
-        "--message", message,
-    ], timeout=60)
+    r = send_feishu_to_jason(message)
     if r.ok:
         data["published_notified"] = True
         S.save_atomic(state)

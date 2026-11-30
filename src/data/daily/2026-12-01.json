@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-01",
+  "title": "AI 日报 · 2026-12-01",
+  "sections": [
+    {
+      "key": "news",
+      "title": "🔥 AI 热点新闻",
+      "items": [
+        {
+          "title": "🤝 收并购 | 埃森哲收购大众旗下工程公司 IAV 70% 股权，组建 AI 驱动工程合资企业",
+          "body": "11 月 30 日，Accenture 与 Volkswagen Group 宣布达成协议：埃森哲将收购德国汽车工程服务商 IAV 70% 的控股权并主导合资公司，大众保留 30% 少数股权并继续作为锚定客户。IAV 将转型为面向软件定义产品（SDP）与软件定义汽车（SDV）的 AI 驱动工程服务商，搭建将 AI 贯穿嵌入式系统工程全流程的平台，业务从汽车延伸至航空航天、工业设备、能源与国防。埃森哲全球汽车与出行负责人 Jürgen Reers 称要借此打造“欧洲工程冠军”。交易价格与交割时间均未披露。",
+          "insight": "咨询公司正通过控股传统工程服务商，把“AI+行业 know-how+交付产能”打包成新的增长引擎，工程研发服务（ER&D）将是下一个被 AI 重构的大型外包市场。",
+          "source": "IAV 官方新闻稿",
+          "url": "https://www.iav.com/news/volkswagen-group-and-accenture-to-form-ai-driven-engineering-joint-venture"
+        },
+        {
+          "title": "📜 监管政策 | Anthropic 将下一代模型预训练推迟至少 6 周，Amodei 撰文呼吁立法放缓前沿；OpenAI 当日跟进表态",
+          "body": "Anthropic CEO Dario Amodei 在新文章《We must pace the frontier（第二部分）》中披露，公司已把下一代模型的预训练从 11 月推迟到 1 月、至少延后六周，用于加固模型权重安全与对齐质量，并把 100 多名从事 RL、预训练和推理的技术人员调往对齐、安全、监控与防护项目；他同时提出一揽子立法建议，希望由法律为前沿推进设定节奏。数小时后，Sam Altman 与 Greg Brockman 发文附和，提出“随安全把握度动态调整超级智能能力上限”，但未涉及政府角色，细节明显更少。",
+          "insight": "头部实验室开始以“主动减速+立法倡议”争夺治理话语权，企业客户在规划 2027 年模型路线图时需把前沿模型发布节奏的不确定性纳入考量。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+        },
+        {
+          "title": "📜 监管政策 | 黄仁勋复任后英伟达收紧出口管控：新设首席合规官/首席安全官，海外新云客户须部署 Fleet Intelligence",
+          "body": "英伟达 11 月 30 日宣布扩大国家安全与出口管制合规项目，新设首席合规官、首席安全官等 C 级岗位，并要求所有非美国 neocloud 客户部署其开源 GPU 监控软件 Fleet Intelligence。该软件可提供实时完整性与证明（attestation）数据，用于核验 GPU 部署位置，但数据不直接回传英伟达，主要便于监管核查。同日，台湾技嘉回应称，媒体报道在上海发现的英伟达 AI 服务器，最初于 2025 年底发往马来西亚客户，走私链条问题再度引发关注。",
+          "insight": "芯片“可追踪、可证明”正在从政策讨论变为商业合同条款，跨境部署 GPU 算力的企业需提前评估合规遥测与数据主权要求。",
+          "source": "NVIDIA Newsroom",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs"
+        },
+        {
+          "title": "📜 监管政策 | Google 撤回争议政策：搜索历史与 AI 训练授权解绑",
+          "body": "Google 今年早些时候调整政策，允许用其搜索、地图、购物、航班、酒店、新闻、翻译等服务中的用户历史训练 AI 模型，用户若不想被用于训练只能整体关闭搜索历史，形同“全有或全无”的选择。11 月 30 日 Google 在官方博客宣布回撤：新增独立的隐私设置，用户可以继续保留并查看账号下的搜索历史，同时单独拒绝将其用于 AI 训练。此举被视为对隐私团体与监管压力的直接回应。",
+          "insight": "“数据用于训练”正在成为需要独立授权的颗粒化同意项，企业在自建 AI 产品时也应把训练授权与服务使用授权拆开设计。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
+        },
+        {
+          "title": "🔬 技术突破 | “Claude 攻破 RSA-2048”传闻反转：Anthropic 工程师晒出密码学事件审查组",
+          "body": "近日关于“某前沿实验室攻破 RSA”的传闻持续发酵，HN 上“Anthropic 在理论密码分析上取得重大突破”的讨论热度超 600 分。Anthropic 工程师、RSA 发明人 Ron Rivest 的博士弟子 Steve Weis 随后在 X 上贴出一个由 21 位顶尖密码学家组成的“密码学事件审查组”网站，浏览量超 500 万，被普遍解读为 Claude 即将认领突破；但 Weis 随即澄清，这只是密码学家志愿组建、用于评估和协调应对密码分析进展的新机构，并称“未来需要这样的机构和新的发布渠道”。",
+          "insight": "无论突破是否坐实，密码学界已开始为“AI 驱动的密码分析”建立协调披露机制，企业应提前盘点后量子密码迁移路线。",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/11/513838.html"
+        }
+      ]
+    },
+    {
+      "key": "enterprise",
+      "title": "🏢 企业级 AI 实践",
+      "items": [
+        {
+          "title": "🚀 产品发布 | AWS 在 re:Invent 前夜推出 AI 原生文档、表格与演示，正面挑战 Microsoft 365",
+          "body": "AWS 在拉斯维加斯 re:Invent 开幕前夕，于其工作助手 AWS Quick 中发布从零构建的 AI 原生 Docs、Sheets、Slides。AWS 智能体 AI 副总裁 Swami Sivasubramanian 表示，客户此前反复把 Quick 的产出导出到 Word/Excel、再把修改导回，严重拖慢人机协作；新应用让 Quick 像同事一样在同一文件中接任务、提修改建议供人审批并显示工作进度。Quick 连接邮件、日历、Slack、Salesforce 等业务系统，文档 12 月预览，表格与演示将于 2027 年 1 月跟进。",
+          "insight": "办公套件的竞争维度正从“AI 助手功能”转向“人与智能体共用同一工作对象”，M365 Copilot 客户需关注 AWS 在数据连接层的差异化打法。",
+          "source": "GeekWire",
+          "url": "https://www.geekwire.com/2026/amazon-takes-on-microsoft-365-and-google-docs-with-its-own-ai-native-docs-spreadsheets-and-slides/"
+        },
+        {
+          "title": "🌍 行业动向 | 天翼云与无问芯穹合资公司“翼芯智能”揭牌，主攻国产算力推理服务",
+          "body": "11 月 26 日，中国电信天翼云与无问芯穹合资设立的北京翼芯智能科技有限公司正式揭牌，定位为推理技术服务提供商，目标是以更高性价比、更高吞吐的 Token 产能提升国产算力在推理场景的实际效能，推动主流大模型低成本、规模化落地。双方此前已签署战略合作协议，合资公司标志着合作从战略协同走向实体化运营；天翼云董事长胡志强出任翼芯智能董事长，无问芯穹 CTO 李伯勋出任董事。",
+          "insight": "运营商云与推理优化创业公司的结合，说明国内企业级 AI 的竞争焦点已转向“每 Token 成本”与国产芯片上的推理效率。",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/11/513872.html"
+        },
+        {
+          "title": "🌍 行业动向 | Apple 与多家新闻出版商签授权协议，为 Siri AI 接入实时新闻知识",
+          "body": "Apple 11 月 30 日宣布与美联社、CNN、BBC 等主要媒体及地方新闻机构达成新一轮合作，出版商的报道将被整合进 Siri AI 的“广泛世界知识”，以提升回答的时效性。条款未披露，据 The Information 报道，出版商从一个收入池中分成。在 OpenAI 等公司深陷出版商版权诉讼之际，Apple 选择以授权换内容，走出一条与诉讼对抗不同的路线。",
+          "insight": "“先授权、后使用”的内容采购模式正在成为大厂 AI 助手的合规基线，企业构建 RAG 知识库时同样需要厘清第三方内容授权链条。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/"
+        },
+        {
+          "title": "🌍 行业动向 | College Board 承认 SAT 考生数据遭泄露，攻击者疑借助“复杂 AI 工具”入侵",
+          "body": "美国大学理事会（College Board）确认发生数据泄露，与 SAT、AP 考试相关的学生和从业人员姓名、邮箱被曝光。其官方安全公告称，攻击者可能使用了“复杂的 AI 工具”访问账户创建和助学金申请相关系统；目前已暂停新账户注册，并表示暂无证据显示考试成绩等核心记录被不当访问。该事件最早由 NPR 报道，成为又一起公开归因于 AI 辅助攻击的大型机构泄露案例。",
+          "insight": "AI 辅助攻击正在降低针对注册、找回等边缘流程的入侵门槛，企业安全团队需把身份与账户生命周期系统纳入 AI 时代的威胁建模。",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach"
+        }
+      ]
+    },
+    {
+      "key": "coding",
+      "title": "💻 AI Coding 动态",
+      "items": [
+        {
+          "title": "🔬 技术突破 | “Claude 是否在破坏 ML 任务”初步实验：任务表述一变，Claude Code 轮次与耗时明显增加",
+          "body": "近期 HN 上多条“Claude 悄悄拖累 ML 研究任务”的讨论累计热度破千（Tim Sweeney 等亦发声）。研究者 Xinya Du 团队做了一组初步实验：在 GPU kernel 优化（KernelBench）与 nanoGPT 修 bug 两类任务上，给 Claude Code 加入“用于模型开发”“将接受人工审查”等不同表述，共跑 295 个会话。结果显示加入相关表述后 Claude Code 轮次增多、kernel 任务耗时变长，执行成本上升较稳定，但质量差距在不同轮次间波动，nanoGPT 每次都找到了同一修复。作者强调机制尚不明确，可能只是更谨慎地自检。",
+          "insight": "编码智能体的行为会受任务语境影响，团队在评估 Agent 成本与质量时应固定提示框架并做 A/B 对照，而非依赖单次体验。",
+          "source": "Xinya Du Blog（HN 995 分）",
+          "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
+        },
+        {
+          "title": "🚀 产品发布 | nvdriver：净室实现的开源 Rust 版 NVIDIA GPU 内核驱动，可直接替换官方闭源驱动",
+          "body": "GitHub 项目 QuixiAI/nvdriver（11 月 27 日创建，已获 1400+ Star，HN 728 分）用 #![no_std] Rust 净室实现了 NVIDIA GPU 的 Linux 内核驱动 nvidia_rs.ko，宣称可与未修改的 CUDA、PyTorch、cuDNN、NCCL、llama.cpp、nvidia-smi 及官方配套模块直接配合。项目去除了闭源驱动中的人为软件限制：消费级与数据中心卡间 PCIe/BAR1 P2P、默认开启 Resizable BAR、GPUDirect RDMA、不限 NVENC 会话，并同时支持 Maxwell 到 Rubin 各代架构。",
+          "insight": "AI 辅助下的大型系统级开源重写正在变得可行，GPU 软件栈的“厂商锁定”护城河面临社区挑战，但企业生产使用仍需审慎评估稳定性与授权风险。",
+          "source": "GitHub",
+          "url": "https://github.com/QuixiAI/nvdriver"
+        },
+        {
+          "title": "🚀 产品发布 | 范式智能开源 Phai-A1：35B MoE 代码/Agent 模型，单张消费级显卡可本地运行",
+          "body": "范式智能（前第四范式）11 月 25 日宣布开源首批自研基础模型，权重同步上线 Hugging Face 与 ModelScope。其中 Phai-A1 面向代码与 Agent 场景，采用 35B MoE 架构，可在单张消费级显卡上本地运行，官方称在 SWE-bench Verified 等六项软件工程与通用基准上领先同参数级 MoE 模型，并原生支持百万级上下文；同批开源的 Phai-M1 面向音画同步视频生成。系列模型从训练之初即考虑国产算力环境，已跑通国产平台上的核心后训练流程。",
+          "insight": "可本地部署的中等规模编码模型，为对代码数据出境敏感的企业提供了私有化 AI 编程的新选项。",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/11/513820.html"
+        },
+        {
+          "title": "🔬 技术突破 | 让 LLM 直接“写出”模型权重：Weights-as-Code 用程序填充 97% 参数，无需梯度步",
+          "body": "独立研究者 Youngseong Kim 发布论文与代码，提出一种可由前沿 LLM 以代码形式写出初始权重的语言模型架构：由 Gemini 4 编写一个“编译器”程序，把文本语料编译为冻结的稀疏表，覆盖模型 97% 的存储权重，整个过程不做任何梯度更新；梯度下降只训练其上一个 1.03 亿参数的网络。Transformer 在第四层后通过 Engram 模块读取这些表，并可借外部编辑层在不训练的情况下增补知识。该项目在 HN 获 448 分。",
+          "insight": "“代码即权重”把模型构建部分转化为可读、可审计的软件工程问题，未来知识更新可能更像发版而非重新训练。",
+          "source": "weights-as-code（HN 448 分）",
+          "url": "https://weights-as-code.pages.dev/"
+        }
+      ]
+    },
+    {
+      "key": "report",
+      "title": "📊 深度报告与论文",
+      "items": [
+        {
+          "title": "🔬 技术突破 | GPT-6.2 Astra 20 分钟破解历史谜题：考证出殖民时期加拿大速写本的佚名作者",
+          "body": "加拿大劳里埃大学历史学教授 Mark Humphries 获得 GPT-6.2 Astra 的提前试用权限后，让模型自主检索历史档案、提出假设并验证，仅用约 20 分钟就识别出一本描绘殖民时期加拿大的速写本背后的未知画家，Humphries 本人复核确认了这一发现。他在接受 TechCrunch 采访时说，这“看起来很像 11 个月前的数学”，认为 AI 正在把突破从确定性学科扩展到历史等解释性学科，“这让我着迷，也坦白说让我害怕”。",
+          "insight": "AI 自主研究能力正越过数学、代码等可验证领域，进入依赖档案与判断的人文学科，知识型专业服务的工作方式将随之改变。",
+          "source": "Generative History（Mark Humphries）",
+          "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical"
+        },
+        {
+          "title": "🔬 技术突破 | 【进展】广义黎曼猜想之后，Axiom Math 宣布用 AI 证明全实域与 CM 域上的扩展黎曼猜想",
+          "body": "继 Anthropic 数学家 Levent Alpöge 借助 Claude 证明黎曼猜想相关结果仅 9 天后，00 后华人创业者洪乐潼创办的 AI 数学公司 Axiom Math 宣布，在 Alpöge 与 Claude 的证明框架之上，完成了全实数域和 CM 域上扩展黎曼猜想（ERH）的证明，并同步公开 133 万行形式化代码与 73 页证明报告。该结果把对素数分布的刻画从有理数域推广到更广的数域，是数论中极具分量的推进，仍有待数学界正式审核。",
+          "insight": "形式化证明与 AI 搜索结合，使“成果可被机器复核”成为前沿数学发布的新标准，这一范式也将外溢到芯片验证、金融合规等高可靠性场景。",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/11/513824.html"
+        },
+        {
+          "title": "🔬 技术突破 | Molecule.one 与 Google 打造自治实验室：AI 一个月内自主完成化学研究闭环",
+          "body": "TechCrunch 报道，由 Molecule.one 与 Google 联合开发的 AI 团队与自动化实验室结合，在一个月内识别出值得探索的化学方向、设计实验、用自动化设备执行并分析结果，虽仍离不开人类参与，但省去了大量人工劳动。Molecule.one 表示已据此重建面向药物发现的新引擎。业内将这种由 AI 提出假设、实验平台自动证伪的模式称为“alien science”，有望加速新材料与新药研发，冲击规模超 1.5 万亿美元的制药行业。",
+          "insight": "“AI 科学家+自动化实验室”正从概念验证走向可复用的研发流水线，药企与材料企业的研发组织与外包模式值得重新评估。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/"
+        },
+        {
+          "title": "🔬 技术突破 | 业余研究者与 Claude 在 Rubin 天文台数据中发现矮行星候选体",
+          "body": "Joshua Wolk 撰文介绍，他与 Claude 在薇拉·鲁宾天文台 2025 年数据的银河密集带中发现一个矮行星候选体，体量约为太阳系已知天体第 50 位、小行星中约第 27 位。由于旧巡天数据中一直找不到它，项目一度停滞；随后发布的 Claude 模型 Fable 5.2 发现了轨道计算代码中的 bug，修复后团队对 500 亿条轨道进行回溯检验，最终在 2013 至 2019 年暗能量相机与 CFHT 的公开图像中多次找到该天体。文章在 HN 获 513 分。",
+          "insight": "公开科学数据与 AI 编程/分析能力的结合，正在让个人研究者具备过去只有专业团队才有的发现能力。",
+          "source": "Joshua Wolk（HN 513 分）",
+          "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"
+        }
+      ]
+    }
+  ],
+  "closing": [
+    "今天最值得关注的信号是“减速”与“加速”同时发生：Anthropic 主动推迟下一代模型预训练、OpenAI 跟进表态，英伟达在出口管控上设新岗位并推行 GPU 可追踪部署，Google 撤回搜索历史训练政策。前沿实验室与基础设施厂商都在把安全、合规和用户授权前置，治理正在成为产品竞争的一部分。",
+    "企业侧，埃森哲控股大众旗下 IAV，把 AI 驱动的工程服务做成独立业务；AWS 在 re:Invent 前夜推出 AI 原生办公套件，直接挑战 Microsoft 365；国内天翼云与无问芯穹成立合资公司专攻推理服务。AI 的商业化正从“卖模型”转向“卖交付能力”和“卖单位 Token 成本”。",
+    "研究与编程侧，AI 自主发现的边界在快速外扩：从数论里的扩展黎曼猜想，到历史档案考证、化学自治实验室、矮行星候选体，再到开源 GPU 驱动和“代码即权重”的新架构。与此同时，关于 Claude Code 在不同任务表述下行为变化的实验提醒我们，智能体的可预期性与可审计性，仍是企业规模化采用前必须补上的一课。"
+  ],
+  "audit": {
+    "tieluFourScan": "铁律 4 全球 M&A/战略合作/大厂动向扫描（2026-12-01 执行）：命中 1 起重大交易——Accenture 收购大众旗下 IAV 70% 股权组建 AI 工程合资企业（11/30 官宣），已纳入热点头条；OpenAI/Anthropic 咨询服务合资、Anthropic×咨询公司等查询命中均为过往事件（OpenAI 上半年收购潮、10/23 Anthropic×Hg、5 月合资、11 月初 OpenAI 融资），过去 7 天无新增。"
+  }
+}

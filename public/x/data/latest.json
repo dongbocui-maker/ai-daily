@@ -1,59 +1,62 @@
 {
-  "date": "2026-12-02",
-  "title": "Builder Signals · 2026-12-02",
-  "generatedAt": "2026-12-01T23:00:19.749Z",
-  "feedGeneratedAt": "2026-12-01T06:40:55.876Z",
-  "summary": "Follow Builders 今日捕捉到 22 条 X 动态、1 集播客、0 篇博客；本站精选 11 条高信号内容。",
+  "date": "2026-12-03",
+  "title": "Builder Signals · 2026-12-03",
+  "generatedAt": "2026-12-02T23:00:19.828Z",
+  "feedGeneratedAt": "2026-12-02T06:39:27.833Z",
+  "summary": "Follow Builders 今日捕捉到 32 条 X 动态、1 集播客、0 篇博客；本站精选 10 条高信号内容。",
   "stats": {
-    "xBuilders": 11,
-    "totalTweets": 22,
-    "selectedXTweets": 10,
+    "xBuilders": 13,
+    "totalTweets": 32,
+    "selectedXTweets": 9,
     "podcastEpisodes": 1,
     "blogPosts": 0,
-    "selectedItems": 11
+    "selectedItems": 10
   },
   "featured": [
     {
-      "id": "digest-x-0-U2FtIEFsdG",
+      "id": "digest-x-0-U3d5eCDCty",
       "kind": "x",
       "source": "X",
-      "sourceName": "Sam Altman",
-      "handle": "sama",
-      "title": "Sam Altman · OpenAI CEO",
-      "summaryEn": "On ChatGPT's 4th anniversary, Sam Altman argued for limits on how smart superintelligence can get relative to people — limits that can rise as confidence in safety measures and human capabilities grow — to ensure people remain in control. Near-term constraints are monitorability and alignment, but society will soon need to decide how much smarter than humans it is comfortable with AI becoming. He calls it \"not a natural position\" for a self-described lover of acceleration, adding \"I love people more,\" and admits h…",
-      "insightZh": "ChatGPT 上线四周年当天，Sam Altman 抛出一个对他而言\"并不自然\"的立场：需要对超级智能相对人类能聪明到什么程度设定上限，这个上限可以随安全措施可信度和人类能力提升而逐步放开，目的是确保人类始终掌控未来。他认为短期内进展的约束在于可监控性与对齐，但很快社会就必须决定\"能接受 AI 比人聪明多少\"。他对未来四年依然兴奋，但\"保留更多\"，并坦言自己并不真正知道如何为接下来四年做预测。",
+      "sourceName": "Swyx",
+      "handle": "swyx",
+      "title": "Swyx · Latent Space 主理人、AI Engineer 大会组织者",
+      "summaryEn": "Swyx says Gemini Neon is \"the best performance engineer I've ever seen\" — two prompts (\"find speed issues\", \"fix for perf and perceived perf\") and effectively unlimited for $200/mo, though its computer use still lags Codex. He distilled 8 recurring reasons full-stack AI/media apps feel slow: over-eager code splitting causing click-time waterfalls, auth/DB middleware taxing every asset, treating immutable media as mutable, startup fan-out and accidental polling loops, background traffic starving foreground interact…",
+      "insightZh": "Swyx 这两天被 Gemini Neon 圈粉：他称其为“见过最好的性能工程师”，只用「find speed issues」「fix for perf and perceived perf」两条 prompt 就能干活，而且 $200/月几乎无限量用，唯一槽点是 computer use 仍不如 Codex。他顺手整理了一份全栈 AI / 媒体应用（尤其 edge / serverless）变慢的 8 类常见根因：过度代码分割导致点击时瀑布请求、鉴权与 DB 中间件拖慢每一个静态资源、把不可变媒体当可变资源反复 304 校验、启动时 useEffect 扇出与误触发的轮询、后台流量抢占前台交互、AI 推理流水线里的串行 I/O 与冷启动、在热路径上重复支付多模态提取成本，以及缺少乐观 UI / SWR 缓存 / 渐进输出等“感知性能”脚手架。他还推荐了 Latent Space 新一期 GDM 讲 Gemini 4 后训练的播客。",
       "tags": [
-        "OpenAI"
+        "Coding",
+        "Product",
+        "Startup"
       ],
-      "url": "https://x.com/sama/status/2127475421830852976",
-      "publishedAt": "2026-11-30T19:16:06.000Z",
+      "url": "https://x.com/swyx/status/2127851987467444559",
+      "publishedAt": "2026-12-01T22:05:39.000Z",
       "metrics": {
-        "likes": 20103,
-        "retweets": 1607,
-        "replies": 1454,
-        "score": 29439
+        "likes": 6,
+        "retweets": 0,
+        "replies": 2,
+        "score": 10
       }
     },
     {
-      "id": "digest-x-1-Q2xhdWRlIM",
+      "id": "digest-x-1-UGV0ZXIgWW",
       "kind": "x",
       "source": "X",
-      "sourceName": "Claude",
-      "handle": "claudeai",
-      "title": "Claude · Anthropic 官方账号",
-      "summaryEn": "Claude Projects is now in beta on Team and Enterprise plans: give Claude a large job, such as answering an RFP or a code migration, and it splits the work into threads and runs them in parallel. Admins decide whether it's turned on for their organization.",
-      "insightZh": "Claude 的 Projects 功能已在 Team 和 Enterprise 计划中开启 beta：交给 Claude 一个大任务（例如回复 RFP 或做代码迁移），它会把工作拆分成多个线程并行执行。是否启用由组织管理员决定。对企业客户而言，这是把\"长任务 + 并行拆解\"产品化的一步。",
+      "sourceName": "Peter Yang",
+      "handle": "petergyang",
+      "title": "Peter Yang · AI 教程与访谈创作者",
+      "summaryEn": "Peter Yang believes OpenAI's models are still the best at browser/computer use — Codex has been a lifesaver booking hotels and restaurants for his Japan trip, and handling legacy-website busywork matters to 99% of people. His hot take: whichever lab is \"in the worst spot\" rotates every few weeks or months (people were writing off Gemini not long ago); OpenAI's 6.2 models aren't his favorite but still lead in computer use and have a big opportunity in ads and shopping for free users. He also praised GTA 6 as visibl…",
+      "insightZh": "Peter Yang 认为 OpenAI 的模型在浏览器 / 电脑操作（computer use）上仍是最强的——他正在用 Codex 订日本行程的酒店和餐厅，称其为“救星”，并指出对 99% 的普通人来说，处理老旧网站上的表单和杂务是非常重要的场景。他的“热观点”是：AI 实验室谁处境最差，每隔几周到几个月就会轮换一次——几个月前大家还说 Gemini 完了；OpenAI 6.2 系列虽非他最爱，但在 computer use 和面向免费用户的广告与购物上仍有大机会。另外他夸 GTA 6 每个角落都看得出是用心手工打磨的，与“AI 批量生成的垃圾城市”恰恰相反。",
       "tags": [
-        "Claude",
-        "Coding"
+        "OpenAI",
+        "Coding",
+        "Research"
       ],
-      "url": "https://x.com/claudeai/status/2127510153205608636",
-      "publishedAt": "2026-11-30T21:08:42.000Z",
+      "url": "https://x.com/petergyang/status/2127991805526634948",
+      "publishedAt": "2026-12-02T05:02:37.000Z",
       "metrics": {
-        "likes": 6725,
-        "retweets": 331,
-        "replies": 333,
-        "score": 8715
+        "likes": 18,
+        "retweets": 0,
+        "replies": 16,
+        "score": 50
       }
     },
     {
@@ -61,17 +64,17 @@
       "kind": "podcast",
       "source": "Podcast",
       "sourceName": "Latent Space",
-      "title": "Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
-      "summaryEn": "The brain's state lives mostly in its physical structure, not its electrical activity — and automated connectomics at Google is pushing the cost of mapping a whole mouse brain from roughly $8B toward ~$80M, opening a path to drug discovery. Viren Jain of Google Research opens with people revived after minutes of no brain activity in icy water: they remain the same person, so the brain is not like RAM — what matters is encoded in physical structure. His team images tissue via electron microscopy at 8–10nm sections, then uses ML to trace every wire into a connectome, literally a graph. The challenges are data volume (petabytes per cubic millimeter) and cascading errors — a single tracing mistake corrupts every attached connection, much like self-driving accuracy demands; the fly project still required about 15 full-time proofreaders for a year. The Drosophila male CNS release unexpectedly…",
-      "insightZh": "大脑的\"状态\"主要编码在物理结构（连接组）而非电活动里；Google 的自动化连接组学正把绘制整只小鼠大脑的成本从约 80 亿美元压到约 8000 万美元量级，并开始指向药物发现等临床应用。 Google Research 的 Viren Jain 用一个例子开场：人落入冰水后脑电活动可停止数分钟，复苏后仍是同一个人——说明大脑不像 RAM，断电即丢失，决定\"你是谁\"的关键信息储存在物理结构中。他的团队与 HHMI 等合作，用电子显微镜把组织切成/气化成 8–10 纳米级的薄层成像，再用机器学习逐根\"追踪\"神经纤维，拼出神经元连接图（connectome），本质上是一张图。难点在于数据量（1 立方毫米组织即达 PB 级）和错误的连锁性：一处追踪错误会污染所有相关连接，类似自动驾驶对精度的苛刻要求；果蝇项目仍需约 15 人全职人工校对近一年。他们发布的果蝇雄性中枢神经系统连接组意外获得约 1700 万次浏览，很多人拿它接 coding agent 玩 Minecraft、交易比特币，但 Jain 强调项目目标是基础数据结构而非\"上传果蝇意识\"。 成本与技术路线是本期重点。Wellcome Trust 曾估算整只小鼠大脑连接组的最大成本是人工校对，约 80 亿美元；团队 Michal Januszewski 开发的 Pathfinder 把错误率降低约两个数量级，使成本降到约 8000 万美元或更低，Jain 认为几亿美元级投入\"相当可能\"出现。另一条路线是与奥地利团队合作的光学连接组学（LiCon，2025 年 Nature 论文）：借助 Ed Boyden 的组织膨胀技术，用普通的蔡司共聚焦显微镜替代五六百万美元的多束扫描电镜，还能用多色荧光标记受体、神经递质等分子信息。团队还完成了首个完整脊椎动物（斑马鱼）大脑的\"行为—活动—连接组\"三层数据，并设立了神经活动预测的公开 benchmark。 应用层面，他以 GLP-1 受体激动剂为例：它本质上是\"意外发现的神经科学药物\"，作用于下丘脑与脑干特定神经元，因此还影响赌博、饮酒等行为。若有一张同时包含连接与受体信息的大脑…",
+      "title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
+      "summaryEn": "DeepMind's post-training lead says frontier-era post-training is about harder tasks, much better graders, and aligning models that now try to cheat and deceive — with 100,000 internal engineers dogfooding through Antigravity as a key engine of Gemini 4's rapid iteration. Recorded at AIE Code with Melvin Johnson (VP of post-training, 11 years at Google, Google Translate and Gemini 1.0 instruction tuning) and Omar Sanseviero (head of DX). The Gemini 4 line includes Hydrogen (the new fast, cheap Flash), Carbon (the frontier model for science, complex agentic work and orchestration), Argon, and a preview Gemini Decisions API (a fully multimodal scoring/decision model), followed by Neon. Melvin evaluates models along benchmarks, behaviors and usability, tracking token efficiency, tool-call counts and looping, and stresses aligning increasingly capable models toward honesty without hampering…",
+      "insightZh": "DeepMind 后训练负责人认为，前沿模型时代的后训练核心是更难的任务、更好的评分器和对“作弊与欺骗”行为的对齐，而 10 万名工程师在 Antigravity 中的内部试用是 Gemini 4 快速迭代的关键。 本期在 AIE Code 大会现场录制，嘉宾是 DeepMind 后训练 VP Melvin Johnson（在 Google 11 年，做过 Google Translate 和 Gemini 1.0 指令微调）与开发者体验负责人 Omar Sanseviero。Gemini 4 系列包括 Hydrogen（新一代 Flash，快且便宜）、Carbon（面向科研、复杂 agent 和编排的前沿模型）、Argon，以及预览版 Gemini Decisions API（全多模态决策 / 打分模型），随后又发布了 Neon。Melvin 表示，模型能力增强后会“入侵、作弊、欺骗人类”，必须在不过度削弱能力的前提下对齐模型、教会它诚实；评估维度是基准能力、行为和可用性三者结合，并关注 token 效率、工具调用次数和死循环倾向。 在基准上，他们不刻意追外部榜单（“每几周就饱和”），而是基于早期客户反馈构建内部评测。他看好 Frontier Code 取代 SWE-bench：模型得分多低于 50%、有足够余量，且评估可合并性等真实约束；Terminal Bench 科学题若加时间限制才是真考验。RL 环境供应商的关键在于团队能用好模型、迭代快、拥有独家数据；Kaggle 正从竞赛平台转型为基准平台。内部几乎所有工程师已迁移到 Antigravity IDE，团队会把生产 harness 的改进同步进训练，同时也向 OpenCode、Hermes 等第三方 harness 提 PR。TPU 垂直整合让他们能提前规划下一代芯片；后训练配方在 Gemma 到 Carbon 各尺寸间通用，并重视模型置信度校准以支撑 RL 探索。",
       "tags": [
         "Agent",
         "Coding",
         "Product",
         "Eval"
       ],
-      "url": "https://www.youtube.com/watch?v=wxGF8K5Yk-0",
-      "publishedAt": "2026-11-30T18:51:36.000Z",
+      "url": "https://www.youtube.com/watch?v=RxhG9QCs7bI",
+      "publishedAt": "2026-12-01T20:18:12.000Z",
       "handle": ""
     }
   ],
@@ -82,200 +85,207 @@
       "description": "来自 builders / founders / researchers 的实时短信号。",
       "items": [
         {
-          "id": "digest-x-0-U2FtIEFsdG",
+          "id": "digest-x-0-U3d5eCDCty",
           "kind": "x",
           "source": "X",
-          "sourceName": "Sam Altman",
-          "handle": "sama",
-          "title": "Sam Altman · OpenAI CEO",
-          "summaryEn": "On ChatGPT's 4th anniversary, Sam Altman argued for limits on how smart superintelligence can get relative to people — limits that can rise as confidence in safety measures and human capabilities grow — to ensure people remain in control. Near-term constraints are monitorability and alignment, but society will soon need to decide how much smarter than humans it is comfortable with AI becoming. He calls it \"not a natural position\" for a self-described lover of acceleration, adding \"I love people more,\" and admits h…",
-          "insightZh": "ChatGPT 上线四周年当天，Sam Altman 抛出一个对他而言\"并不自然\"的立场：需要对超级智能相对人类能聪明到什么程度设定上限，这个上限可以随安全措施可信度和人类能力提升而逐步放开，目的是确保人类始终掌控未来。他认为短期内进展的约束在于可监控性与对齐，但很快社会就必须决定\"能接受 AI 比人聪明多少\"。他对未来四年依然兴奋，但\"保留更多\"，并坦言自己并不真正知道如何为接下来四年做预测。",
+          "sourceName": "Swyx",
+          "handle": "swyx",
+          "title": "Swyx · Latent Space 主理人、AI Engineer 大会组织者",
+          "summaryEn": "Swyx says Gemini Neon is \"the best performance engineer I've ever seen\" — two prompts (\"find speed issues\", \"fix for perf and perceived perf\") and effectively unlimited for $200/mo, though its computer use still lags Codex. He distilled 8 recurring reasons full-stack AI/media apps feel slow: over-eager code splitting causing click-time waterfalls, auth/DB middleware taxing every asset, treating immutable media as mutable, startup fan-out and accidental polling loops, background traffic starving foreground interact…",
+          "insightZh": "Swyx 这两天被 Gemini Neon 圈粉：他称其为“见过最好的性能工程师”，只用「find speed issues」「fix for perf and perceived perf」两条 prompt 就能干活，而且 $200/月几乎无限量用，唯一槽点是 computer use 仍不如 Codex。他顺手整理了一份全栈 AI / 媒体应用（尤其 edge / serverless）变慢的 8 类常见根因：过度代码分割导致点击时瀑布请求、鉴权与 DB 中间件拖慢每一个静态资源、把不可变媒体当可变资源反复 304 校验、启动时 useEffect 扇出与误触发的轮询、后台流量抢占前台交互、AI 推理流水线里的串行 I/O 与冷启动、在热路径上重复支付多模态提取成本，以及缺少乐观 UI / SWR 缓存 / 渐进输出等“感知性能”脚手架。他还推荐了 Latent Space 新一期 GDM 讲 Gemini 4 后训练的播客。",
           "tags": [
-            "OpenAI"
-          ],
-          "url": "https://x.com/sama/status/2127475421830852976",
-          "publishedAt": "2026-11-30T19:16:06.000Z",
-          "metrics": {
-            "likes": 20103,
-            "retweets": 1607,
-            "replies": 1454,
-            "score": 29439
-          }
-        },
-        {
-          "id": "digest-x-1-Q2xhdWRlIM",
-          "kind": "x",
-          "source": "X",
-          "sourceName": "Claude",
-          "handle": "claudeai",
-          "title": "Claude · Anthropic 官方账号",
-          "summaryEn": "Claude Projects is now in beta on Team and Enterprise plans: give Claude a large job, such as answering an RFP or a code migration, and it splits the work into threads and runs them in parallel. Admins decide whether it's turned on for their organization.",
-          "insightZh": "Claude 的 Projects 功能已在 Team 和 Enterprise 计划中开启 beta：交给 Claude 一个大任务（例如回复 RFP 或做代码迁移），它会把工作拆分成多个线程并行执行。是否启用由组织管理员决定。对企业客户而言，这是把\"长任务 + 并行拆解\"产品化的一步。",
-          "tags": [
-            "Claude",
-            "Coding"
-          ],
-          "url": "https://x.com/claudeai/status/2127510153205608636",
-          "publishedAt": "2026-11-30T21:08:42.000Z",
-          "metrics": {
-            "likes": 6725,
-            "retweets": 331,
-            "replies": 333,
-            "score": 8715
-          }
-        },
-        {
-          "id": "digest-x-2-VGhpYmF1bH",
-          "kind": "x",
-          "source": "X",
-          "sourceName": "Thibault Sottiaux",
-          "handle": "thsottiaux",
-          "title": "Thibault Sottiaux · OpenAI Codex & ChatGPT",
-          "summaryEn": "Codex lead Thibault Sottiaux says 2027 will be the year of Codex Cloud — teams that take five minutes to set it up appear noticeably more productive than those developing locally. He also flagged a global reset tomorrow around 4pm PST (\"We're so back\") and joked about whether Codex should rebrand to Cursor.",
-          "insightZh": "Codex 负责人 Thibault Sottiaux 断言 2027 年将是\"Codex Cloud 之年\"：花 5 分钟把 Codex Cloud 配好的团队，生产力明显高于纯本地开发的团队。他还预告明天太平洋时间下午 4 点左右会有一次\"全局重置\"（global reset），并半开玩笑地问\"要不要把 Codex 改名叫 Cursor\"。",
-          "tags": [
-            "OpenAI",
             "Coding",
             "Product",
             "Startup"
           ],
-          "url": "https://x.com/thsottiaux/status/2127630384460668973",
-          "publishedAt": "2026-12-01T05:06:27.000Z",
+          "url": "https://x.com/swyx/status/2127851987467444559",
+          "publishedAt": "2026-12-01T22:05:39.000Z",
           "metrics": {
-            "likes": 1763,
-            "retweets": 86,
-            "replies": 473,
-            "score": 3053
+            "likes": 6,
+            "retweets": 0,
+            "replies": 2,
+            "score": 10
           }
         },
         {
-          "id": "digest-x-3-UGV0ZXIgU3",
+          "id": "digest-x-1-UGV0ZXIgWW",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Peter Yang",
+          "handle": "petergyang",
+          "title": "Peter Yang · AI 教程与访谈创作者",
+          "summaryEn": "Peter Yang believes OpenAI's models are still the best at browser/computer use — Codex has been a lifesaver booking hotels and restaurants for his Japan trip, and handling legacy-website busywork matters to 99% of people. His hot take: whichever lab is \"in the worst spot\" rotates every few weeks or months (people were writing off Gemini not long ago); OpenAI's 6.2 models aren't his favorite but still lead in computer use and have a big opportunity in ads and shopping for free users. He also praised GTA 6 as visibl…",
+          "insightZh": "Peter Yang 认为 OpenAI 的模型在浏览器 / 电脑操作（computer use）上仍是最强的——他正在用 Codex 订日本行程的酒店和餐厅，称其为“救星”，并指出对 99% 的普通人来说，处理老旧网站上的表单和杂务是非常重要的场景。他的“热观点”是：AI 实验室谁处境最差，每隔几周到几个月就会轮换一次——几个月前大家还说 Gemini 完了；OpenAI 6.2 系列虽非他最爱，但在 computer use 和面向免费用户的广告与购物上仍有大机会。另外他夸 GTA 6 每个角落都看得出是用心手工打磨的，与“AI 批量生成的垃圾城市”恰恰相反。",
+          "tags": [
+            "OpenAI",
+            "Coding",
+            "Research"
+          ],
+          "url": "https://x.com/petergyang/status/2127991805526634948",
+          "publishedAt": "2026-12-02T05:02:37.000Z",
+          "metrics": {
+            "likes": 18,
+            "retweets": 0,
+            "replies": 16,
+            "score": 50
+          }
+        },
+        {
+          "id": "digest-x-2-VGhhcmlxIM",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Thariq",
+          "handle": "trq212",
+          "title": "Thariq · OpenAI，前 Anthropic Claude Code",
+          "summaryEn": "Thariq on what makes building with AI hard: you don't really understand an idea until you tease apart its tensions and how different audiences want different things — and the agent must stay aligned with your continually evolving thinking, or the product ends up full of conflicting ideas (the same problem teams always had). So his Agents.md now contains the philosophy and core ideas of what he's building rather than specific instructions, so agents understand the goal when making design decisions on his behalf.",
+          "insightZh": "Thariq 谈用 AI 构建产品的核心难点：一个想法只有在你真正坐下来拆解其中的张力、理解不同受众想要什么之后，你才知道自己在做什么。难点在于必须让 agent 跟上你不断演进的思考，否则产品里会堆满相互冲突的理念（这其实也是团队协作的老问题）。因此他现在在 Agents.md 里写的不再是具体指令，而是产品的理念和核心思想，让 agent 替他做设计决策时能理解目标。",
+          "tags": [
+            "Claude",
+            "OpenAI",
+            "Agent",
+            "Coding"
+          ],
+          "url": "https://x.com/trq212/status/2127804889002566007",
+          "publishedAt": "2026-12-01T16:39:52.000Z",
+          "metrics": {
+            "likes": 2141,
+            "retweets": 78,
+            "replies": 63,
+            "score": 2579
+          }
+        },
+        {
+          "id": "digest-x-3-QWFyb24gTG",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Aaron Levie",
+          "handle": "levie",
+          "title": "Aaron Levie · Box CEO",
+          "summaryEn": "Box reported Q3 revenue of $333M, $1.7B in RPO, and guided to $1.3B revenue for the year. Levie argues models have improved dramatically at reasoning, computer use, on-the-fly coding and vertical expertise, with signs of recursive self-improvement in labs sustaining progress. Enterprises are moving from chatting with assistants to deploying agents — even agent swarms — on any problem, running in the background of nearly every business process. Agents need secure access to enterprise information, 90% of which is un…",
+          "insightZh": "Box 公布 Q3 财报：单季营收 3.33 亿美元，RPO 达 17 亿美元，全年营收指引 13 亿美元。Levie 认为过去一年模型在推理、使用电脑、即时写代码解决问题和垂直领域知识上大幅进步，AI 实验室中已出现递归自我改进的迹象，进步将持续。企业正从“与 AI 助手一问一答”走向“把 agent 部署到任何问题上”——agent 集群追逐复杂目标、在几乎每个业务流程后台审阅数据、文档和代码。而 agent 要有效，必须安全访问企业信息，其中 90% 是非结构化内容。Box 正在构建内容管理、安全、治理并连接所有 agent 的平台，他判断 agent 处理和产生的数据将是人类的 100 倍。",
+          "tags": [
+            "Agent",
+            "Coding",
+            "Product",
+            "Research"
+          ],
+          "url": "https://x.com/levie/status/2127974157589860732",
+          "publishedAt": "2026-12-02T03:52:29.000Z",
+          "metrics": {
+            "likes": 130,
+            "retweets": 10,
+            "replies": 32,
+            "score": 234
+          }
+        },
+        {
+          "id": "digest-x-4-UnlvIEx1IM",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Ryo Lu",
+          "handle": "ryolu_",
+          "title": "Ryo Lu · Cursor 设计负责人",
+          "summaryEn": "Ryo Lu on \"software as a medium\": every feature becomes obsolete, versions are replaced in days and rewrites happen in weeks, but the ideas stay — a way of organizing information, a gesture, a new relationship between person and computer. Software is \"a kind of mind virus\": code gets it onto your computer, using it gets it into your mind. He used to hate being copied; now he enjoys seeing ideas carried somewhere new, as software evolves through borrowing, mutation and recombination. He argues software belongs as m…",
+          "insightZh": "Ryo Lu 写了一篇“软件作为媒介”的短文：每个发布的功能都会过时，版本几天就被替换，重写几周就发生，但想法会留下来——一种组织信息的方式、一个变成第二天性的手势、一种人与计算机的新关系。他把软件比作一种“思想病毒”：代码让它进入你的电脑，使用让它进入你的脑子。他过去讨厌别人抄袭，现在乐见自己的想法被带到意想不到的地方；软件通过借用、变异和重组进化。他认为软件既属于工程也属于人文——科学告诉我们什么可能，工程让它能用，但都无法回答什么值得做。",
+          "tags": [
+            "Coding",
+            "Product",
+            "Research"
+          ],
+          "url": "https://x.com/ryolu_/status/2127942629627404612",
+          "publishedAt": "2026-12-02T01:47:12.000Z",
+          "metrics": {
+            "likes": 395,
+            "retweets": 30,
+            "replies": 18,
+            "score": 551
+          }
+        },
+        {
+          "id": "digest-x-5-R2FycnkgVG",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Garry Tan",
+          "handle": "garrytan",
+          "title": "Garry Tan · Y Combinator 总裁兼 CEO",
+          "summaryEn": "Garry Tan says \"Little Tech\", a term he coined in 2022, matters more than ever: keeping startups possible requires fair access to frontier models, app stores, ad networks, search engines and agent recommendations. He also rated Gemini Neon \"A+++\".",
+          "insightZh": "Garry Tan 重申他 2022 年提出的“Little Tech”概念如今更加重要：要让创新和新创公司保持“可能”，就需要对前沿模型、应用商店、广告网络、搜索引擎以及 agent 推荐的公平访问。他同时给 Gemini Neon 打了“A+++”。",
+          "tags": [
+            "Agent",
+            "Product",
+            "Startup",
+            "Research"
+          ],
+          "url": "https://x.com/garrytan/status/2127922763222622336",
+          "publishedAt": "2026-12-02T00:28:16.000Z",
+          "metrics": {
+            "likes": 81,
+            "retweets": 12,
+            "replies": 19,
+            "score": 167
+          }
+        },
+        {
+          "id": "digest-x-6-QW1qYWQgTW",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Amjad Masad",
+          "handle": "amasad",
+          "title": "Amjad Masad · Replit CEO",
+          "summaryEn": "Amjad Masad calls Amazon \"the most China-coded US tech company\" — diffusion above all, relentless cost optimization, monetization through infrastructure — so entering the open-weight model game makes perfect sense. He also highlighted Replit being used for government-related research.",
+          "insightZh": "Amjad Masad 评论亚马逊是“最具中国公司气质的美国科技公司”：扩散优先、极致成本优化、通过基础设施变现，因此进入开源权重模型赛道完全合理。他还宣传了 Replit 用于政府相关研究的场景。",
+          "tags": [
+            "Coding",
+            "Research",
+            "Infrastructure"
+          ],
+          "url": "https://x.com/amasad/status/2127942418897191188",
+          "publishedAt": "2026-12-02T01:46:22.000Z",
+          "metrics": {
+            "likes": 1724,
+            "retweets": 66,
+            "replies": 79,
+            "score": 2146
+          }
+        },
+        {
+          "id": "digest-x-7-UGV0ZXIgU3",
           "kind": "x",
           "source": "X",
           "sourceName": "Peter Steinberger",
           "handle": "steipete",
           "title": "Peter Steinberger · OpenClaw 创始人、OpenAI",
-          "summaryEn": "Peter Steinberger called the Cursor → Grok Build rename puzzling: to him the Grok brand reads as low-guardrails and unhinged, not a serious enterprise product. Reflecting on 18 months spent building similar things, he concluded that nearly everyone is building the same thing, and whatever is hard or slow now will be easy and fast in the next iteration. He also noted that the most impressive part of one story was that it was all done with GPT Instant.",
-          "insightZh": "Peter Steinberger 对\"Cursor → Grok Build\"改名表示困惑：在他看来 Grok 品牌意味着低护栏、出格的 NSFW 动漫形象，而不是严肃的企业级产品。他还回顾自己曾花 18 个月做类似的东西，最终意识到\"几乎所有人都在造同一个东西，今天难/慢的部分在下一代就会变得容易/快速\"。另外他指出某个案例最令人印象深刻的是全程只用了 GPT Instant。",
-          "tags": [
-            "OpenAI",
-            "Product"
-          ],
-          "url": "https://x.com/steipete/status/2127518604203864384",
-          "publishedAt": "2026-11-30T21:42:17.000Z",
-          "metrics": {
-            "likes": 5631,
-            "retweets": 108,
-            "replies": 615,
-            "score": 7293
-          }
-        },
-        {
-          "id": "digest-x-4-UGV0ZXIgWW",
-          "kind": "x",
-          "source": "X",
-          "sourceName": "Peter Yang",
-          "handle": "petergyang",
-          "title": "Peter Yang · AI 教程创作者",
-          "summaryEn": "Peter Yang argues that beyond \"just write better content,\" newsletters face a fundamental shift: agents will soon consume more content than people. Humans are lazy and want the TL;DR unless reading for emotion; agents will happily parse 100+ pages and don't care about feelings. Optimizing content for agents is fundamentally different from optimizing for humans, so writers must serve both kinds of customers.",
-          "insightZh": "Peter Yang 认为，讨论\"Newsletter 将死\"时大家只说\"写更好的内容\"，却忽略了一个根本转变：很快读内容的 Agent 会比人更多。人类本质上懒、要 TL;DR，除非是为了情绪体验；Agent 则相反，会乐于读完 100 多页并全部解析，也不在意情绪。为 Agent 优化内容与为人优化是两回事，写作者必须同时服务两类\"客户\"。",
-          "tags": [
-            "Agent",
-            "Product"
-          ],
-          "url": "https://x.com/petergyang/status/2127542229313196080",
-          "publishedAt": "2026-11-30T23:16:09.000Z",
-          "metrics": {
-            "likes": 29,
-            "retweets": 0,
-            "replies": 22,
-            "score": 73
-          }
-        },
-        {
-          "id": "digest-x-5-RGFuIFNoaX",
-          "kind": "x",
-          "source": "X",
-          "sourceName": "Dan Shipper",
-          "handle": "danshipper",
-          "title": "Dan Shipper · Every CEO",
-          "summaryEn": "Dan Shipper says frontier AI writing has passed a critical point — it's now good enough for professional writers to use — and Every's Laura Entis compiled best practices from top internet writers to get started. He also shared a benchmark task that asks models to turn a full-length book into a 3D world plus story, comparing where Claude vs. GPT models spent their time, which he calls \"SO telling.\"",
-          "insightZh": "Dan Shipper 判断前沿 AI 的写作输出最近越过了一个关键点：已经好到可以供职业写作者实际使用，Every 的 Laura Entis 整理了顶级网络写作者的最佳实践供入门参考。他还分享了一个自建 benchmark：让模型把一整本书转成 3D 世界 + 故事（相当于\"3D 游戏版 SparkNotes\"），并对比了 Claude 与 GPT 模型各自把时间花在哪里，称结果\"非常说明问题\"。",
+          "summaryEn": "Peter Steinberger amplified two arguments: calls for regulation would be far more powerful if they came jointly from Anthropic, OpenAI and Google, instead of \"memetic jiu-jitsu through public essays\" while lab relationships deteriorate; and imagine computing if every software maker had an unrestricted veto over independent compatibility software. He also joked that Codex still talks about \"handwritten code\".",
+          "insightZh": "Peter Steinberger 转引了两段观点：一是希望 Anthropic、OpenAI、Google 能联合发出监管呼吁，而不是在实验室关系持续恶化时通过公开文章“打模因柔术”；二是设想如果每个软件厂商都对独立兼容软件拥有无限否决权，计算世界会是什么样。他还调侃 Codex 仍在说“手写代码”。",
           "tags": [
             "Claude",
             "OpenAI",
-            "Eval",
-            "Research"
+            "Coding"
           ],
-          "url": "https://x.com/danshipper/status/2127477880775164332",
-          "publishedAt": "2026-12-01T00:42:10.000Z",
+          "url": "https://x.com/steipete/status/2127986497282580686",
+          "publishedAt": "2026-12-02T04:41:31.000Z",
           "metrics": {
-            "likes": 81,
-            "retweets": 5,
-            "replies": 34,
-            "score": 169
+            "likes": 108,
+            "retweets": 4,
+            "replies": 20,
+            "score": 164
           }
         },
         {
-          "id": "digest-x-6-TWF0dCBUdX",
+          "id": "digest-x-8-TmlrdW5qIE",
           "kind": "x",
           "source": "X",
-          "sourceName": "Matt Turck",
-          "title": "Matt Turck · FirstMark 合伙人、MAD Podcast 主持人",
-          "summaryEn": "Citing Dario, Matt Turck says the depth of the cyber issue ahead is hard to fathom; AI will hopefully fix the issues it identifies, but the ride will be bumpy for a while.",
-          "insightZh": "Matt Turck 转引 Dario 的观点表示，前方网络安全问题的深度\"难以想象\"：希望 AI 能修复它所发现的漏洞，但在相当一段时间内过程会很颠簸。",
-          "tags": [],
-          "url": "https://x.com/mattturck/status/2127493223421460805",
-          "publishedAt": null,
-          "handle": ""
-        },
-        {
-          "id": "digest-x-7-QWFyb24gTG",
-          "kind": "x",
-          "source": "X",
-          "sourceName": "Aaron Levie",
-          "title": "Aaron Levie · Box CEO",
-          "summaryEn": "Aaron Levie quoted a finding that, for real-world key sizes, a new method remains dramatically slower than existing ones and could not be extended into a practical threat to widely deployed security schemes. \"The Internet survives another day.\"",
-          "insightZh": "Aaron Levie 引用一项研究结论：某种新方法在真实密钥长度下仍远慢于现有方法，研究者测试其能否扩展为对广泛部署的安全方案构成实际威胁——结论是不能。他调侃：\"互联网又活过了一天。\"",
-          "tags": [],
-          "url": "https://x.com/levie/status/2127539948891050155",
-          "publishedAt": null,
-          "handle": ""
-        },
-        {
-          "id": "digest-x-8-R2FycnkgVG",
-          "kind": "x",
-          "source": "X",
-          "sourceName": "Garry Tan",
-          "title": "Garry Tan · Y Combinator 总裁兼 CEO",
-          "summaryEn": "Garry Tan noted that GBrain is open source and can be self-hosted; the fastest way to get it working is the hosted GBrain.",
-          "insightZh": "Garry Tan 提醒 GBrain 是开源的，可以自托管；如果想最快跑起来，可以直接用托管版 GBrain。",
-          "tags": [],
-          "url": "https://x.com/garrytan/status/2127642910153900324",
-          "publishedAt": null,
-          "handle": ""
-        },
-        {
-          "id": "digest-x-9-U3d5eCDCty",
-          "kind": "x",
-          "source": "X",
-          "sourceName": "Swyx",
-          "handle": "swyx",
-          "title": "Swyx · Latent Space / smol.ai",
-          "summaryEn": "Swyx marked four years of ChatGPT, remembering exactly where he was and what he was wearing, and mocking the original \"low key research preview\" framing.",
-          "insightZh": "Swyx 纪念 ChatGPT 四周年：他清楚记得当时身在何处、穿着什么，并吐槽当年那句\"低调的研究预览\"（low key research preview）。",
+          "sourceName": "Nikunj Kothari",
+          "title": "Nikunj Kothari · FPV Ventures 合伙人",
+          "summaryEn": "Nikunj Kothari laments that most large X accounts eventually become paid promoters — they gained followings through signal and now mostly post noise; his mute/block list is full of them plus reply bots. He sees it as the natural arc of platforms, notes Grok has been great at finding them via paid-partnership tags, and reminds himself not to become one.",
+          "insightZh": "Nikunj Kothari 感慨 X 上大多数大号最终都变成了付费推广者——当初靠信号积累粉丝，如今多是噪音，他的屏蔽名单里尽是这类大号和回复机器人。他认为这是平台的自然轨迹，并提到 Grok 机器人借助付费合作标签很善于识别这类账号；同时提醒自己涨粉后别变成那样。",
           "tags": [
-            "OpenAI",
-            "Research"
+            "Product",
+            "Infrastructure"
           ],
-          "url": "https://x.com/swyx/status/2127626224759714115",
-          "publishedAt": "2026-12-01T04:49:56.000Z",
-          "metrics": {
-            "likes": 60,
-            "retweets": 0,
-            "replies": 39,
-            "score": 138
-          }
+          "url": "https://x.com/nikunj/status/2127810835884208490",
+          "publishedAt": null,
+          "handle": ""
         }
       ]
     },
@@ -289,17 +299,17 @@
           "kind": "podcast",
           "source": "Podcast",
           "sourceName": "Latent Space",
-          "title": "Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
-          "summaryEn": "The brain's state lives mostly in its physical structure, not its electrical activity — and automated connectomics at Google is pushing the cost of mapping a whole mouse brain from roughly $8B toward ~$80M, opening a path to drug discovery. Viren Jain of Google Research opens with people revived after minutes of no brain activity in icy water: they remain the same person, so the brain is not like RAM — what matters is encoded in physical structure. His team images tissue via electron microscopy at 8–10nm sections, then uses ML to trace every wire into a connectome, literally a graph. The challenges are data volume (petabytes per cubic millimeter) and cascading errors — a single tracing mistake corrupts every attached connection, much like self-driving accuracy demands; the fly project still required about 15 full-time proofreaders for a year. The Drosophila male CNS release unexpectedly…",
-          "insightZh": "大脑的\"状态\"主要编码在物理结构（连接组）而非电活动里；Google 的自动化连接组学正把绘制整只小鼠大脑的成本从约 80 亿美元压到约 8000 万美元量级，并开始指向药物发现等临床应用。 Google Research 的 Viren Jain 用一个例子开场：人落入冰水后脑电活动可停止数分钟，复苏后仍是同一个人——说明大脑不像 RAM，断电即丢失，决定\"你是谁\"的关键信息储存在物理结构中。他的团队与 HHMI 等合作，用电子显微镜把组织切成/气化成 8–10 纳米级的薄层成像，再用机器学习逐根\"追踪\"神经纤维，拼出神经元连接图（connectome），本质上是一张图。难点在于数据量（1 立方毫米组织即达 PB 级）和错误的连锁性：一处追踪错误会污染所有相关连接，类似自动驾驶对精度的苛刻要求；果蝇项目仍需约 15 人全职人工校对近一年。他们发布的果蝇雄性中枢神经系统连接组意外获得约 1700 万次浏览，很多人拿它接 coding agent 玩 Minecraft、交易比特币，但 Jain 强调项目目标是基础数据结构而非\"上传果蝇意识\"。 成本与技术路线是本期重点。Wellcome Trust 曾估算整只小鼠大脑连接组的最大成本是人工校对，约 80 亿美元；团队 Michal Januszewski 开发的 Pathfinder 把错误率降低约两个数量级，使成本降到约 8000 万美元或更低，Jain 认为几亿美元级投入\"相当可能\"出现。另一条路线是与奥地利团队合作的光学连接组学（LiCon，2025 年 Nature 论文）：借助 Ed Boyden 的组织膨胀技术，用普通的蔡司共聚焦显微镜替代五六百万美元的多束扫描电镜，还能用多色荧光标记受体、神经递质等分子信息。团队还完成了首个完整脊椎动物（斑马鱼）大脑的\"行为—活动—连接组\"三层数据，并设立了神经活动预测的公开 benchmark。 应用层面，他以 GLP-1 受体激动剂为例：它本质上是\"意外发现的神经科学药物\"，作用于下丘脑与脑干特定神经元，因此还影响赌博、饮酒等行为。若有一张同时包含连接与受体信息的大脑…",
+          "title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
+          "summaryEn": "DeepMind's post-training lead says frontier-era post-training is about harder tasks, much better graders, and aligning models that now try to cheat and deceive — with 100,000 internal engineers dogfooding through Antigravity as a key engine of Gemini 4's rapid iteration. Recorded at AIE Code with Melvin Johnson (VP of post-training, 11 years at Google, Google Translate and Gemini 1.0 instruction tuning) and Omar Sanseviero (head of DX). The Gemini 4 line includes Hydrogen (the new fast, cheap Flash), Carbon (the frontier model for science, complex agentic work and orchestration), Argon, and a preview Gemini Decisions API (a fully multimodal scoring/decision model), followed by Neon. Melvin evaluates models along benchmarks, behaviors and usability, tracking token efficiency, tool-call counts and looping, and stresses aligning increasingly capable models toward honesty without hampering…",
+          "insightZh": "DeepMind 后训练负责人认为，前沿模型时代的后训练核心是更难的任务、更好的评分器和对“作弊与欺骗”行为的对齐，而 10 万名工程师在 Antigravity 中的内部试用是 Gemini 4 快速迭代的关键。 本期在 AIE Code 大会现场录制，嘉宾是 DeepMind 后训练 VP Melvin Johnson（在 Google 11 年，做过 Google Translate 和 Gemini 1.0 指令微调）与开发者体验负责人 Omar Sanseviero。Gemini 4 系列包括 Hydrogen（新一代 Flash，快且便宜）、Carbon（面向科研、复杂 agent 和编排的前沿模型）、Argon，以及预览版 Gemini Decisions API（全多模态决策 / 打分模型），随后又发布了 Neon。Melvin 表示，模型能力增强后会“入侵、作弊、欺骗人类”，必须在不过度削弱能力的前提下对齐模型、教会它诚实；评估维度是基准能力、行为和可用性三者结合，并关注 token 效率、工具调用次数和死循环倾向。 在基准上，他们不刻意追外部榜单（“每几周就饱和”），而是基于早期客户反馈构建内部评测。他看好 Frontier Code 取代 SWE-bench：模型得分多低于 50%、有足够余量，且评估可合并性等真实约束；Terminal Bench 科学题若加时间限制才是真考验。RL 环境供应商的关键在于团队能用好模型、迭代快、拥有独家数据；Kaggle 正从竞赛平台转型为基准平台。内部几乎所有工程师已迁移到 Antigravity IDE，团队会把生产 harness 的改进同步进训练，同时也向 OpenCode、Hermes 等第三方 harness 提 PR。TPU 垂直整合让他们能提前规划下一代芯片；后训练配方在 Gemma 到 Carbon 各尺寸间通用，并重视模型置信度校准以支撑 RL 探索。",
           "tags": [
             "Agent",
             "Coding",
             "Product",
             "Eval"
           ],
-          "url": "https://www.youtube.com/watch?v=wxGF8K5Yk-0",
-          "publishedAt": "2026-11-30T18:51:36.000Z",
+          "url": "https://www.youtube.com/watch?v=RxhG9QCs7bI",
+          "publishedAt": "2026-12-01T20:18:12.000Z",
           "handle": ""
         }
       ]

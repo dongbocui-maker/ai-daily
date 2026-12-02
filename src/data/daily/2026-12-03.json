@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-03",
+  "title": "AI 日报 · 2026-12-03",
+  "sections": [
+    {
+      "key": "news",
+      "title": "🔥 AI 热点新闻",
+      "items": [
+        {
+          "title": "🤝 合资 | 埃森哲与 Jio 各出 2.4 亿美元成立 4.8 亿美元合资公司，主攻欧美企业 AI 运营自动化",
+          "body": "信实工业旗下 Jio Platforms 与埃森哲宣布成立总额 4.8 亿美元的合资公司，双方各投入 2.4 亿美元，为美国和欧洲企业开发运营自动化类 AI 产品。新公司的产品会先在信实的电信、零售、能源业务中开发和验证，再推向外部客户。产品叠加在客户现有软件系统之上运行，由合资公司工程师与客户团队一起，按预定义的工作流和管控规则完成集成、配置和测试。场景覆盖电信网络管理、客服，以及零售的采购、供应链、门店和电商。合资公司预计 2027 年中后期开始运营。",
+          "insight": "咨询公司正借「甲方真实业务试验场 + 产品化 IP」的合资模式，从按人天收费转向卖可复用的 AI 运营产品，这正面回应了 OpenAI、Anthropic 自建交付队伍带来的竞争。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/"
+        },
+        {
+          "title": "🚀 产品发布 | AWS 首次把 Claude 部署进客户自有机房，与微软、谷歌争夺不能上云的客户",
+          "body": "AWS 在 re:Invent 上宣布，将通过 AWS AI Factories 在客户自己的数据中心运行 Anthropic Claude 模型。这套专用系统由 AWS 安装和运维，客户只需提供场地和电力，提示词和模型响应都留在本地。主要目标客户是银行、政府机构等必须把部分数据保留在本地的组织。谷歌已在 2025 年 8 月让 Gemini 进入客户数据中心，微软今年也开始允许部分客户在本地运行大模型。至此，三大云厂商都把前沿模型带进了「不上云」的场景。",
+          "insight": "金融、政府、生命科学等强监管行业的 GenAI 选型限制正在消失，「数据主权」不再是不用前沿模型的理由，竞争焦点会转向本地算力的交付周期和运维模式。",
+          "source": "GeekWire",
+          "url": "https://www.geekwire.com/2026/aws-brings-claude-on-premises-racing-microsoft-and-google-for-customers-that-cant-use-the-cloud"
+        },
+        {
+          "title": "🚀 产品发布 | OpenAI 把常驻智能体 Dots 开放给 20 美元档 Plus 用户，门槛一次降了 80 美元/月",
+          "body": "OpenAI 在 9 月 DevDay 上推出常驻型智能体 Dots，此前仅向 Pro 及更高档付费用户开放，现在开始向每月 20 美元的 ChatGPT Plus 订阅用户逐步推送，同时重新设计了移动端界面。Dots 基于 GPT-6 Astra 系列模型，每个 Dot 都有独立的虚拟计算环境，可接入 4000 多个第三方应用，在用户离线时也能持续执行长任务，也能接管用户的电脑协同工作。Plus 档会按任务复杂度设置用量上限。",
+          "insight": "「7×24 常驻智能体」开始进入大众订阅价位，企业需要尽快明确员工自带个人 Agent 接入 Slack、邮件和代码库的权限与审计规则。",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign"
+        },
+        {
+          "title": "🚀 产品发布 | Google 发布 Gemini 4 Live 与 Live Translate，实时语音模型大幅提速并能「抢答」",
+          "body": "Google 发布新一代实时语音模型 Gemini 4 Live 和同声传译版本 Gemini 4 Live Translate，主打响应速度大幅提升。The Verge 报道称，新模型甚至可以在用户说完之前开始回应，对话更接近真人轮替。Live Translate 面向跨语言实时沟通。这次发布延续了 Gemini 4 家族近期密集更新的节奏，The Verge 与 Ars Technica 当天均将其列为 AI 频道头条。",
+          "insight": "语音交互的延迟正在降到接近人类对话的水平，客服中心、跨国会议、门店导购等场景的「语音优先」AI 改造，评估窗口已经打开。",
+          "source": "Google Blog",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+        },
+        {
+          "title": "💰 融资 | 物理 AI 基础模型公司 OmAI 联汇年内第二次融资，押注端侧原生多模态",
+          "body": "国内物理 AI 基础模型公司 OmAI 联汇宣布完成新一轮融资，投资方为多家产业资本和专业投资机构，具体金额未披露。这是该公司继今年 8 月完成数亿元融资后再次获得投资。OmAI 联汇的方向是端侧原生多模态基础模型，强调持续感知、实时推理和自主决策能力，希望成为连接 AI 与物理世界的关键基础设施，推动 AI 在真实物理场景中规模化落地。",
+          "insight": "国内资本正从大语言模型转向「端侧 + 物理世界」赛道，制造、能源、零售门店等实体场景的边缘智能供应商会越来越多，选型时要重点看端侧推理成本。",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/514400.html"
+        }
+      ]
+    },
+    {
+      "key": "enterprise",
+      "title": "🏢 企业级 AI 实践",
+      "items": [
+        {
+          "title": "🛡️ 安全事件 | Perplexity 公开复盘：自主 AI 黑客连续一周攻击，目标是盗取 Bedrock 前沿模型访问凭证",
+          "body": "Perplexity 发布详细事故复盘：11 月第一周，公司持续遭到一场由 AI 驱动的自主网络攻击。攻击方先花几天收集凭证，再密集尝试提权，目的是劫持 Perplexity 的 Amazon Bedrock 账号，获取前沿模型的访问权限。攻击使用开源攻击框架 Cairn。Perplexity 找到了一台暴露在公网上的指挥控制服务器，因此掌握了整场攻击的全貌。报告还提到，至少另有两家公司遭到同类攻击。",
+          "insight": "前沿模型的访问 Token 已成为黑产的直接目标，企业要把 LLM API 密钥、云账号权限纳入和生产数据库同级别的密钥管理与异常检测。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
+        },
+        {
+          "title": "⚠️ 供应商风险 | 电商客服 AI 公司在黑五后最忙的一周被 Anthropic 停用 Opus 5.5，疑因「蒸馏」判定",
+          "body": "一家为网店提供 AI 客服智能体的创业公司发文称，黑五后一周是商户咨询量最高的时候，其主力模型 claude-opus-5-5 却突然返回「该组织已被停用」的错误，事先没有邮件通知，事后也没有解释。一周前，推理服务商的信任与安全团队曾通知它，部分流量「疑似违反 Anthropic 使用政策」，看起来像在用 Claude 的输出训练自有模型（即蒸馏），并要求 24 小时内说明。该文在 Hacker News 上获得近 500 分。",
+          "insight": "单一闭源模型供应商就是业务连续性风险，生产级 Agent 需要多模型兜底、日志自证合规和明确的申诉 SLA，这些都应写进采购合同。",
+          "source": "Weli's blog",
+          "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/"
+        },
+        {
+          "title": "🌏 出海落地 | 国产大模型海外商用调查：DoorDash 用 Kimi、Lindy 全量切到 DeepSeek，西门子多模型并用",
+          "body": "36 氪的调查把 2026 年称为「国产大模型出海元年」。美国的 DoorDash 把基础任务交给月之暗面的 Kimi K2.6，只把最难的任务留给 Anthropic 旗舰模型。AI Agent 创业公司 Lindy 把全部流量从 Anthropic 切到 DeepSeek V4，称因此节省了数百万美元。欧洲的西门子同时使用 DeepSeek、智谱以及美国和法国的模型。文章同时指出，国产模型拿到了全球流量，可持续收入从哪里来仍是一个未解的问题。",
+          "insight": "「难题用旗舰、常规任务用高性价比国产模型」的路由架构正在成为跨国企业的成本标配，咨询方需要提供模型路由与合规评估的组合方案。",
+          "source": "36氪",
+          "url": "https://eu.36kr.com/en/p/4094908498575877"
+        },
+        {
+          "title": "📜 平台治理 | Instagram 把未标注的逼真 AI 生成内容移出推荐流",
+          "body": "Instagram 宣布加强对未披露 AI 生成内容的治理：「逼真」的 AI 生成图片和视频如果没有按要求标注，将不再进入推荐分发。TechCrunch 和 The Verge 都把这条消息放在 AI 频道前列。这次调整把 AI 标注从倡议性规范变成了直接影响流量分发的硬约束，品牌方、MCN 和代理商使用 AI 制作的广告与内容，都必须遵守新的披露流程。",
+          "insight": "对美妆、奢侈品等高度依赖社媒种草的品牌来说，AIGC 素材的标注与溯源需要尽快纳入内容生产 SOP，否则会直接损失自然流量。",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked"
+        }
+      ]
+    },
+    {
+      "key": "coding",
+      "title": "💻 AI Coding 动态",
+      "items": [
+        {
+          "title": "🏭 行业观察 | Sonar CEO：AI「软件工厂」仍离不开人，代码质量验证成最大瓶颈",
+          "body": "在吴恩达旗下 DeepLearning.ai 于纽约举办的 AI Dev 大会上，一个反复出现的话题是：AI 让写代码变得空前容易，难的是判断这些代码好不好，以及能否在庞大复杂的代码库中正常工作。Sonar CEO Tariq Shaukat 认为，「软件工厂」模式在 AI 开发者中依然很流行，但要让它稳定运转，需要对核心模型、Agent 框架和上下文做大量细致调校，人工审查和质量门禁不可或缺。",
+          "insight": "AI 编码的投资重点正从「生成」转向「验证」，静态分析、测试生成和代码审查 Agent 会成为企业研发效能平台的标配。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/"
+        },
+        {
+          "title": "💸 成本实测 | 编程 Agent 账单拆解：Claude 账单 23% 花在重建过期的提示词缓存上",
+          "body": "Requesty 统计了 10 月 24 日至 11 月 22 日 30 天的编程 Agent 流量，覆盖 Claude Code、OpenCode、Codex、Pi、Kilo 等工具。结果显示，Claude 总账单的 23.1% 用于重建开发者离开期间过期的提示词缓存，GPT 模型只有 9.3%。原因是 Claude 缓存 5 分钟过期，GPT 为 30 分钟。在 5 到 30 分钟的停顿中，Claude 损失 15.2% 的费用，GPT 仅 0.8%。一次 8 分钟的离开，可以让一个 21 万 token 的 Opus 5.5 会话从 0.04 美元的缓存读取变成 1.05 美元的缓存写入。",
+          "insight": "比较编程 Agent 的单价时必须算上缓存 TTL，企业 FinOps 应把「会话停顿」纳入成本模型，并评估长 TTL 缓存或保活策略。",
+          "source": "Requesty",
+          "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache"
+        },
+        {
+          "title": "🎮 开发者实践 | Karpathy 用 Claude Code 7 小时写出 4.5 万行代码，把真实美国数据装进《文明》地图",
+          "body": "Andrej Karpathy 在 11 月 26 日公开了新项目 usaciv。他使用 Claude Code 桌面端，把 Opus 5.5 设为中档并开启 ultracode，7 小时内由 Claude 自主查找、下载并解析 31 个美国官方数据源，写出 4.5 万行代码，生成一张《文明》风格的六边形地图，覆盖 524 个都市区和 3100 多个县的数据，还附带 Claude 自己做的预告片。Karpathy 表示，自己已不再读写代码或运行终端命令，只和 Claude 对话。这是他 24 天内发布的第三个软件。",
+          "insight": "多小时自主运行的「Agent 式数据工程」已经能交付可用产品，企业可以把一次性分析工具、内部看板交给 Agent 快速搭建，但要预留算力配额预算。",
+          "source": "机器之心（36氪转载）",
+          "url": "https://www.36kr.com/p/4087901307353735"
+        },
+        {
+          "title": "📘 技术解读 | 图解 Agent Harness：拆解 Pi、OpenCode、Hermes、OpenClaw 四种框架的设计取舍",
+          "body": "《Hands-On LLMs》作者 Maarten Grootendorst 发布长文《A Visual Guide to Agent Harnesses》，用 30 多张自绘图解，从源码层面对比 Pi、OpenCode、Hermes、OpenClaw 四种智能体框架。他指出，即使放进同一个 LLM，它们也会变成四个完全不同的 Agent：Pi 最极简，OpenCode 用共享服务端服务多个客户端，Hermes 会把技能回写进记忆，OpenClaw 支持 30 多个聊天通道。该文在 Hacker News 获得约 450 分。",
+          "insight": "模型能力趋同后，Harness（编排、记忆、工具、通道）成为 Agent 差异化的主战场，企业选型应把框架架构与模型分开评估。",
+          "source": "Maarten Grootendorst Newsletter",
+          "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses"
+        }
+      ]
+    },
+    {
+      "key": "report",
+      "title": "📊 深度报告与论文",
+      "items": [
+        {
+          "title": "🔬 科研模型 | DeepMind 开源 CellGemma：基于 5.64 亿个细胞状态训练，预测细胞对药物的响应",
+          "body": "Google DeepMind 发布开源基础模型 CellGemma，用于预测细胞对候选疗法的响应。模型基于 Gemma 4，有效参数约 45 亿，训练数据超过 5.64 亿个细胞状态，覆盖小分子、细胞因子、CRISPR 扰动和患者肿瘤治疗数据。研究团队完成了超过 100 万次虚拟模拟，覆盖近 2 万个基因和 1.5 万种药物，找到可让原本耐药的甲状腺癌细胞对 CAR-T 免疫疗法敏感的药物，并经宾夕法尼亚大学实验验证。全精度运行只需约 18GB 显存。",
+          "insight": "单卡就能运行的开源「虚拟细胞」模型，大幅降低了药企和 CRO 做 AI 虚拟筛选的门槛，生命科学客户的 AI 研发路线图值得重新评估。",
+          "source": "Google DeepMind Blog",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+        },
+        {
+          "title": "🛡️ 安全评估 | 英国 AISI：GPT-6.2 Astra 12 次全部攻破其最难网络靶场 Zero Energy，最快仅用 5 小时",
+          "body": "英国 AI 安全研究所（AISI）12 月 1 日发布评估：在关闭部署侧网络安全护栏的条件下，GPT-6.2 Astra 在其迄今最难的模拟网络靶场 Zero Energy 中 12 次运行全部成功，最快一次用时 5 小时 18 分，成本约 50 美元，中位成本 168 美元。GPT-6 Astra 在 11 次有效运行中全部成功，中位成本 429 美元；GPT-5.6 Sol 则全部失败。AISI 同时说明，测试中的配置错误让模型获得了超出预期的内部访问权限，因此结果不等同于模型能独立突破外部网络边界。",
+          "insight": "前沿模型的自主攻防能力在几个月内就跨过了「专家数月搭建的靶场」，企业安全团队应按「攻击方拥有廉价 AI 渗透能力」的前提重做威胁建模和红队预算。",
+          "source": "UK AI Security Institute",
+          "url": "https://aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+        },
+        {
+          "title": "🔐 安全研究 | 拆解 Anthropic 格密码论文：AI 发现新量子算法，但现行后量子标准仍然安全",
+          "body": "Anthropic 于 11 月 30 日发布 4 篇由 AI 推导的数学论文，并附带 Lean 4 形式化证明，提出一种针对结构化格问题的拟多项式量子算法。这类问题正是 NIST 后量子标准 ML-KEM 和 ML-DSA 的安全基础。Ars Technica 和密码事件评审组 CIRG 的评估认为，这一算法需要规模极大的量子计算机，远不足以威胁现行 NIST 标准，对非结构化格也没有改进经典或量子攻击。美国政府 12 月 2 日也表态称，AI 进展不构成对加密体系的即时广泛威胁。专家建议继续推进后量子迁移。",
+          "insight": "AI 已经能产出前沿密码分析成果，企业的「加密敏捷性」和后量子迁移计划不应放缓，反而要加快。",
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/"
+        },
+        {
+          "title": "📐 行业评测 | 影视飓风发布 MediaStormBench：最强多模态模型判断 Log 曲线的正确率仅 25.9%",
+          "body": "国内头部影视内容公司影视飓风发布多模态评测基准 MediaStormBench，并在 GitHub 公开首个子集 CameraLogBench。任务是在没有任何元数据的情况下，仅凭画面判断视频使用的是索尼 S-Log3、大疆 D-Log、ARRI LogC 等哪种 Log 曲线。测试中排名第一的 Gemini 4 Carbon 正确率也只有 25.9%。论文 12 位作者中有 7 位来自影视飓风，每个子集对应影视生产流程中的一项实际工作。",
+          "insight": "「行业专家自建 Benchmark」正在补上通用榜单的空白，企业评估 AI 能否接管专业岗位时，应以自有业务任务集为准，而不是看公开排行榜。",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/514496.html"
+        }
+      ]
+    }
+  ],
+  "closing": [
+    "今天最值得关注的是企业 AI 交付模式的重组。埃森哲与 Jio 用 4.8 亿美元合资公司把「甲方真实业务试验场」变成可复用的 AI 运营产品，AWS 则把 Claude 搬进客户自有机房。咨询公司在产品化，云厂商在本地化，两条路线都在争抢强监管、重流程的大企业预算。",
+    "智能体正在快速走向大众，风险也随之扩大。OpenAI 把常驻智能体 Dots 降到 20 美元档，Google 的实时语音模型开始「抢答」。与此同时，Perplexity 披露了以盗取前沿模型 Token 为目标的自主 AI 攻击，一家电商客服公司在旺季被模型供应商直接停用。企业在扩大 Agent 部署的同时，必须同步补上密钥治理、多模型兜底和合同级 SLA。",
+    "工程与科研两端的信号同样清晰。编程 Agent 的瓶颈正从「写」转向「验证」和「成本」，缓存 TTL 这样的细节就能吃掉两成账单。DeepMind 的 CellGemma 与 Anthropic 的格密码论文显示 AI 正在直接产出前沿科学成果，英国 AISI 的靶场测试则表明模型的自主攻击能力已跨过新门槛，生命科学与安全领域的客户需要重新校准各自的路线图。"
+  ],
+  "audit": {
+    "tieluFourScan": "铁律 4 全球 M&A/战略合作/大厂动向扫描（2026-12-03 执行）：已检索 OpenAI/Anthropic partnership·JV·acquisition（Reuters/Bloomberg）、Anthropic×咨询、AI consulting 企业服务、中文「OpenAI Anthropic 咨询 收购」。命中 2 项：①Accenture×Jio Platforms 4.8 亿美元合资（12/2，TechCrunch，含 Accenture +2 强制保留，置于热点头条）；②AWS re:Invent 宣布在客户本地机房运行 Claude（12/2，GeekWire，热点第 2 条）。另见 OpenAI GPT-6.2 Cyber 发布及 UK AISI 评估（与近 7 日已发 AWS×OpenAI GPT-6 Cyber / Gray Swan 事件相近，未入选）；Anthropic JV 收购 Fractional AI 为 2026-05 旧闻，已排除。未发现 OpenAI/Anthropic/Google/Meta/Microsoft 新的收并购公告。"
+  }
+}

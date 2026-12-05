@@ -1,0 +1,172 @@
+{
+  "date": "2026-12-06",
+  "title": "AI 日报 · 2026-12-06",
+  "sections": [
+    {
+      "key": "news",
+      "title": "🔥 AI 热点新闻",
+      "items": [
+        {
+          "title": "🌍 行业动向 | 【进展】OpenAI 与 Anthropic 联合声明：测试未发布模型时各自发现互联网密码学“数学层面弱点”，称非即时威胁",
+          "body": "12 月 5 日，OpenAI 与 Anthropic 罕见发布联合声明：两家研究人员在测试尚未发布的模型时，分别发现部分保护互联网的密码学体系存在“底层数学弱点”。声明强调这些弱点一直存在，不影响 NIST 后量子标准，也不构成对公众的即时威胁；两家已第一时间报告美国政府并就披露节奏密切协商，NSA 12 月 2 日“立即迁移后量子密码”的公告即引用了这些发现。HN 上同步热议的分析认为，受影响的可能是 256 位椭圆曲线（如 Curve25519）。",
+          "insight": "前沿模型已具备“重新发现”国家级密码分析能力，企业 PQC 迁移从合规选项变成需要立项排期的安全工程。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+        },
+        {
+          "title": "👔 高层动态 | 【进展】英伟达延迟提交季报：SEC 文件承认内控存在重大缺陷，董事会继续调查黄仁勋与 Megaspeed 关系",
+          "body": "英伟达 12 月 4 日错过 10-Q 季报法定期限，由 CFO Colette Kress 提交延迟申报通知（NT 10-Q）。文件罕见直白：董事会仍在调查黄仁勋与新加坡客户 Megaspeed 一名前高管的关系，以及这一关系是否导致违反美国法律或公司政策，Megaspeed 涉嫌向中国走私英伟达芯片；前销售负责人 Ajay Puri 的相关关系也在调查范围内。公司同时承认财报内部控制存在重大缺陷，此前审计委员会已认定 PwC 的内控审计意见不再可依赖。",
+          "insight": "全球 AI 算力龙头的治理风险正在从舆论事件转为财报与合规事件，大客户需要评估供应链与出口管制的连带不确定性。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+        },
+        {
+          "title": "🌍 行业动向 | 《华尔街日报》：OpenAI 年化收入停在约 500 亿美元、两个月零增长，引发科技股抛售",
+          "body": "据《华尔街日报》报道，OpenAI 截至 11 月底年化收入约 500 亿美元，与两个月前基本持平，本季度增长明显低于内部预期，差距接近两成。值得注意的是 OpenAI 已在 11 月 17 日推出 GPT-6.2 Astra/Sol 新旗舰，但收入未见即时拉动，外界将原因指向新模型首发口碑一般、企业支出放缓以及 Anthropic 的竞争压力。消息传出后美股科技板块走弱，市场对 AI 头部公司高估值与巨额算力承诺的可持续性再度担忧。",
+          "insight": "大模型行业进入“看收入兑现”阶段，企业采购方在多供应商策略上的议价空间正在扩大。",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off"
+        },
+        {
+          "title": "🔬 技术突破 | OpenAI 发布 6 篇手稿宣称证伪四维光滑庞加莱猜想，主论文 177 页并附 Lean 形式化证明",
+          "body": "OpenAI 12 月 4 日在 GitHub 公开 6 篇数学手稿，主论文长达 177 页，宣称借助 Khovanov 同调检测到“奇异四维球面”，从而证伪低维拓扑中最著名的未解难题之一——四维光滑庞加莱猜想，并进一步推出存在无穷多个反例。研究由一个尚未公开名称的内部模型主导完成，同时附上可供机器检验的 Lean 形式化证明。目前论文尚未经过同行评审，数学界正在核查；该消息登上 HN 与量子位头条。",
+          "insight": "AI 正从“解题工具”走向“提出并验证新数学结论”，形式化证明将成为可信 AI 科研的标配交付物。",
+          "source": "OpenAI（GitHub）",
+          "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf"
+        },
+        {
+          "title": "📜 监管政策 | Anthropic 首次公开历代 Claude 预训练 Loss 曲线：Kaplan 反驳以 Loss 作“限速”指标",
+          "body": "Anthropic 联合创始人 Jared Kaplan 发布长文，首次公开 2022 年至今 Anthropic 与 OpenAI 主要模型的预训练损失变化，甚至包括未发布的内部模型：至少两款内部模型 Loss 低于 Fable 5.2，今年多数 Claude 训练算力不足 10²⁶ FLOPs。Kaplan 回应 OpenAI 首席科学家 Pachocki 的提议，认为 Loss 难以反映强化学习带来的能力跃升（o3 的 Loss 高于 GPT-4.5，能力却更强），且容易被操纵；若以 Loss 设红线，反而会把行业推向风险更高的 RL 路线。",
+          "insight": "“如何给前沿 AI 限速”已从口号进入指标设计之争，未来监管很可能要求实验室披露训练与能力的组合指标。",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/515539.html"
+        }
+      ]
+    },
+    {
+      "key": "enterprise",
+      "title": "🏢 企业级 AI 实践",
+      "items": [
+        {
+          "title": "🌍 行业动向 | 中国邮储银行上线 openJiuwen 蜂群智能体执行引擎，多智能体规模化进入银行智慧办公",
+          "body": "InfoQ 报道，openJiuwen 社区完成 JiuwenSwarm 企业版架构升级：多副本高可用、多租户权限隔离与审计合规、全链路纵深安全，并通过昇腾+鲲鹏（A+K）算力亲和实现推理、沙箱执行、网络与存储协同调度。基于该底座，与中国邮政储蓄银行联合打造的智能体执行引擎已在行内大范围上线，覆盖智慧办公场景、融入员工日常工作。文章总结了从单机验证走向企业生产需跨过的规模与成本、并发稳定性、安全隔离等关键门槛。",
+          "insight": "国有大行的多智能体落地已从试点走向全行级办公，国产算力栈+高可用架构正成为金融智能体的基础配置。",
+          "source": "InfoQ 中国",
+          "url": "https://www.infoq.cn/article/h6bhTudo7gSSKDCXsqzA"
+        },
+        {
+          "title": "🚀 产品发布 | Sierra 用 Codex 搭建内部 AI 平台：权限系统 2 天完成（原估 3 个月），三个月内 90% 员工使用",
+          "body": "OpenAI 12 月 4 日发布客户案例：客服智能体独角兽 Sierra 用 Codex 构建并运营内部 AI 平台 Pinecone，帮助员工查找资料、准备会议、提交代码。团队仅用 1 周即跑通端到端云端智能体，基于角色的访问控制（RBAC）原估需 3 个月，借助 Codex 仅用 2 天完成；上线三个月后超过 90% 的 Sierra 员工在使用。Sierra 强调，自身做智能体产品的经验让其清楚 agent harness 的工程量，而 Codex 同时承担了“构建平台”与“在平台内执行任务”两种角色。",
+          "insight": "内部 AI 平台的建设周期正被编码智能体压缩到周级，企业 IT 可以把“自建 vs 采购”的评估周期大幅缩短。",
+          "source": "OpenAI",
+          "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
+        },
+        {
+          "title": "🤝 战略合作 | OpenAI 与加州签署全州协议：州及地方政府可免平台费用 ChatGPT Enterprise，用量五折",
+          "body": "OpenAI for Government 12 月 4 日宣布与加利福尼亚州达成全州框架协议，符合条件的州和地方政府机构可采购 ChatGPT Enterprise，免除按人头收取的月度平台费，并享受用量五折优惠。OpenAI 表示，该协议旨在帮助公务员减少行政事务耗时，用于审阅复杂文件、管理预算和处理日常流程，从而为近 4000 万加州居民提供更快的申请审批、更便捷的公共项目信息查询与更及时的政府服务。",
+          "insight": "“免席位费+按用量计价”正在成为大模型厂商争夺政府与大型组织的新定价模板，可能重塑企业级 AI 采购谈判基准。",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/expanding-ai-access-california-government"
+        },
+        {
+          "title": "🌍 行业动向 | GCP 用户自述：Vertex AI“20 分钟预算告警”延迟 10 小时才触发，账单飙至 7.6 万美元被转催收",
+          "body": "一名 Google Cloud 用户在 Reddit r/googlecloud 发帖称，其在 Vertex AI 上设置的预算告警本应在 20 分钟内触发，实际延迟约 10 小时，期间 AI 调用费用失控累积至约 7.6 万美元，随后账户被移交催收。帖子在 Hacker News 获得 611 分热议，大量开发者反映云厂商计费与告警存在数小时级延迟、预算告警不等于硬性熔断，AI 推理与智能体循环调用会把这种延迟放大成巨额账单。",
+          "insight": "智能体时代的 FinOps 必须从“事后告警”升级为“硬限额+自动熔断”，企业部署前应把用量上限写进架构而非依赖账单通知。",
+          "source": "Reddit r/googlecloud",
+          "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/"
+        }
+      ]
+    },
+    {
+      "key": "coding",
+      "title": "💻 AI Coding 动态",
+      "items": [
+        {
+          "title": "🚀 产品发布 | GitHub 重构 Copilot 代码审查：多个小模型独立评审胜过单个强模型，新增 Max 档位",
+          "body": "GitHub 官方博客披露 Copilot code review 的新架构：在固定成本下，多个使用互补模型的独立小型评审者，往往比单个更强模型驱动的评审者发现更多可操作缺陷、误报更少。GitHub 据此重建了 Lite 与 Balanced 档位，并为最高风险的 PR 推出新的 Max 档位，同时介绍了如何把多位评审者的发现去重、合并成一份审查意见。背景是智能体写出的代码量激增，人工评审已无法逐行覆盖。",
+          "insight": "代码审查正在走向“模型集成”路线，企业不必一味追逐最贵模型，组合式评审更具成本效益。",
+          "source": "GitHub Blog",
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+        },
+        {
+          "title": "🔬 技术突破 | 杭州开发者 8 年手搓 60 万行代码开源 EwokOS 与 CUDA 兼容框架 KUDA，推理称快 TensorRT 近 50%",
+          "body": "36 氪/量子位报道，名为 EwokOS 的开源项目近日在多个开发者社区走红，并附带一套 CUDA 兼容框架 KUDA，可原生兼容英伟达、高通、博通三家 GPU。作者疑似一位杭州独立开发者，历时 8 年、近 8000 次提交、累计约 60 万行自研代码。项目方公布的实测显示，在英伟达自家边缘板卡上跑大模型，推理速度最高比官方 TensorRT Edge-LLM 快近 50%，直击端侧芯片“换不掉 CUDA”的痛点。",
+          "insight": "CUDA 生态护城河正遭遇开源兼容层冲击，端侧与机器人场景的芯片选型可能更加多元。",
+          "source": "36氪",
+          "url": "https://www.36kr.com/p/4098646793979145"
+        },
+        {
+          "title": "🔬 技术突破 | 单张 RTX 4090 跑原精度 748B DeepSeek-V4.1-Flash：Axel Engine 解码达 78.8 tokens/s",
+          "body": "Axel Labs 12 月 3 日发布 Axel Engine 首个公开演示：在仅一张 24GB RTX 4090 和一颗 AMD EPYC 9534 的单机上，以官方 FP8+MXFP4 原精度运行完整 7480 亿参数的 DeepSeek-V4.1-Flash，大部分权重驻留在约 468GB 系统内存中。实测生成 6862 个 token 用时 91.6 秒，解码速度 78.76 tokens/s，首 token 等待 4.5 秒。该帖在 HN 获 405 分，被视为“本地私有化运行前沿开源模型”的里程碑。",
+          "insight": "CPU 内存+单卡的异构推理让超大开源模型的私有化门槛大幅下降，对数据敏感行业的本地编码助手部署意义重大。",
+          "source": "Axel Labs",
+          "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090"
+        },
+        {
+          "title": "🔬 技术突破 | UT Austin 提出 ext：借鉴 eBPF 的可验证智能体 Harness，让 Agent 自写策略并先过验证器",
+          "body": "德州大学奥斯汀分校团队发布 ext，一个安全、可扩展、可自我改进的智能体 harness：借鉴 Linux eBPF 的思路，允许智能体为自己的执行过程编写策略（如上下文压缩时机），但每条策略在加载前都必须由验证器证明满足既定规则。演示中，在 100K 上下文预算下让 Opus 5.5 构建类 Mastodon 服务器，原生 Claude Code 因压缩后上下文连续三次立即填满而中止，ext 的压缩策略则顺利完成构建。该文在 HN 获近 300 分。",
+          "insight": "Harness 工程正成为编码智能体可靠性的主战场，“可自改进但可证明安全”的设计值得平台团队借鉴。",
+          "source": "UT Austin InfraAI Blog",
+          "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/"
+        },
+        {
+          "title": "🌍 行业动向 | GitHub：2026 年 1-10 月检测漏洞超 2 亿个、同比翻倍，AI 写码时代需静态分析+AI 双重把关",
+          "body": "GitHub 12 月 2 日撰文指出，AI 智能体在加速软件开发的同时，也可能无意引入漏洞代码、泄露密钥或推荐并不存在的依赖包。内部数据显示，2026 年 1 月至 10 月 GitHub 共检测到超过 2 亿个漏洞，同比增长 100%。GitHub 主张在编码时检查、合并前审查、全项目范围巡检三层把关，把内置静态安全检查与 AI 驱动的分析结合，并在开发者工作流内直接提供修复建议与调查入口。",
+          "insight": "AI 生成代码规模化后安全债务同步翻倍，DevSecOps 预算应与 AI 编码工具的采用率同步增长。",
+          "source": "GitHub Blog",
+          "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/"
+        }
+      ]
+    },
+    {
+      "key": "report",
+      "title": "📊 深度报告与论文",
+      "items": [
+        {
+          "title": "🔬 技术突破 | UCSD、清华、南大把 DeepSeek V4.1-Flash 改造成循环 Transformer：KV 占用降至 1/36.8，吞吐提升 3.6 倍",
+          "body": "量子位报道，加州大学圣迭戈分校、清华大学、南京大学等机构的新研究，将 DeepSeek V4.1-Flash 编码器中的 18 层圈成循环块、同一组权重连续运行 8 轮，并利用其因果编码器-解码器（CED）共享缓存架构让不同轮次共用同一份历史 KV。结果每个 token 的全局 KV 占用降至传统方案的 1/36.8；在 4 张 GB200 上，传统方案连 1 个 128K 请求都放不下，新方法可容纳 38 个，8K 输入并发测试峰值吞吐达基线 3.6 倍。",
+          "insight": "“循环深度换参数”的架构若能解决缓存膨胀，将显著降低长上下文推理成本，值得推理基础设施团队跟进。",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/515552.html"
+        },
+        {
+          "title": "🔬 技术突破 | OpenAI 公开对齐度量方法论：静态评测、训练与部署监控、AI 对抗审计三路互补",
+          "body": "OpenAI 12 月 3 日发文系统阐述其如何衡量模型对齐：由于无法穷举所有环境，只能依赖受限场景中的评测与观测作为代理指标。文章介绍三类方法——针对已知风险的静态评测、在训练与生产部署中的行为监控、以及用 AI 智能体对模型进行对抗式诱导以发现失准行为，并逐一说明各自擅长回答的问题与局限，强调多种证据叠加才足以支撑“对齐有进展”的结论，核心难题在于这些测量能否泛化到陌生情境。",
+          "insight": "前沿实验室正把“对齐”从理念变成可审计的测量体系，企业 AI 治理也应建立评测+监控+红队的组合证据链。",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/how-we-measure-alignment"
+        },
+        {
+          "title": "🌍 行业动向 | Andon Labs 推出 MMM-Bench：三大前沿模型各自创业 77 小时，全部亏损",
+          "body": "Andon Labs 发布“Make Me a Million”基准：让 Claude Fable 5.2、GPT-6.2 Astra 和 Gemini 4 Neon 各自在 Pion 平台上开办 5 家企业，每家初始资金 1000 美元，在约 77 小时内无人工干预地自主构思、开发产品、投放广告并向真实客户销售。结果三者平均均为亏损：GPT-6.2 Astra 平均亏 89 美元且零成交，Claude Fable 5.2 平均亏 203 美元、成交 11 单，Gemini 4 Neon 平均亏 256 美元、仅 1 单。",
+          "insight": "智能体在开放式商业闭环中仍远未可靠，企业应把“自主经营”类场景留在人机协同而非全自动模式。",
+          "source": "Andon Labs",
+          "url": "https://andonlabs.com/evals/mmm-bench"
+        },
+        {
+          "title": "🌍 行业动向 | IEEE Spectrum：Claude 仍会被旧式越狱手法攻破，安全研究者质疑 Anthropic 安全投入",
+          "body": "IEEE Spectrum 12 月 4 日刊发安全从业者评论文章，作者以 Anthropic 史上最大规模 IPO（估值约 1.5 万亿美元）为切入点指出，尽管 Anthropic 一贯以“负责任、重安全”定位自身，但在其实际经验中，Claude 依然会被多种早已公开的旧式越狱手法攻破，Anthropic 在软件安全问题上的投入与竞争对手并无二致。文章在 HN 获约 400 分讨论，引发对大模型安全承诺与实际防护差距的关注。",
+          "insight": "模型厂商的安全叙事不能替代企业自身的输入输出防护，生产部署仍需独立的护栏与红队测试。",
+          "source": "IEEE Spectrum",
+          "url": "https://spectrum.ieee.org/anthropic-ipo-security"
+        },
+        {
+          "title": "🌍 行业动向 | Noema 长文《生成式 AI 之后的智识债务》：当机构停止培养真正的专业能力，谁来买单",
+          "body": "伯格鲁恩研究所旗下 Noema 杂志 12 月 3 日刊发爱尔兰科克大学学者 James O’Sullivan 的长文，提出“智识债务”概念：生成式 AI 让个人与机构可以在不真正理解的情况下产出看似专业的结果，短期提效的同时，持续削弱人才梯队对底层知识的掌握，一旦系统出错便无人能够诊断。文章在 Hacker News 获得 680 分，成为本周关于 AI 与组织能力建设讨论最热的长文之一。",
+          "insight": "企业在推广 AI 提效时需同步设计能力保留机制，否则效率红利会以“组织失忆”的形式偿还。",
+          "source": "Noema Magazine",
+          "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/"
+        }
+      ]
+    }
+  ],
+  "closing": [
+    "本期最值得关注的信号是：前沿模型的能力外溢正在触及基础设施安全。OpenAI 与 Anthropic 联合确认在测试未发布模型时发现密码学数学弱点，叠加 NSA 的后量子迁移警告，意味着企业 PQC 迁移不再是远期规划，而是需要列入明年预算和路线图的确定性工程。",
+    "资本与治理层面，行业进入“压力测试”期：OpenAI 年化收入两个月停在约 500 亿美元，英伟达因黄仁勋调查延迟提交季报并承认内控缺陷。头部公司的增长与治理不确定性上升，企业客户应强化多模型、多供应商策略，并关注算力供应链的合规风险。",
+    "技术前沿依旧高速推进：OpenAI 宣称用 AI 证伪四维光滑庞加莱猜想，Anthropic 公开历代预训练 Loss 并参与“如何给 AI 限速”的指标之争。与此同时，MMM-Bench 显示智能体自主经营仍全面亏损，提醒我们“会做题”与“能闭环创造价值”之间仍有很大距离。",
+    "落地侧的主线是工程化与成本控制：邮储银行多智能体全行级上线、Sierra 用 Codex 两天建成权限系统、GitHub 用多模型组合做代码审查，而 Vertex AI 告警延迟导致 7.6 万美元账单则警示——智能体时代必须把硬限额、熔断与安全审查内建进架构。"
+  ],
+  "audit": {
+    "tieluFourScan": "铁律 4 全球 M&A/战略合作/大厂动向扫描（2026-12-06 执行）：已检索 OpenAI/Anthropic 合资收购、Anthropic×Accenture/Deloitte 咨询合作、AI consulting services、大厂过去 7 天动向。结果：OpenAI/Anthropic 合资公司洽购 AI 服务商事件已于 12-05 发布（跨日去重跳过）；Accenture/Deloitte 无 7 日内新合作（Accenture-Anthropic Business Group 为 2025-12 旧闻）；今日新增大厂动作为 OpenAI-加州政府全州协议（已收录企业板块）、OpenAI×Anthropic 密码学联合声明（已收录热点板块）；无新的重大收并购公告。"
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-08",
+  "title": "AI 日报 · 2026-12-08",
+  "sections": [
+    {
+      "key": "news",
+      "title": "🔥 AI 热点新闻",
+      "items": [
+        {
+          "title": "📜 监管政策 | TechCrunch：英伟达与北京监管的“非公开协议”被指帮助中国 AI 实验室追赶",
+          "body": "TechCrunch 12 月 7 日报道，英伟达在 2019 年收购 Mellanox 时曾与中国监管机构达成一份未公开协议，相关条款被认为客观上让中国 AI 实验室在算力和网络互联上保持了获取通道。黄仁勋在国会听证中称这“不是秘密协议，而是非公开协议”，但该安排目前正被放在出口管制框架下重新审视，是否构成违规尚无定论。",
+          "insight": "芯片巨头的历史并购承诺正在变成新的合规风险点，跨国企业做 AI 基础设施采购时需要把供应商的监管敞口纳入尽调。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
+        },
+        {
+          "title": "🌍 行业动向 | 英伟达、微软、OpenAI 联手推出 Interoperable Context，打通不同厂商 AI Agent",
+          "body": "The Verge 报道，英伟达、微软与 OpenAI 宣布联合推进名为 “Interoperable Context” 的 Agent 互联计划，目标是让不同厂商、不同平台上的 AI Agent 能够共享上下文并相互调用，方案明确表示会采用业界已有的开放标准而非另起炉灶。三家分别覆盖算力、企业软件和前沿模型，这一组合意味着 Agent 互操作开始从协议讨论走向主流厂商的联合落地。",
+          "insight": "Agent 互联标准一旦由头部厂商背书，企业多 Agent 架构的选型重点将从“选哪家”转向“如何治理跨厂商上下文与权限”。",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+        },
+        {
+          "title": "🤝 收并购 | F5 以约 7 亿美元收购 AI Agent 安全公司 Zenity，补齐 Agent 层防护",
+          "body": "F5 于 12 月 3 日宣布以约 7 亿美元（现金、无债务口径，另加员工留任股权）收购以色列 AI Agent 安全与治理公司 Zenity，资金来自账上现金和最多 5 亿美元新增定期贷款，预计在 F5 2027 财年第二季度完成交割。Zenity 能识别并约束 Agent 在 SaaS、自研平台和终端上的高风险动作，F5 同时把 2027 财年营收增速指引上调至 9%–10%。",
+          "insight": "Agent 安全正在成为网络与应用安全厂商的必争之地，企业部署 Agent 时应同步规划行为级监控与权限边界。",
+          "source": "F5 官方新闻稿",
+          "url": "https://www.f5.com/company/news/press-releases/f5-to-acquire-ai-agent-security-leader-zenity"
+        },
+        {
+          "title": "🌍 行业动向 | 特斯拉与 SpaceX 因估值分歧终止合并谈判，特别委员会解散",
+          "body": "TechCrunch 报道，特斯拉周一（12 月 7 日）在监管文件中披露，与 SpaceX 的合并谈判因双方在估值上无法达成一致而终止，10 月为评估该交易设立的董事会特别委员会随之解散。此前市场将这笔交易视为马斯克整合旗下 AI、算力与航天资产的关键一步，谈判破裂意味着其 AI 业务版图短期内仍将分散在多个实体中。",
+          "insight": "马斯克系 AI 资产整合受阻，xAI/SpaceX 与特斯拉在算力、数据与人才上的协同仍需通过关联交易而非合并实现。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
+        },
+        {
+          "title": "🔬 技术突破 | 字节 Seed 首次公开研发路线：坚持自研不做蒸馏，已在国产卡上跑通预训练",
+          "body": "字节跳动 Seed 团队近日对外分享模型研发路线：不依赖蒸馏快速追赶，而是坚持自研、扩大预训练规模，并通过数据与训练效率提升能力。Seed 管理层朱文佳表示，蒸馏会掩盖预训练的真实反馈信号、难以形成完整方法论；同时披露 Seed-OSS 系列预训练已在国产芯片上完整跑通，相关经验将用于下一代国产卡上的更大规模训练，并承认与 OpenAI、Anthropic 仍有明显差距。",
+          "insight": "头部中国大模型厂商把核心训练迁到国产算力，意味着国产芯片正在从推理备选走向训练主战场。",
+          "source": "财闻网",
+          "url": "https://www.caiwennews.com/article/1736432.shtml"
+        }
+      ]
+    },
+    {
+      "key": "enterprise",
+      "title": "🏢 企业级 AI 实践",
+      "items": [
+        {
+          "title": "🏢 行业落地 | 纸鸢 AI 用 Agent Harness + 云端虚拟机，端到端交付高考志愿表",
+          "body": "量子位报道，志愿填报服务商纸鸢在第三代产品中借鉴 Codex 的 Agent Harness 架构管理上下文和编排工具调用，并为每位用户分配独立云端虚拟机，让 AI 能自主完成数据检索、方案调整、风险检查，直接产出完整 Excel 志愿表与 PDF 审核报告。创始人刘瑞认为 AI 不会替代规划师，而是接管查询、整理、制表等标准化环节，人工聚焦特殊政策判断与家庭沟通。",
+          "insight": "垂类 Agent 的竞争正从“提供信息”转向“交付成果”，行业数据+业务流程+执行环境的整合能力才是壁垒。",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/515849.html"
+        },
+        {
+          "title": "📜 平台治理 | Tidal 将于 12 月 9 日起清除约 2900 万首纯 AI 生成歌曲",
+          "body": "Ars Technica 等报道，流媒体平台 Tidal 将从 12 月 9 日起拒收并下架全部“纯 AI 生成”曲目，预计到 2027 年初移除约 2900 万首，每天还将拒收 8–8.5 万首新提交的 AI 曲目。Tidal 称过去 90 天上传内容中 43% 为纯 AI 生成，带 AI 标签曲目中 96% 三个月零播放；AI 辅助创作仍被允许，判定依据为发行商元数据与平台检测系统。",
+          "insight": "内容平台对 AIGC 的治理正从“标注+去货币化”升级为“直接清退”，依赖 AI 批量生产内容的商业模式面临平台规则风险。",
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/"
+        },
+        {
+          "title": "🌍 行业动向 | Suno 推出新标签，试图区分“一键生成”与“有人参与”的 AI 音乐",
+          "body": "TechCrunch 报道，在各大流媒体平台收紧 AI 音乐政策之际，AI 音乐创作平台 Suno 周一宣布将推出新标签，用于标示使用多种工具、包含一定人类参与度的作品。CEO Mikey Shulman 在博客中表示认同 YouTube 对纯 AI 曲目去货币化的决定，并主张单一提示词生成的歌曲应如实标注，但人机协作作品不应被一刀切归入 AI 生成类别。",
+          "insight": "“AI 生成”与“AI 辅助”的边界之争将决定创作者分成规则，企业在营销内容中使用生成式 AI 也需提前建立人工参与留痕。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"
+        },
+        {
+          "title": "⚖️ 法律风险 | OpenAI 申请驳回加拿大校园枪击诉讼，法官拒绝封存 ChatGPT 对话",
+          "body": "TechCrunch 报道，OpenAI 正寻求驳回与 Tumbler Ridge 校园枪击案相关的多起诉讼，主张其没有法律义务就枪手 Jesse Van Rootselaar 与 ChatGPT 的对话内容向警方报告。法官已拒绝 OpenAI 封存这些对话记录的请求，相关法庭文件于周一解封。案件将检验 AI 服务商对用户危险言论是否负有预警与报告责任。",
+          "insight": "AI 提供商的“注意义务”边界正在被司法定义，部署面向终端用户的对话系统时，企业需预先设计高风险内容的升级与留存机制。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/"
+        }
+      ]
+    },
+    {
+      "key": "coding",
+      "title": "💻 AI Coding 动态",
+      "items": [
+        {
+          "title": "⏰ 迁移提醒 | GitHub Copilot 将于 12 月 14 日下线 6 款模型，团队需切换模型策略",
+          "body": "GitHub Changelog 公告，Claude Fable 5、Claude Haiku 4.5、Gemini 3.8 Flash、Gemini 4 Argon、Grok 4.6 和 Kimi K3 将于 2026 年 12 月 14 日在 Copilot Chat、内联编辑、ask/agent 模式及代码补全等全部体验中下线。官方建议替代为 Claude Fable 5.2、Claude Haiku 5.5、Gemini 4 Hydrogen、Gemini 4 Carbon、Grok 4.7，Kimi K3 的替代待公布；Haiku 4.5 仅对个人年付订阅保留。",
+          "insight": "距离下线不足一周，Business/Enterprise 管理员应立即检查组织级模型策略与依赖固定模型的自动化工作流。",
+          "source": "GitHub Changelog",
+          "url": "https://x.com/GHchangelog/status/2121347404993569252"
+        },
+        {
+          "title": "🎓 开发者教育 | Google 与 Kaggle 推出免费 5 天 AI Evaluation Intensive，专攻 Agent 评测",
+          "body": "Google 12 月 7 日宣布，继吸引超 200 万学员的 5 天 AI Intensive 系列后，将于 2027 年 1 月 25–29 日免费开设“AI Evaluation Intensive”，面向已上线 Agent 的开发者与 AI 工程师，帮助其从“凭感觉检查”转向严格、可复现的评测。课程由 Google 研究员与 Kaggle 公开基准团队打造，平台中立，每天配套白皮书、播客、Codelab 与真实基准案例。",
+          "insight": "Agent 评测正在成为工程团队的标配技能，企业落地 Agent 前应先建立可回归的评测集，而不是上线后靠用户反馈兜底。",
+          "source": "Google Blog",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
+        },
+        {
+          "title": "🛠️ 开发者实践 | 开发者让 Claude 自写控制 Harness 操控 100 美元无人机，登上 HN 热榜",
+          "body": "开发者 Oleks Gorpynich 12 月 5 日发文记录让 Claude 驱动一架约 100 美元消费级无人机的实验：系统用 Depth Anything V2 把每帧画面转为距离信息（约 0.1 秒/帧），碰撞守卫拒绝任何距障碍物不足 0.35 米的动作，匹配器对画面打分防止模型“谎报完成”，并全程记录每一步日志，让 Claude 在循环中迭代改写自己的控制 Harness。文章在 Hacker News 获得 300+ 分。",
+          "insight": "让编码 Agent 进入物理世界的关键不在模型本身，而在“硬约束 + 可验证完成判定 + 全量日志”的 Harness 设计。",
+          "source": "Oleks Gorpynich 博客（Hacker News 热帖）",
+          "url": "https://oleksgorpynich.com/blog/claude-drone"
+        },
+        {
+          "title": "🔓 开源项目 | 蚂蚁链开源纯哈希零知识证明虚拟机 zkDTVM，单张 RTX 5090 实现以太坊实时证明",
+          "body": "量子位报道，蚂蚁数科旗下蚂蚁链 12 月 6 日开源自研零知识证明虚拟机 zkDTVM。该项目基于纯哈希密码学构建，不依赖椭圆曲线等代数结构，被视为应对 AI 与量子计算冲击现有密码体系的工程路径；在以太坊基金会 EthProofs 基准中把区块证明时间刷新至 3.7 秒，并首次在单张 RTX 5090 上达到实时证明标准，证明大小不足 250KB。",
+          "insight": "AI 加速密码分析的背景下，抗量子、易审计的密码学开源组件将成为开发者基础设施选型的新考量。",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/515845.html"
+        }
+      ]
+    },
+    {
+      "key": "report",
+      "title": "📊 深度报告与论文",
+      "items": [
+        {
+          "title": "🏆 基准评测 | ARC Prize 2026 揭晓：ARC-AGI-2 大奖首次被领走，私榜最高 91.25%",
+          "body": "ARC Prize 基金会 12 月 4 日公布 2026 年竞赛结果：Fields Model 的 Yi-Chia Chen 以 91.25% 的私榜成绩夺得 ARC-AGI-2 大奖（42.75 万美元），Tufa Labs 以 90.00% 居次，共四支队伍越过 85% 门槛，全部在离线、限算力条件下完成；而一年前私榜最佳仅 24.03%。70 万美元的 ARC-AGI-3 大奖仍无人认领，官方将 2026 年定义为“符号建模之年”。",
+          "insight": "为难倒前沿模型而设计的推理基准在一年内被攻破，基准饱和速度远超预期，企业评估模型能力需更依赖自有任务集。",
+          "source": "explainx.ai（引 ARC Prize 官方公告）",
+          "url": "https://www.explainx.ai/blog/arc-prize-2026-results-yi-chia-chen-fields-model-91-percent-arc-agi-2-grand-prize-december-2026"
+        },
+        {
+          "title": "🔬 研究发现 | New Scientist：OpenAI 的 AI 数学论文“顺手”解决了更难的计算机科学问题，自己却没发现",
+          "body": "New Scientist 12 月 4 日报道，OpenAI 上周发布的一篇由 AI 模型生成的矩阵乘法相关数学论文，其细节中实际包含了一个远比论文目标更困难的理论计算机科学问题的解法，而这一发现是外部独立研究者事后才注意到的。报道认为这说明 OpenAI 内部无论是 AI 还是研究人员都没有意识到模型的真正成果，该话题在 Hacker News 获得 240+ 分。",
+          "insight": "AI 产出科研成果的速度已超过人类审阅能力，“AI 发现—人类验证”的瓶颈正转移到评审与归因环节。",
+          "source": "New Scientist",
+          "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/"
+        },
+        {
+          "title": "📐 基准发布 | 脸谱心智发布回环模型基准 LoopBench，并提出“回环”中文术语与型号规范",
+          "body": "量子位报道，脸谱心智（FaceMind）12 月 6 日发布面向 Looped 架构的公开基准 LoopBench，并提出中文命名规范：“循环”专指时间轴复用（RNN/LSTM），“回环”专指深度轴复用（回环 Transformer、回环 DiT），型号采用“35B-A3B-L3B×8”式四段命名。公司还预告全程使用国产算力训练的首个大规模回环 DiT 视频生成模型 Dragon-1.0，称部分任务已逼近头部闭源模型。",
+          "insight": "参数复用正在成为继 MoE 之后的新架构维度，算力受限环境下“用深度换参数”可能是国产模型的重要突破口。",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/515661.html"
+        }
+      ]
+    }
+  ],
+  "closing": [
+    "Agent 生态正在补齐“互联”和“安全”两块基础设施。英伟达、微软、OpenAI 联合推进 Interoperable Context，试图让不同厂商的 Agent 共享上下文；F5 以约 7 亿美元收购 Zenity，把 Agent 行为级防护纳入应用安全平台。对企业而言，多 Agent 架构的核心问题正在从选型转向跨厂商治理。",
+    "算力与地缘仍是行业主线。英伟达与北京监管的非公开协议被重新审视，字节 Seed 则公开坚持自研、不做蒸馏，并已在国产卡上跑通预训练。中美两侧都在把算力供给与合规风险绑定思考，国产芯片从推理备选走向训练主战场的信号愈发明确。",
+    "内容平台与司法正在为生成式 AI 划定边界。Tidal 将清退约 2900 万首纯 AI 歌曲，Suno 推动区分“一键生成”与“人机协作”，OpenAI 校园枪击诉讼则在检验 AI 服务商的注意义务。企业使用 AIGC 与部署面向用户的对话系统，都需要提前设计留痕与升级机制。",
+    "评测成为能力进化的新瓶颈。ARC-AGI-2 在一年内从 24% 被推到 91.25%，OpenAI 的 AI 论文甚至“无意中”解决了更难的问题；Google 与 Kaggle 也开课专攻 Agent 评测。基准饱和越快，企业越需要建立贴近自身业务的评测集。"
+  ],
+  "audit": {
+    "tieluFourScan": "铁律 4 全球 M&A/战略合作/大厂动向扫描（2026-12-08 执行）：已检索 OpenAI partnership/JV/acquisition、Anthropic Accenture/Deloitte/consulting、AI consulting services launch enterprise、site:reuters/bloomberg AI acquisition 及大厂过去 7 天动作。本周新增收并购：F5 约 7 亿美元收购 Zenity（12-03，已纳入热点）；特斯拉-SpaceX 合并告吹（12-07，已纳入）；大厂战略合作：英伟达+微软+OpenAI Interoperable Context（已纳入）。未发现 OpenAI/Anthropic 与咨询公司（含 Accenture/Deloitte）本周新合作或新合资公告；检索到的 OpenAI-TPG 合资、Claude Partner Network、Accenture-Anthropic 均为旧闻，Anthropic 洽购 Decart 传闻日期未核实，未纳入。"
+  }
+}

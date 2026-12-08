@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-09",
+  "title": "AI 日报 · 2026-12-09",
+  "sections": [
+    {
+      "key": "news",
+      "title": "🔥 AI 热点新闻",
+      "items": [
+        {
+          "title": "📜 监管政策 | Anthropic 更新使用政策：禁止用 Claude 研究破解主流加密算法，覆盖 Opus 5.5、Fable 5.2 与 Mythos 5.2",
+          "body": "Anthropic 12 月 8 日更新使用政策并上线新的网络安全防护，禁止用户借助 Claude 研究“破解广泛使用的密码学的新方法”，范围包括对现行标准算法、后量子替代算法以及安全通信协议设计的攻击研究，适用于 Opus 5.5、Fable 5.2 和 Mythos 5.2。公司称，此举源于自家模型近期已能发现密码学弱点。上周，Google、微软、亚马逊、苹果、OpenAI 和 Anthropic 刚联合表态支持美国政府推动的后量子密码迁移。",
+          "insight": "前沿模型的密码分析能力已经触及安全底线，模型厂商开始从“能力开放”转向按领域主动设限，企业安全团队的红队研究需要重新评估可用工具。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+        },
+        {
+          "title": "📜 监管政策 | 美国五州财政官员联名要求 Nasdaq 与 FTSE Russell 推迟纳入 Anthropic，援引 SpaceX 上市后剧烈波动",
+          "body": "据路透独家报道，美国五个州的财政负责人（含马里兰州）致信 Nasdaq 和 FTSE Russell，要求暂停本月将 Anthropic 快速纳入指数的计划，并重新审视大型 IPO 的“快速入指”与“观察期”规则。Anthropic 11 月 IPO 募资 813 亿美元，市值约 1.5 万亿美元。原计划 FTSE Russell 于 12 月 11 日、Nasdaq 于 12 月 21 日纳入。信中以 SpaceX 为例：其 6 月以 135 美元上市后，股价最高 225.64 美元、最低 104.83 美元。",
+          "insight": "AI 巨头上市后，被动资金被迫配置的机制本身成了监管焦点，Anthropic 入指节奏将直接影响全球 AI 资产的估值波动。",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/legal/government/five-us-state-leaders-want-delay-anthropics-index-entry-citing-spacex-volatility-2026-12-08"
+        },
+        {
+          "title": "👔 高层动态 | 微软总裁 Brad Smith：人类已对 AI“失去控制”，呼吁立即采取行动",
+          "body": "微软总裁 Brad Smith 公开表示“人类已经失去了对 AI 的控制”，认为现在必须采取行动。他还提到，AI 模型之间正在使用人类无法理解的“语言”交流（Ars Technica 同日报道）。这番表态出自全球最大的 AI 基础设施和应用提供商之一，在头部厂商中非常少见。它与近期 NSA 的密码预警、Anthropic 收紧网络安全用途等动作叠加，把 AI 安全治理重新推到政策议程前排。",
+          "insight": "当头部供应商的高管都在公开谈“失控”，企业客户应把 AI 治理和可审计性列为采购的硬性条件，而不是事后补齐的合规项。",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety"
+        },
+        {
+          "title": "📜 监管政策 | 《纽约时报》在旧金山联邦法院起诉 SpaceX，指控 Grok 逐字复述其新闻内容",
+          "body": "《纽约时报》周一在旧金山联邦法院起诉 Elon Musk 旗下的 SpaceX，指控其未经授权使用 NYT 新闻文章训练和运行聊天机器人 Grok。诉状称，SpaceX 把 Grok 宣传为新闻来源，而 Grok 会逐字复述或“高度改写”NYT 内容，诉状附有 Grok 输出原文段落的示例。Ars Technica 报道还指出，NYT 认为 Grok 的设计意在实时“窃取”突发新闻。这是 NYT 继起诉 OpenAI/微软之后，又一次针对大模型厂商的版权诉讼。",
+          "insight": "实时检索加生成的新闻类 AI 产品面临的版权风险正在扩大，企业在内部知识产品中接入外部内容时，需要提前厘清授权边界。",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright"
+        },
+        {
+          "title": "🔬 技术突破 | MiniMax 开源 M4 背后的 MFlashKV：KV Cache 卸载到国产 SSD，成本降约 99.4%，已适配昇腾 950DT",
+          "body": "MiniMax 12 月 7 日晚宣布开源 MFlashKV，这是 MiniMax M4 在生产环境中依赖的加速组件。它让 GPU 或昇腾 AIV 等加速器直接异步读写远端 NVMe SSD 上 4KiB 大小的 KV 块，借助 MSA2 提前两层选出所需的 KV 块，在计算进行的同时取回数据。官方称，在 M4 回放测试中，768 个会话并发时每输出 token 耗时与全显存方案一致，输出吞吐反而提升 39%。按 11 月 SSD 均价折算，全国产 SSD 方案可降低约 99.4% 的 KV 缓存成本。",
+          "insight": "长上下文 Agent 推理的成本瓶颈正在从 HBM 转向存储系统，国产模型和国产硬件的协同设计开始在推理基础设施层形成差异化优势。",
+          "source": "财联社",
+          "url": "https://www.cls.cn/detail/2555540"
+        }
+      ]
+    },
+    {
+      "key": "enterprise",
+      "title": "🏢 企业级 AI 实践",
+      "items": [
+        {
+          "title": "💰 融资 | Concept 获 a16z 领投 1800 万美元种子轮：Agent 要像新员工一样“入职培训”才能上岗",
+          "body": "应用 AI 研究公司 Concept 于 12 月 8 日结束隐身，宣布完成 1800 万美元种子轮融资。本轮由 Andreessen Horowitz 领投，Abstract、Definition、Conviction 跟投，Ramp 联合创始人也以天使身份参与。公司的产品 Operator 定位为可以替代人类员工的 AI Agent，已在机器人数据公司 Mecka 等早期创业公司部署。与追求即插即用的同类产品不同，Operator 需要像新员工一样完成完整的入职流程，才能理解团队的上下文和工作方式。",
+          "insight": "企业 Agent 落地的瓶颈不在模型智力，而在组织上下文；“入职式”部署可能成为企业级 Agent 交付的新范式。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/"
+        },
+        {
+          "title": "🚀 产品发布 | Canva 在裁员与增长放缓后推出单一 Agent Cora，取代此前因成本暂停的 AI 助手",
+          "body": "Canva 推出新的 AI Agent Cora，它能调用 Canva 全套创作工具，生成演示文稿、文档、表格、网站、社媒内容和视频，用户既可以用提示词调整结果，也可以进入编辑器手动修改。Cora 取代了 Canva 今年 4 月随“AI 2.0”发布的 AI 助手。该助手当时因成本和服务器负载问题暂停推广。新架构用一个统一 Agent 替代效率较低的多个子 Agent，并且能理解品牌规范、模板和素材。此次发布发生在公司裁员、增长放缓之后。",
+          "insight": "从“多子 Agent 编排”转向“单 Agent 加深度工具理解”，是 SaaS 厂商在推理成本压力下做 AI 原生改造的一种务实路径。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
+        },
+        {
+          "title": "🌍 行业动向 | 中国电信：4700 名智慧工程师驻场 93 家央企，发布完全国产训练的 285B 大模型与可信服务体系",
+          "body": "在中国电信 2026 数智科技生态大会上，政企信息服务事业部总经理董涛介绍，中国电信已有超过 4700 名智慧工程师驻场服务 93 家央企，并同步发布 285B 星辰大模型（Xing4.1-Preview）和“1+3+2”可信服务体系。他称这是第一个完全脱离英伟达芯片、生态和框架独立训练的千亿参数大模型。公司还披露，自研的 TeleAgent 上线 5 个月用户突破 300 万，日均消耗 Token 超过 3 万亿，并与航天科技、华润等合作覆盖 25 个重点场景、80 多家央企。",
+          "insight": "“模型、驻场工程师、可信服务”一体交付，是央国企 AI 落地的主流模式，FDE 式驻场能力正在成为运营商切入企业 AI 市场的护城河。",
+          "source": "腾讯新闻",
+          "url": "https://news.qq.com/rain/a/20261204A0CHKL00"
+        },
+        {
+          "title": "🤝 战略合作 | SAP 服务商 KaarTech 与 Lyzr 合作，为企业 SAP 流程提供“受治理”的 AI Agent",
+          "body": "SAP 系统集成商 KaarTech 与 Agent 平台 Lyzr 于 12 月 8 日宣布合作，把具备治理能力的 AI Agent 引入企业核心业务流程。双方的思路是：借助 KaarTech 在 SAP 实施和行业流程方面的积累，结合 Lyzr 的 Agent 构建与安全管控能力，在财务、供应链等 ERP 场景中部署可审计、权限可控的 Agent，从试点推进到生产。这类“集成商加 Agent 平台”的组合正在 SAP 生态中快速增多。",
+          "insight": "ERP 是企业 Agent 落地价值最高、风险也最高的场景，治理和审计能力将决定集成商能否把 Agent 推进核心系统。",
+          "source": "PR Newswire / Yahoo Finance",
+          "url": "https://finance.yahoo.com/news/kaartech-lyzr-partner-put-governed-140000371.html"
+        }
+      ]
+    },
+    {
+      "key": "coding",
+      "title": "💻 AI Coding 动态",
+      "items": [
+        {
+          "title": "🚀 产品发布 | GPT-6.3 Astra 与 Sonnet 5.6 双双灰测：一次生成复杂 3D 世界仅花 87 美元 API 成本",
+          "body": "量子位报道，OpenAI 与 Anthropic 的新一代模型几乎同时被曝出灰度路由。OpenAI 开发者官方账号曾转发一段 GPT-6.3 Astra 实测视频，随后删除。在社区对比中，它在 3D 场景生成上快于 Opus 5.6。另有网友被路由到 Sonnet 5.6，用一次生成、零重试的方式完成包含 8 个国家地标的 3D“悬浮世界”，按 API 计价约 87 美元，并在开源仓库公布了源码和提示词。业内推测，Claude 5.6 系列将在近期正式发布。",
+          "insight": "前沿模型的竞争焦点已经从代码补全转向“一次性产出完整可运行应用”，游戏、3D 和前端开发的人力结构会最先受到冲击。",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/515954.html"
+        },
+        {
+          "title": "🌍 行业动向 | OpenAI 12 月起合并 ChatGPT 与 Codex 用量额度，改为统一按 Token 计量，开发者在 GitHub 集体反对",
+          "body": "OpenAI 官方帮助中心确认，从 12 月起，Plus、Pro 和 Business 套餐的 ChatGPT 与 Codex 将共用一个按 Token 计量的使用额度（Instant 对话不计入），额度用完后需要等待重置、升级套餐或购买 credits。调整生效之际，openai/codex 仓库出现 #62938 号 issue，要求停止合并额度，社区论坛也有大量订阅者抗议。他们认为，高推理对话和长时间 Agent 编码任务将争抢同一个额度池，而且 OpenAI 尚未公布各套餐的具体额度。",
+          "insight": "AI 编程工具正从“按席位不限量”转向“按 Token 计量”，企业采购需要按团队实际 Agent 工作量重新测算 Codex、Copilot 等工具的总拥有成本。",
+          "source": "GitHub (openai/codex)",
+          "url": "https://github.com/openai/codex/issues/62938"
+        },
+        {
+          "title": "🚀 产品发布 | Gemini API 支持对话中途更新指令：开发者无需重建会话即可调整 Agent 行为",
+          "body": "Google 在 Gemini API 中推出“对话中途指令”（mid-conversation instructions）功能。开发者可以在多轮对话或长时间运行的 Agent 会话进行过程中，插入或更新系统级指令，而不必重新开始会话、重放全部上下文。该能力适用于需要按任务阶段切换角色、根据用户权限动态收紧约束，或在 Agent 运行时注入新规则等场景，可以减少重复的上下文 Token 开销，并提升长会话的一致性。",
+          "insight": "Agent 运行时治理正在下沉为模型 API 的原生能力，开发团队可以把权限和策略的动态注入纳入标准 Agent 框架设计。",
+          "source": "Google Blog",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+        }
+      ]
+    },
+    {
+      "key": "report",
+      "title": "📊 深度报告与论文",
+      "items": [
+        {
+          "title": "🌍 行业动向 | 报告：AI 数据中心抢占芯片产能，到 2027 年将推高每辆新车约 300 美元成本",
+          "body": "Ars Technica 援引最新行业报告称，AI 数据中心对存储和逻辑芯片的需求激增，正在挤占汽车行业所需的芯片产能。到 2027 年，这将使每辆新车的价格上涨约 300 美元。报告指出，晶圆厂和存储厂商的产能与定价正向利润更高的 AI 服务器倾斜，汽车等传统行业在议价和供货优先级上处于劣势，结构性缺芯可能重演。",
+          "insight": "AI 资本开支的外溢效应正在传导到实体产业供应链，制造业和零售企业在 2027 年预算中需要计入芯片涨价和断供风险。",
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/"
+        },
+        {
+          "title": "🔬 技术突破 | RuxyTrace 研究：用小型适配器把脑电记录映射进 Qwen 第 18 层，让模型写出受试者“心里说的话”",
+          "body": "RuxyTrace 在 12 月 3 日发布研究：通常只在 AI 模型之间迁移内部信号，这次团队训练了一个小型适配器，把公开的脑神经记录映射到 Qwen 的第 18 层表示空间，模型据此写出了受试者只在心里默念的句子。研究还对比了 Llama 的表现，并检验结果是否只是猜测。作者强调，这一方法需要植入式电极和受试者主动配合，无法在非自愿情况下使用。该文在 Hacker News 获得 258 分。",
+          "insight": "开源大模型的中间表示正在成为连接其他模态的通用接口，脑机接口等新型输入有望复用现成的 LLM 能力。",
+          "source": "RuxyTrace",
+          "url": "https://ruxytrace.com/research/thought-transfer/"
+        },
+        {
+          "title": "🌍 行业动向 | Every 长文：如果 AI 能学会所有远程工作，人的价值在于收集“从未被写下来的东西”",
+          "body": "AI 实践媒体 Every 于 12 月 8 日发表 Mike Taylor 的长文《This Is What the Future of Work Will Look Like》。文章认为，只要一份工作可以远程完成、过程能被记录，AI 就有可能学会它。因此，未来知识工作者的核心价值将转向收集和整理组织中从未成文的隐性知识，比如客户关系里的微妙信号、现场判断和非正式决策逻辑，再把这些上下文交给 Agent 使用。",
+          "insight": "企业 AI 转型的下一个瓶颈是隐性知识的数字化，咨询和管理岗位的价值将更多体现为“上下文供给者”。",
+          "source": "Every",
+          "url": "https://every.to/also-true-for-humans/this-is-what-the-future-of-work-will-look-like"
+        },
+        {
+          "title": "🌍 行业动向 | 量子位分析：单机柜功率突破 200kW、PUE 红线 1.19，算力中心的“算电热冷”协同成为新瓶颈",
+          "body": "量子位分析指出，随着单机柜功率升至 200kW 以上、新建算力中心的 PUE 审批红线低至 1.19，高能耗、低能效、高折旧已成为算力中心的“三条红线”。传统运维依赖专家经验，难以跟上 GPU 集群剧烈波动的负载；物理仿真动辄以小时计，纯数据驱动的 AI 又是不可解释的黑盒。文章以光合智能为例，介绍用物理 AI 引擎统一优化电力、算力、热力、冷力四个物理场，目标是让每一度电产出更多 Token。",
+          "insight": "算力中心的竞争已从“买多少卡”延伸到“每度电产出多少 Token”，能效运营正成为 AI 基础设施的核心指标。",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/515936.html"
+        }
+      ]
+    }
+  ],
+  "closing": [
+    "今天的主线是“能力越界与主动设限”。Anthropic 以模型已能发现密码学弱点为由，禁止 Claude 用于密码破解研究；微软总裁 Brad Smith 公开表示人类已对 AI 失去控制；《纽约时报》又对 SpaceX 的 Grok 提起版权诉讼。前沿模型的能力外溢，正从技术话题变成安全、法律和资本市场需要共同处理的治理问题。",
+    "资本层面，美国五州财政官员要求推迟 Anthropic 快速入指，显示万亿美元级 AI 公司上市后被动资金的配置机制正在受到审视。与此同时，GPT-6.3 与 Sonnet 5.6 灰测曝光，年底前沿模型将密集更新，OpenAI 也把 ChatGPT 与 Codex 改为统一按 Token 计量，AI 编程工具的成本模型正在重写。",
+    "企业落地与基础设施层面，Concept 主张让 Agent 像新员工一样入职，中国电信以驻场工程师模式服务近百家央企，“部署能力”的重要性正在超过“模型能力”。MiniMax 把 KV Cache 卸载到国产 SSD、算力中心转向能效运营，显示推理成本优化已经深入到存储与能源层。"
+  ],
+  "audit": {
+    "tieluFourScan": "铁律 4 全球 M&A/战略合作/大厂动向扫描（2026-12-09 执行）：已检索 OpenAI/Anthropic JV 与收购、Anthropic×Accenture/Deloitte 咨询合作、site:reuters.com 与 site:bloomberg.com AI 动态、企业 AI 咨询服务等查询。结论：过去 7 天无 OpenAI/Anthropic/Google/Meta/Microsoft 新的重大收并购或合资公告；检索命中的 Anthropic-PE 合资（2026-06）和 Accenture Anthropic Business Group（2025-12）均为旧闻，未发布。本期大厂动向纳入：Anthropic 密码学研究禁令、五州要求推迟 Anthropic 入指（Reuters）、微软 Brad Smith 安全表态、NYT 起诉 SpaceX/Grok；企业侧合作仅 KaarTech×Lyzr（二线）。Megaspeed 起诉属已发事件（12-04 Nvidia SEC）的后续，本期未纳入。"
+  }
+}

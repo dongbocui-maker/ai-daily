@@ -1,0 +1,360 @@
+{
+  "date": "2026-12-13",
+  "title": "Builder Signals · 2026-12-13",
+  "generatedAt": "2026-12-12T23:00:17.442Z",
+  "feedGeneratedAt": "2026-12-12T06:32:30.036Z",
+  "summary": "Follow Builders 今日捕捉到 38 条 X 动态、1 集播客、0 篇博客；本站精选 14 条高信号内容。",
+  "stats": {
+    "xBuilders": 18,
+    "totalTweets": 38,
+    "selectedXTweets": 13,
+    "podcastEpisodes": 1,
+    "blogPosts": 0,
+    "selectedItems": 14
+  },
+  "featured": [
+    {
+      "id": "digest-x-0-QWFyb24gTG",
+      "kind": "x",
+      "source": "X",
+      "sourceName": "Aaron Levie",
+      "handle": "levie",
+      "title": "Aaron Levie · Box CEO",
+      "summaryEn": "Box CEO Aaron Levie made two connected points. First, GPT-6.3 Astra is another huge jump, and its biggest implication is that anything adjacent to coding—design, cyber, manufacturing, life sciences, architecture—will accelerate, since agents can use computers, any tool, or write code to solve problems. Second, agent product management is flipping: the scaffolding and rigid workflows once needed to make agents barely effective now get in the way. The job is shifting to safely enabling more skills, sandboxes, broade…",
+      "insightZh": "Box CEO Aaron Levie 连发两条，核心判断很清晰：第一，GPT-6.3 Astra 又是一次跨领域的大跳跃，最大的影响是「一切与编码相邻的领域」都会加速——设计、网络安全、制造、生命科学、建筑等，因为 Agent 能用电脑、调工具、写代码解决问题。第二，Agent 产品管理的工作重心正在反转：过去要给模型「裹泡泡纸」、写精确流程和规则才能勉强可用，如今这些反而成了障碍；现在的工作是安全地扩展 Agent 能处理的技能、沙箱、工具调用，并用 evals 做爬坡。终局可能是模型几乎包揽一切，人的工作是定义领域、UX、安全、算力、数据访问和工具。",
+      "tags": [
+        "OpenAI",
+        "Agent",
+        "Coding",
+        "Product"
+      ],
+      "url": "https://x.com/levie/status/2131605029044044078",
+      "publishedAt": "2026-12-12T04:20:16.000Z",
+      "metrics": {
+        "likes": 93,
+        "retweets": 5,
+        "replies": 37,
+        "score": 187
+      }
+    },
+    {
+      "id": "digest-x-1-VGhpYmF1bH",
+      "kind": "x",
+      "source": "X",
+      "sourceName": "Thibault Sottiaux",
+      "handle": "thsottiaux",
+      "title": "Thibault Sottiaux · OpenAI Codex & ChatGPT 负责人",
+      "summaryEn": "OpenAI Codex lead Thibault Sottiaux shared a practical tip: GPT-6.3 Astra responds well to time-based constraints—try \"Quick, I need this in 2 mins\" or \"You can take 20 mins, it's not urgent and I prefer it very polished.\" He also announced the Astra usage reset has landed, noting that with 3X usage for Astra the resets \"hit 3X harder,\" on OpenAI's 11th birthday.",
+      "insightZh": "OpenAI Codex 负责人 Thibault Sottiaux 分享了一个 GPT-6.3 Astra 的实用技巧：它对「时间约束」响应很好——可以直接说「快，我 2 分钟内要」或「你可以花 20 分钟，不急，我更要打磨好」。另外，Astra 当日用量额度重置已落地；他还提到 Astra 是 3 倍用量消耗，所以重置的感受也会「3 倍明显」，当天恰逢 OpenAI 11 周年。",
+      "tags": [
+        "OpenAI",
+        "Coding"
+      ],
+      "url": "https://x.com/thsottiaux/status/2131634402371518654",
+      "publishedAt": "2026-12-12T06:17:00.000Z",
+      "metrics": {
+        "likes": 1423,
+        "retweets": 90,
+        "replies": 209,
+        "score": 2201
+      }
+    },
+    {
+      "id": "digest-podcast-0-VGhlIE1BRC",
+      "kind": "podcast",
+      "source": "Podcast",
+      "sourceName": "The MAD Podcast with Matt Turck",
+      "title": "Every Piece of Software Will Need to Be Rewritten | Matan Grinberg (Factory)",
+      "summaryEn": "Over the next 6–12 months nearly every piece of software will need to be (partly) rewritten—and rewritten again with each new frontier model. The durable asset is the software factory of specs, tests and validators, not the code itself. Matan Grinberg, co-founder and CEO of Factory (a decade in theoretical physics; Factory reached a $5B valuation in three years), opened on the US government's warning that AI-driven discoveries affect most current encryption and that organizations should move to post-quantum standards. His stance: worry, don't panic—it's a matter of months, not weeks, but it's a wake-up call that remediation cycle times must shrink dramatically, since future windows may be weeks or days. Factory shipped an open-source migrate-post-quantum skill within 24 hours that scans codebases for RSA/Diffie-Hellman usage and opens PRs. He also argued frontier models should be releas…",
+      "insightZh": "未来 6-12 个月几乎所有软件都需要（部分）重写，而且每出一个新前沿模型就要再重写一次——真正的资产将是规格、测试、校验器构成的「软件工厂」，而不是代码本身。 Factory 联合创始人兼 CEO Matan Grinberg（十年理论物理背景，Factory 三年做到 50 亿美元估值）从本周美国政府关于 AI 发现影响主流加密、需向后量子标准迁移的声明谈起。他的态度是「该担心但不必恐慌」：不是 RSA 几周内全线崩溃，但可能是几个月的事；更重要的是这是一声警钟——修复周期必须大幅缩短，未来窗口可能只有几周甚至几天。Factory 在公告后 24 小时内开源了 migrate-post-quantum skill，让 Agent 扫描代码库、定位 RSA/Diffie-Hellman 等薄弱点并直接提 PR。他还主张前沿模型发布应分阶段：先对银行等关键基础设施做红队与修复，再向公众开放。 他对「软件工厂」的定义是：每家公司本来就有软件工厂，只是是手工、零散的；未来人类工程师不再直接造软件，而是造「造软件的工厂」。规格、PRD、linter、测试和工厂本身定义软件的「轮廓」，代码像河水一样持续流动更新。企业落地的三个切入点：一是网络安全漏洞修复（近一个半月几乎全是这类需求，借助模型路由比竞品便宜最多 10 倍）；二是 COBOL、Java 等现代化迁移——把两年的苦活压到两个月，是推动工程师采纳的最佳入口；三是从工单到上线的全生命周期自动化。他强调企业 AI ROI 的最大障碍是「上下文与信息架构」而非模型能力；对抗 context rot 的方法是把隐性知识沉淀进确定性的校验器、linter、pre-commit hook 和测试，而不是塞进上下文窗口。 关于产品与市场：Missions 支持 Agent 连续数周处理长周期任务，继任者 Workstreams 可持续运行且支持多人协作，避免人与 Agent 重复劳动。Factory 部分代码库约 70% 由 Factory 自身生成。成功企业的共性是「敢想」——硅谷按 10 倍思考，大企业按 10% 思考，至少要…",
+      "tags": [
+        "Agent",
+        "Coding",
+        "Product",
+        "Startup"
+      ],
+      "url": "https://www.youtube.com/@DataDrivenNYC/videos",
+      "publishedAt": "2026-12-10T12:30:00.000Z",
+      "handle": ""
+    }
+  ],
+  "sections": [
+    {
+      "key": "x",
+      "label": "X Signals",
+      "description": "来自 builders / founders / researchers 的实时短信号。",
+      "items": [
+        {
+          "id": "digest-x-0-QWFyb24gTG",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Aaron Levie",
+          "handle": "levie",
+          "title": "Aaron Levie · Box CEO",
+          "summaryEn": "Box CEO Aaron Levie made two connected points. First, GPT-6.3 Astra is another huge jump, and its biggest implication is that anything adjacent to coding—design, cyber, manufacturing, life sciences, architecture—will accelerate, since agents can use computers, any tool, or write code to solve problems. Second, agent product management is flipping: the scaffolding and rigid workflows once needed to make agents barely effective now get in the way. The job is shifting to safely enabling more skills, sandboxes, broade…",
+          "insightZh": "Box CEO Aaron Levie 连发两条，核心判断很清晰：第一，GPT-6.3 Astra 又是一次跨领域的大跳跃，最大的影响是「一切与编码相邻的领域」都会加速——设计、网络安全、制造、生命科学、建筑等，因为 Agent 能用电脑、调工具、写代码解决问题。第二，Agent 产品管理的工作重心正在反转：过去要给模型「裹泡泡纸」、写精确流程和规则才能勉强可用，如今这些反而成了障碍；现在的工作是安全地扩展 Agent 能处理的技能、沙箱、工具调用，并用 evals 做爬坡。终局可能是模型几乎包揽一切，人的工作是定义领域、UX、安全、算力、数据访问和工具。",
+          "tags": [
+            "OpenAI",
+            "Agent",
+            "Coding",
+            "Product"
+          ],
+          "url": "https://x.com/levie/status/2131605029044044078",
+          "publishedAt": "2026-12-12T04:20:16.000Z",
+          "metrics": {
+            "likes": 93,
+            "retweets": 5,
+            "replies": 37,
+            "score": 187
+          }
+        },
+        {
+          "id": "digest-x-1-VGhpYmF1bH",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Thibault Sottiaux",
+          "handle": "thsottiaux",
+          "title": "Thibault Sottiaux · OpenAI Codex & ChatGPT 负责人",
+          "summaryEn": "OpenAI Codex lead Thibault Sottiaux shared a practical tip: GPT-6.3 Astra responds well to time-based constraints—try \"Quick, I need this in 2 mins\" or \"You can take 20 mins, it's not urgent and I prefer it very polished.\" He also announced the Astra usage reset has landed, noting that with 3X usage for Astra the resets \"hit 3X harder,\" on OpenAI's 11th birthday.",
+          "insightZh": "OpenAI Codex 负责人 Thibault Sottiaux 分享了一个 GPT-6.3 Astra 的实用技巧：它对「时间约束」响应很好——可以直接说「快，我 2 分钟内要」或「你可以花 20 分钟，不急，我更要打磨好」。另外，Astra 当日用量额度重置已落地；他还提到 Astra 是 3 倍用量消耗，所以重置的感受也会「3 倍明显」，当天恰逢 OpenAI 11 周年。",
+          "tags": [
+            "OpenAI",
+            "Coding"
+          ],
+          "url": "https://x.com/thsottiaux/status/2131634402371518654",
+          "publishedAt": "2026-12-12T06:17:00.000Z",
+          "metrics": {
+            "likes": 1423,
+            "retweets": 90,
+            "replies": 209,
+            "score": 2201
+          }
+        },
+        {
+          "id": "digest-x-2-TmFuIFl1IM",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Nan Yu",
+          "handle": "thenanyu",
+          "title": "Nan Yu · OpenAI Codex（前 Linear）",
+          "summaryEn": "Nan Yu of OpenAI Codex argued that models are now good enough that the most effective way to distribute single-player software is to send someone a fairly complete spec and let their Codex build it locally—then prompt a few times to customize. That, he says, is real malleable software, not a bucket of parts that never quite fits.",
+          "insightZh": "OpenAI Codex 的 Nan Yu 提出一个很有意思的软件分发观点：模型已经好到一个程度——分发单用户软件最有效的方式，是给对方一份相当完整的规格说明，让他本机的 Codex 直接构建出来；不满意就再 prompt 几次按需定制。他认为这才是真正的「可塑软件」，而不是一堆永远拼不严丝合缝的零件。",
+          "tags": [
+            "OpenAI",
+            "Coding",
+            "Research"
+          ],
+          "url": "https://x.com/thenanyu/status/2131499527731589212",
+          "publishedAt": "2026-12-11T21:21:03.000Z",
+          "metrics": {
+            "likes": 91,
+            "retweets": 1,
+            "replies": 15,
+            "score": 125
+          }
+        },
+        {
+          "id": "digest-x-3-QW1qYWQgTW",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Amjad Masad",
+          "title": "Amjad Masad · Replit CEO",
+          "summaryEn": "Replit CEO Amjad Masad reported that an ML project of his had plateaued, with the last three model generations making no progress—until 6.3 Astra finally broke through. He also said Replit is always working to find customers the best token at the cheapest price.",
+          "insightZh": "Replit CEO Amjad Masad 给出了一条 GPT-6.3 Astra 的一手反馈：他有个 ML 项目卡在平台期，过去三代模型都没推动进展，6.3 Astra 终于突破了。他同时表示 Replit 一直在为客户寻找「价格最低的最好 token」。",
+          "tags": [
+            "OpenAI",
+            "Research"
+          ],
+          "url": "https://x.com/amasad/status/2131534965041205721",
+          "publishedAt": null,
+          "handle": ""
+        },
+        {
+          "id": "digest-x-4-RGFuIFNoaX",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Dan Shipper",
+          "title": "Dan Shipper · Every CEO",
+          "summaryEn": "Every CEO Dan Shipper visualized how Astra 6.3 writes versus other frontier models: it is more casual and relatable than 6.2 and peers, using \"you\" and concrete real-world references far more. It writes short sentences and short answers—its concision is both its strength and its weakness. He also pointed to Katie's perspective on Astra 6.3.",
+          "insightZh": "Every CEO Dan Shipper 对 Astra 6.3 的写作风格做了可视化对比：它比 6.2 及其他前沿模型更口语化、更接地气，更多使用「you」并谈论具体的现实事物；句子短、回答短——简洁既是它的优势也是短板。他还推荐了同事 Katie 对 Astra 6.3 的评测视角。",
+          "tags": [
+            "Research"
+          ],
+          "url": "https://x.com/danshipper/status/2131471281119977977",
+          "publishedAt": null,
+          "handle": ""
+        },
+        {
+          "id": "digest-x-5-UGV0ZXIgWW",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Peter Yang",
+          "title": "Peter Yang · Roblox 产品负责人、AI 教程创作者",
+          "summaryEn": "Peter Yang poured some cold water on the \"Astra 6.3 is AGI\" hype: he had Astra (extra high, 5 revision attempts) recreate four GTA 6 trailer scenes with threeJS and Blender—decent, but below expectations. His sharper point: 99% of these generations never become real playable games. If \"I made GTA 7\" were real, why doesn't anyone keep investing, ship to the App Store or Steam and make it fun? No AI matches 5,000+ people spending 10+ years on a masterpiece.",
+          "insightZh": "Peter Yang 给 Astra 6.3 的「AGI 热」泼了点冷水：他让 Astra（extra high 档、5 次修改机会）参照 GTA 6 预告片用 threeJS 和 Blender 复刻 4 个场景，结果「还行，但低于预期」。他更尖锐的观点是：99% 的这类生成从未变成真正可玩、可持续的游戏——如果「我做了 GTA 7」是真的，为何没人继续投入打磨、上架 App Store 或 Steam？AI 再强，也比不上 5000 多人花十多年打磨的作品。",
+          "tags": [
+            "Product"
+          ],
+          "url": "https://x.com/petergyang/status/2131582821026369825",
+          "publishedAt": null,
+          "handle": ""
+        },
+        {
+          "id": "digest-x-6-R3VpbGxlcm",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Guillermo Rauch",
+          "handle": "rauchg",
+          "title": "Guillermo Rauch · Vercel CEO",
+          "summaryEn": "Vercel CEO Guillermo Rauch built a Vercel store demo on NeDO (Neural Deformable Optimizer) from NVIDIA and Dalian University, praising the open research for \"solving\" cloth physics with smooth in-browser performance. He also said Vercel's shipping acceleration is genuinely astonishing—the more they use Vercel to build Vercel, the faster they get.",
+          "insightZh": "Vercel CEO Guillermo Rauch 基于 NVIDIA 与大连理工的 Neural Deformable Optimizer (NeDO) 做了一个 Vercel 商店 demo，盛赞这项开放研究「解决」了布料物理且能在浏览器中流畅运行。他还表示 Vercel 的交付速度提升「令人震惊」，越用 Vercel 构建 Vercel 就越快——回应当初对 AI 编码价值的质疑。",
+          "tags": [
+            "Product",
+            "Research"
+          ],
+          "url": "https://x.com/rauchg/status/2131560563985756662",
+          "publishedAt": "2026-12-11T17:27:44.000Z",
+          "metrics": {
+            "likes": 426,
+            "retweets": 10,
+            "replies": 95,
+            "score": 656
+          }
+        },
+        {
+          "id": "digest-x-7-TWFkaHUgR3",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Madhu Guru",
+          "title": "Madhu Guru · Meta AI 高级总监（前 Google Gemini/Veo/Nano Banana 负责人）",
+          "summaryEn": "Madhu Guru satirized doc-writing in 2026: the \"based\" way is to dump thoughts into AI, spin up parallel agents, give ever more nitpicky feedback, give up after 3 days and 50 versions, write it yourself, and credit a fleet of agents. The \"cringe\" way: open an empty doc, fight through, finish in a day—and get called a boomer.",
+          "insightZh": "Madhu Guru 用一段反讽调侃 2026 年怎么写文档：「潮」的做法是把想法丢给 AI、开多个并行 Agent、反复挑刺，3 天 50 个版本后放弃、自己写，然后对外宣称「Agent 舰队干了重活」；「土」的做法是打开空白文档硬写，一天写完，却被叫「老古董」。讽刺的是 AI 写作流程中的效率幻觉。",
+          "tags": [
+            "Agent"
+          ],
+          "url": "https://x.com/realmadhuguru/status/2131527015643902347",
+          "publishedAt": null,
+          "handle": ""
+        },
+        {
+          "id": "digest-x-8-R29vZ2xlIE",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Google Labs",
+          "title": "Google Labs · Google AI 实验产品",
+          "summaryEn": "Google Labs announced that anyone can now experience Project Genie live—no subscription or invite required. Sign in, join a live session and help steer events in real time with others; Google AI Ultra subscribers can host their own livestreams.",
+          "insightZh": "Google Labs 宣布 Project Genie 现已支持任何人进入直播会话体验，无需订阅或邀请：登录后可与其他人一起实时引导事件发展；Google AI Ultra 订阅者还可以从直播应用中选择并自行开播。",
+          "tags": [],
+          "url": "https://x.com/GoogleLabs/status/2131529602875174973",
+          "publishedAt": null,
+          "handle": ""
+        },
+        {
+          "id": "digest-x-9-QWxleCBBbG",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Alex Albert",
+          "handle": "alexalbert__",
+          "title": "Alex Albert · Anthropic Research",
+          "summaryEn": "Anthropic's Alex Albert is now hosting an Anthropic podcast, with first episodes out. He's soliciting questions—\"If you could ask anyone at Anthropic one question, what would it be?\"—hard ones welcome, via replies or voice notes to podcast at anthropic dot com.",
+          "insightZh": "Anthropic 的 Alex Albert 开始主持一档 Anthropic 播客，首批节目已上线，并征集问题：「如果可以问 Anthropic 任何人一个问题，你会问什么？」欢迎尖锐问题，可回复或发送语音留言至 podcast@anthropic.com。",
+          "tags": [
+            "Claude",
+            "Research"
+          ],
+          "url": "https://x.com/alexalbert__/status/2131429731061146017",
+          "publishedAt": "2026-12-11T16:43:42.000Z",
+          "metrics": {
+            "likes": 440,
+            "retweets": 26,
+            "replies": 159,
+            "score": 862
+          }
+        },
+        {
+          "id": "digest-x-10-R2FycnkgVG",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Garry Tan",
+          "handle": "garrytan",
+          "title": "Garry Tan · Y Combinator 总裁兼 CEO",
+          "summaryEn": "YC's Garry Tan said Capy Captains changed how he understands his software factory can work, calling it almost certainly SOTA for agentic coding. He also argued for protecting general-purpose technologies against monopoly capture.",
+          "insightZh": "YC 的 Garry Tan 推荐 Capy Captains，称其改变了他对「软件工厂」运作方式的理解，在 Agentic Coding 方面「几乎肯定是 SOTA」。他还呼吁保护通用技术免受垄断控制。",
+          "tags": [
+            "Agent",
+            "Coding",
+            "Startup"
+          ],
+          "url": "https://x.com/garrytan/status/2131598959835853265",
+          "publishedAt": "2026-12-12T03:56:09.000Z",
+          "metrics": {
+            "likes": 94,
+            "retweets": 8,
+            "replies": 12,
+            "score": 150
+          }
+        },
+        {
+          "id": "digest-x-11-TmlrdW5qIE",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Nikunj Kothari",
+          "title": "Nikunj Kothari · FPV Ventures 合伙人",
+          "summaryEn": "FPV Ventures partner Nikunj Kothari called out OpenAI's model picker: what's default vs latest vs 6.3 Astra? Even spending 3+ hours a day on models, he can no longer tell what to use for what.",
+          "insightZh": "FPV Ventures 合伙人 Nikunj Kothari 吐槽 OpenAI 的模型选择器：default、latest、6.3 Astra 到底有何区别？即使他每天花 3 小时以上用模型，也已经搞不清什么场景该用哪个——产品命名与选择体验正在成为用户痛点。",
+          "tags": [
+            "OpenAI",
+            "Research"
+          ],
+          "url": "https://x.com/nikunj/status/2131605451796275568",
+          "publishedAt": null,
+          "handle": ""
+        },
+        {
+          "id": "digest-x-12-WmFyYSBaaG",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Zara Zhang",
+          "title": "Zara Zhang · Builder",
+          "summaryEn": "Zara Zhang argued that AI is turning everyone into sameness, and people need better ways to express individuality and taste. She also shared her latest exploration for her personal website.",
+          "insightZh": "Zara Zhang 认为 AI 正在让所有人变得千篇一律，人们需要更好的方式来表达个性和品味；她也分享了自己个人网站的最新探索。",
+          "tags": [],
+          "url": "https://x.com/zarazhangrui/status/2131493777907003718",
+          "publishedAt": null,
+          "handle": ""
+        }
+      ]
+    },
+    {
+      "key": "podcast",
+      "label": "Podcasts",
+      "description": "长访谈与播客，适合判断技术路线和战略假设。",
+      "items": [
+        {
+          "id": "digest-podcast-0-VGhlIE1BRC",
+          "kind": "podcast",
+          "source": "Podcast",
+          "sourceName": "The MAD Podcast with Matt Turck",
+          "title": "Every Piece of Software Will Need to Be Rewritten | Matan Grinberg (Factory)",
+          "summaryEn": "Over the next 6–12 months nearly every piece of software will need to be (partly) rewritten—and rewritten again with each new frontier model. The durable asset is the software factory of specs, tests and validators, not the code itself. Matan Grinberg, co-founder and CEO of Factory (a decade in theoretical physics; Factory reached a $5B valuation in three years), opened on the US government's warning that AI-driven discoveries affect most current encryption and that organizations should move to post-quantum standards. His stance: worry, don't panic—it's a matter of months, not weeks, but it's a wake-up call that remediation cycle times must shrink dramatically, since future windows may be weeks or days. Factory shipped an open-source migrate-post-quantum skill within 24 hours that scans codebases for RSA/Diffie-Hellman usage and opens PRs. He also argued frontier models should be releas…",
+          "insightZh": "未来 6-12 个月几乎所有软件都需要（部分）重写，而且每出一个新前沿模型就要再重写一次——真正的资产将是规格、测试、校验器构成的「软件工厂」，而不是代码本身。 Factory 联合创始人兼 CEO Matan Grinberg（十年理论物理背景，Factory 三年做到 50 亿美元估值）从本周美国政府关于 AI 发现影响主流加密、需向后量子标准迁移的声明谈起。他的态度是「该担心但不必恐慌」：不是 RSA 几周内全线崩溃，但可能是几个月的事；更重要的是这是一声警钟——修复周期必须大幅缩短，未来窗口可能只有几周甚至几天。Factory 在公告后 24 小时内开源了 migrate-post-quantum skill，让 Agent 扫描代码库、定位 RSA/Diffie-Hellman 等薄弱点并直接提 PR。他还主张前沿模型发布应分阶段：先对银行等关键基础设施做红队与修复，再向公众开放。 他对「软件工厂」的定义是：每家公司本来就有软件工厂，只是是手工、零散的；未来人类工程师不再直接造软件，而是造「造软件的工厂」。规格、PRD、linter、测试和工厂本身定义软件的「轮廓」，代码像河水一样持续流动更新。企业落地的三个切入点：一是网络安全漏洞修复（近一个半月几乎全是这类需求，借助模型路由比竞品便宜最多 10 倍）；二是 COBOL、Java 等现代化迁移——把两年的苦活压到两个月，是推动工程师采纳的最佳入口；三是从工单到上线的全生命周期自动化。他强调企业 AI ROI 的最大障碍是「上下文与信息架构」而非模型能力；对抗 context rot 的方法是把隐性知识沉淀进确定性的校验器、linter、pre-commit hook 和测试，而不是塞进上下文窗口。 关于产品与市场：Missions 支持 Agent 连续数周处理长周期任务，继任者 Workstreams 可持续运行且支持多人协作，避免人与 Agent 重复劳动。Factory 部分代码库约 70% 由 Factory 自身生成。成功企业的共性是「敢想」——硅谷按 10 倍思考，大企业按 10% 思考，至少要…",
+          "tags": [
+            "Agent",
+            "Coding",
+            "Product",
+            "Startup"
+          ],
+          "url": "https://www.youtube.com/@DataDrivenNYC/videos",
+          "publishedAt": "2026-12-10T12:30:00.000Z",
+          "handle": ""
+        }
+      ]
+    },
+    {
+      "key": "blog",
+      "label": "Blogs",
+      "description": "工程博客与长文，关注能力边界、复盘和落地经验。",
+      "items": []
+    }
+  ]
+}

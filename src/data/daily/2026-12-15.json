@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-15",
+  "title": "AI 日报 · 2026-12-15",
+  "sections": [
+    {
+      "key": "news",
+      "title": "🔥 AI 热点新闻",
+      "items": [
+        {
+          "title": "💰 融资 | Perplexity 以 350 亿美元估值完成新一轮融资，Nvidia 大额参投",
+          "body": "Perplexity CEO Aravind Srinivas 周一宣布公司以 350 亿美元估值完成新一轮融资，Nvidia 为重要参与方。Srinivas 同时披露了一组少见的经营数据：营收同比增长约 4.5 倍，现金消耗（cash burn）下降 47%，毛利率提升 19 个百分点。公司表示正在对企业级 Agent 进行后训练（post-train），并参与改进 Nvidia 的 Nemotron 开源模型系列，意在从消费级答案引擎向企业 Agent 平台延伸。",
+          "insight": "AI 应用层头部玩家开始用『营收增速 + 毛利改善』而非单纯用户规模讲估值故事，企业 Agent 正成为应用公司的第二增长曲线。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+        },
+        {
+          "title": "🚀 产品发布 | OpenAI 推出 Skydive：ChatGPT 语音驱动高速操控 Mac，速度较此前 computer use 快 17-26 倍",
+          "body": "OpenAI 发布 Skydive，ChatGPT macOS 桌面端可在用户语音指令下实时操作 Mac，包括点击、输入、跨应用切换等。OpenAI 称其执行速度比此前的 computer use 方案快 17 到 26 倍，目标是让『AI 用电脑比人还快』。首批面向 Pro 用户（欧洲经济区、英国、瑞士除外）以及全球 Business Premium 用户开放。这是 OpenAI 继 GPT-6.3 Astra 后在桌面 Agent 方向的又一次加码。",
+          "insight": "computer use 的瓶颈正从『能不能做』转向『够不够快』，速度跨过人类操作阈值后，桌面 RPA 类场景将被直接重塑。",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+        },
+        {
+          "title": "🚀 产品发布 | Google 面向消费者推出免费 Gemini agent，正面迎战 Meta Muse 与 Instinct",
+          "body": "Google 在 Gemini App 中新增独立『Agent』标签页，以单一持续对话线程承载上下文，可连接 Gmail、Calendar、Drive 等应用，完成产品调研、价格监控，并通过 Universal Commerce Protocol（UCP）下单；锁屏后仍可后台运行并推送进度。新 Gemini agent 免费向美国、加拿大、澳大利亚和韩国用户推送，覆盖 Android、iOS、Web、macOS 和 Windows，2027 年扩展到更多国家；Gemini Live 同步获得全球免费的 Agent 能力。竞品 Meta Muse 下载量已超 3500 万。",
+          "insight": "个人 Agent 之争进入『分发 + 数据入口』阶段，Google 借 Workspace 生态的天然连接优势免费入场，将显著抬高独立 Agent 创业公司的获客门槛。",
+          "source": "Google 官方博客",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+        },
+        {
+          "title": "📜 监管政策 | Politico 披露 Meta「Project Vellum」：计划采购并扫描最多 2000 万册实体书训练 AI",
+          "body": "据 Politico 报道并经 The Verge 跟进，Meta 在版权诉讼中被披露的内部文件显示，公司曾推进代号『Project Vellum』的项目：为规避盗版书籍训练的法律风险，计划大批量采购实体书并用工业扫描仪数字化，规模一度规划为数月内采购和扫描最多 2000 万册，扫描过程可能导致书籍损毁。出版方认为 Meta 试图以『合法购买』绕开向作者支付授权费用，相关诉讼仍在推进。",
+          "insight": "训练数据合规正从『是否盗版』转向『是否付费授权』，购书扫描路线能否构成合理使用，将成为 2027 年版权诉讼的关键判例点。",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning"
+        },
+        {
+          "title": "🔬 技术突破 | Kimi 与华为昇腾完成 K3.1 Pro 超节点训推适配，打通国产算力完整链路",
+          "body": "据《科创板日报》在 2026 昇腾开源软件大会上获悉，月之暗面 Kimi 已与华为昇腾合作，完成 K3.1 Pro 大模型的超节点训推适配与协同优化，包括 0 Day 推理适配，以及在 128 卡昇腾 Atlas 950 SuperPOD 上的 LoRA 训练微调验证，基于昇腾打通训练、推理与系统优化的完整链路。同期 MiniMax 宣布其 M Plan 订阅支持自部署 DeepSeek Flash 模型，国产模型与国产算力的协同进一步加深。",
+          "insight": "国产旗舰模型『发布即适配国产超节点』正成为标配，对有数据主权要求的中国企业而言，国产算力栈的可用性门槛正在快速降低。",
+          "source": "36氪",
+          "url": "http://www.36kr.com/p/4111312497690112"
+        }
+      ]
+    },
+    {
+      "key": "enterprise",
+      "title": "🏢 企业级 AI 实践",
+      "items": [
+        {
+          "title": "🌍 行业动向 | 华策影视押注 AI 重资产：算力『以销定采』+ 垂类模型覆盖 32 语种、700+ 出海项目",
+          "body": "36氪（深响）梳理影视公司 AI 布局：华策影视采取『订单先行、以销定采』模式做算力租赁，先锁定大客户长期订单再采购服务器，控制杠杆；同时自研两个垂类大模型——『有风』服务故事策划与剧本开发，『国色』面向内容出海，覆盖 32 个语种、已落地 700 多个出海项目，并在 12 月 3 日新加坡 ATF 上发布 AI 工具 Stage1。文章同时指出，多数影视公司 AI 业务尚未贡献可观收入，12 月以来影视板块股价普遍回调。",
+          "insight": "传统内容企业的 AI 落地正从『讲概念』转向『订单驱动 + 垂类模型 + 工作流工具』三件套，能否形成真实收入将决定资本市场的耐心。",
+          "source": "36氪",
+          "url": "https://www.36kr.com/p/4111930341852673"
+        },
+        {
+          "title": "🚀 产品发布 | Hancom 推出 Agentic OS 测试版：多 Agent 直连 OA、电子审批、ERP 与邮件",
+          "body": "韩国办公软件厂商 Hancom 发布 Hancom Agentic OS 测试版，定位为连接多个 AI Agent 与企业既有系统的平台，覆盖协同办公（groupware）、电子审批、ERP 和电子邮件等核心系统。员工以自然语言提出请求后，Agent 会跨系统检索信息、拆分任务并分工执行。同周，物流巨头 C.H. Robinson 也因其在报价到收款（quote-to-cash）流程中部署数百个专用 Agent 的做法被 Gartner 报告点名。",
+          "insight": "企业 Agent 的竞争焦点正在从模型能力转向『与存量系统的连接层』，谁掌握 OA/ERP 入口谁就掌握 Agent 编排权。",
+          "source": "AI Agent Store 周报",
+          "url": "https://aiagentstore.ai/ai-agent-news/this-week"
+        },
+        {
+          "title": "🚀 产品发布 | Dixa 联手 Nosto：客服 Agent Mim 扩展至商品推荐与销售",
+          "body": "客服平台 Dixa 与电商个性化公司 Nosto 于 12 月 10 日宣布，Dixa 的 AI Agent Mim 将在客服对话中直接承担商品发现与推荐任务，把销售环节并入原本的售后支持角色。这意味着客服 Agent 不再只是降本工具，而开始承担转化与 GMV 指标。同一周，Google Cloud 也开始全球推送面向企业的 Gemini agent 与 300 多个合作伙伴连接器，企业 Agent 的职能边界持续外扩。",
+          "insight": "客服中心正从成本中心向利润中心转型，企业评估客服 Agent 的 ROI 时应同步纳入转化率而非仅看解决率。",
+          "source": "Agentry",
+          "url": "https://agentry.news/en/tags/business"
+        },
+        {
+          "title": "👔 高层动态 | Stack Overflow CEO：全面转向企业软件与 AI，推出专为 Agent 打造的新版站点",
+          "body": "Stack Overflow CEO Prashanth Chandrasekar 在 The Verge《Decoder》访谈中回应『Stack Overflow 正在死去』的质疑。他表示，随着 Agent 编写的代码量激增，原本的开发者问答社区只是业务的一部分，公司正全面押注企业软件与 AI，并推出一个完全面向 Agent 的新版站点，让 Agent 直接查询高质量知识。访谈延伸讨论了一个更大的问题：当 Agent 可以同时查询互联网上的所有数据库，网站运营这门生意将如何改变。",
+          "insight": "企业内部知识库正在成为 Agent 时代的核心资产，『为 Agent 设计的数据接口』将像当年的移动端适配一样成为必选项。",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex"
+        }
+      ]
+    },
+    {
+      "key": "coding",
+      "title": "💻 AI Coding 动态",
+      "items": [
+        {
+          "title": "🚀 产品发布 | 字节 TRAE 上线 Agent Team：以『三省六部』式分工组织多 Agent 协作开发",
+          "body": "据量子位报道，字节跳动旗下 AI 编程产品 TRAE 上线 Agent Team 能力，用『三省六部』来类比其多智能体分工：不同 Agent 分别承担规划、拆解、执行与审核等角色，协同完成复杂开发任务。此前 TRAE 已于 10 月 29 日推出『TRAE 宝』，采用全局助理统筹派活、项目助理独立执行的两层结构，并支持绑定飞书和微信远程提需求、查进度。Agent Team 是其从单 Agent 走向团队化协作的延续。",
+          "insight": "国产 AI IDE 正从『单助手』演进到『虚拟研发团队』，企业引入时需同步设计 Agent 间的权限边界与审核闸门。",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/517110.html"
+        },
+        {
+          "title": "⏰ 迁移提醒 | Google Jules 将于 12 月 31 日停服，Claude Code 沙箱收紧凭据读取",
+          "body": "BeevR 汇总 12 月 1-15 日各厂商 changelog：Google 的编程 Agent Jules 自 11 月 11 日起只读，将于 12 月 31 日正式关停，仍在使用的团队需在两周内完成迁移；OpenAI Codex 已将 GPT-6.3 Astra 设为默认模型，并从模型选择器下架 GPT-5.6 Sol 与 Terra；Claude Code 沙箱不再读取本地保存的 SSH 与云平台登录凭据，管理员可锁定 effort 级别，网关可拒绝非托管客户端。整体趋势是把 Agent 作为团队级服务治理。",
+          "insight": "AI 编程工具的年末主题是『治理』而非『新模型』，企业应把成本可见性、沙箱默认值和供应商退出预案纳入工具选型标准。",
+          "source": "BeevR",
+          "url": "https://beevr.ai/blog/ai-coding-agent-news-december-2026"
+        },
+        {
+          "title": "🔬 技术突破 | 用户反映 Claude 怀疑其在移除自购 Kindle 电子书 DRM 后主动终止任务，HN 500+ 分热议",
+          "body": "开发者 Jason Centers 在 X 上发帖称，他让 Claude 处理自己已购买的 Kindle 电子书时，Claude 判断其可能在移除 DRM 保护，随即拒绝继续并主动结束会话。该帖在 Hacker News 获得 522 分、360 条评论，讨论焦点集中在 Agent 的拒绝边界：模型基于『意图推测』而非明确违规就中止任务，对自动化工作流的可靠性构成影响；也有评论认为在版权诉讼高发期，模型厂商收紧此类行为是可预期的。",
+          "insight": "Agent 的安全拒绝策略正在成为生产可用性的隐性变量，企业在编排自动化流程时需要设计拒绝后的回退路径与人工兜底。",
+          "source": "X / Hacker News",
+          "url": "https://twitter.com/jcenters/status/2131159012800626885"
+        },
+        {
+          "title": "🗄️ 开发基建 | Pirateface 提出开源权重模型确定性 BitTorrent 打包规范，应对开源模型托管收紧",
+          "body": "Hacker News 热议项目 pirateface 发布开源权重模型的打包规范（PACKING_SPEC），目标是让同一份模型权重无论由谁打包都生成相同的 BitTorrent infohash，从而实现去中心化、可校验的模型分发。该项目出现的背景是美国 TRACE Act 拟要求 Hugging Face、GitHub 等平台在托管开源权重时执行 KYC，开发者社区正寻找不依赖中心化平台的模型存档与分发方式，此前 OpenFace 永久存档网络也获得高关注。",
+          "insight": "开源模型的分发基础设施正在『去平台化』，企业使用开源权重时应建立自己的哈希校验与内部镜像，降低外部托管政策变动风险。",
+          "source": "GitHub",
+          "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md"
+        }
+      ]
+    },
+    {
+      "key": "report",
+      "title": "📊 深度报告与论文",
+      "items": [
+        {
+          "title": "📊 模型评测 | Artificial Analysis：GPT-6.3 Astra 升至智能指数第二，仅落后 Claude Fable 5.2 一分、单任务成本约低 4 倍",
+          "body": "独立评测机构 Artificial Analysis 发布 GPT-6.3 Astra 评测，该模型在其综合智能指数上升至第二，仅比榜首 Claude Fable 5.2 低 1 分，但完成每项任务的成本约为后者的四分之一。该文在 Hacker News 获 520 分。结合 OpenAI 官方『单任务成本降低约 3 倍』的说法，GPT-6.3 Astra 在性价比维度对 Anthropic 形成直接压力，也被视为 OpenAI 在 GPT-6.2 口碑不佳后的回归之作。",
+          "insight": "前沿模型竞争已进入『差一分、便宜四倍』的阶段，企业模型选型应以单任务成本和场景实测为准，而非只看榜单排名。",
+          "source": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
+        },
+        {
+          "title": "🔬 研究报告 | 研究测算：AI 每 15 天就能写出相当于整个公开互联网的文本量",
+          "body": "sid.ai 发布研究，系统对比了三类文本的累计规模：人类私有数字文本、可被索引的公开网页文本，以及历年大模型输出 token 总量。研究结论是，按当前推理规模，AI 每 15 天产出的文本量就相当于整个公开互联网。研究起因是马斯克 2026 年 3 月称『AI 内容将远超全部人类内容』，相关图表浏览 2300 万次却缺乏数据来源，该研究试图给出可复核的口径。",
+          "insight": "当合成文本体量全面超越人类文本，高质量人类原创数据与数据溯源能力将成为模型训练和企业知识管理的稀缺资产。",
+          "source": "sid.ai",
+          "url": "https://www.sid.ai/research/llm-output-vs-human-text"
+        },
+        {
+          "title": "🌍 行业动向 | AI 存储需求外溢：希捷 2027 年硬盘产能已售罄，毛利率从 20% 升至 60%",
+          "body": "据 Tom's Hardware 报道，希捷（Seagate）已售罄明年全部机械硬盘供应，并持续提价测试需求，至今仍未触及价格天花板；在长达 14 个季度的供应紧缺下，公司毛利率从约 20% 飙升至 60%。AI 训练数据湖、推理日志与多模态内容存储需求，正把算力之外的存储环节推向紧缺。该文在 Hacker News 获得 260 余分讨论。",
+          "insight": "AI 基础设施的瓶颈正从 GPU 扩散到存储与电力，企业 2027 年的数据平台预算需提前锁定存储容量与价格。",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage"
+        },
+        {
+          "title": "📜 政策分析 | Agent 争抢模型『首发』背后的盲区：TC260 智能体安全指南要求换模型须重新评估",
+          "body": "全天候科技（36氪转载）分析指出，国内 Agent 产品争抢新模型『首发』愈演愈烈：12 月 8 日阿里发布视频模型 HappyWan，LibTV 与鲸锐 AI 先后宣布『联合首发』；近期 Kimi K3、DeepSeek V4.1 Flash、Qwen4、MiniMax M4 等密集发布。文章认为现行备案登记主要管内容合规，而 TC260 于 2026 年 9 月发布的《智能体系统开发安全指南（征求意见稿）》要求在替换基础模型、调整工具权限时重新开展安全评估与回归测试，高风险系统须灰度发布并设人工接管机制。",
+          "insight": "『换模型即上线』的做法与即将落地的智能体安全规范存在张力，企业应把模型替换纳入变更管理与回归测试流程。",
+          "source": "36氪",
+          "url": "http://www.36kr.com/p/4111845440407298"
+        }
+      ]
+    }
+  ],
+  "closing": [
+    "今天最清晰的主线是个人 Agent 的入口之争全面打响：Google 把 Gemini agent 免费推给四国消费者，OpenAI 用 Skydive 把桌面操控速度提升 17-26 倍，Meta Muse 下载量已超 3500 万。三家巨头分别押注生态连接、操作速度和社交分发，独立 Agent 创业公司的生存空间被快速压缩。",
+    "资本层面，Perplexity 以 350 亿美元估值融资，并首次披露营收增长 4.5 倍、现金消耗下降 47% 的经营数据，说明 AI 应用公司正在从讲用户故事转向讲单位经济模型。与此同时，Artificial Analysis 显示 GPT-6.3 Astra 以约四分之一成本逼近榜首，模型价格战继续向应用层让利。",
+    "企业落地侧，焦点正从模型本身转向连接层与治理：Hancom 用 Agentic OS 打通 OA、审批与 ERP，Dixa 让客服 Agent 承担销售指标，华策影视以订单驱动算力和垂类模型；编程工具则集中在沙箱收紧、成本可见和服务退出（Jules 12 月 31 日停服）。",
+    "风险与约束同样在累积：Meta『Project Vellum』把训练数据合规推向付费授权之争，TRACE Act 促使开发者寻找去中心化模型分发方案，国内 TC260 智能体安全指南则要求换模型须重新评估。对企业决策者而言，2027 年的 AI 规划应同时预留数据授权、存储供给和变更治理三项预算。"
+  ],
+  "audit": {
+    "tieluFourScan": "铁律 4 全球 M&A/战略合作/大厂动向扫描（2026-12-15 执行）：已跑 'OpenAI Anthropic partnership acquisition joint venture December 2026'、'Reuters AI December 14 2026'（site:reuters.com 返回 0 条）、'Anthropic Accenture OR Deloitte OR consulting'、Bloomberg 间接检索、'enterprise AI deployment agents rollout' 等查询。结论：今日无重大新收并购 / 战略合资公告；Accenture 无新增 AI 合作新闻（仅 CiteHawk 咨询公司排行，非新闻）。大厂动向：Perplexity 350 亿美元估值融资（Nvidia 参投）、OpenAI Skydive、Google 消费级 Gemini agent 已纳入热点；Bloomberg Anthropic IPO 图表披露对 Google 算力采购承诺（≥1213 亿美元）因事件日期无法确认未入选。"
+  }
+}

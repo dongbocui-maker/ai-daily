@@ -1,0 +1,380 @@
+{
+  "date": "2026-12-16",
+  "title": "Builder Signals · 2026-12-16",
+  "generatedAt": "2026-12-15T23:00:17.742Z",
+  "feedGeneratedAt": "2026-12-15T06:35:40.457Z",
+  "summary": "Follow Builders 今日捕捉到 36 条 X 动态、1 集播客、0 篇博客；本站精选 15 条高信号内容。",
+  "stats": {
+    "xBuilders": 18,
+    "totalTweets": 36,
+    "selectedXTweets": 14,
+    "podcastEpisodes": 1,
+    "blogPosts": 0,
+    "selectedItems": 15
+  },
+  "featured": [
+    {
+      "id": "digest-x-0-U2FtIEFsdG",
+      "kind": "x",
+      "source": "X",
+      "sourceName": "Sam Altman",
+      "handle": "sama",
+      "title": "Sam Altman · OpenAI CEO",
+      "summaryEn": "OpenAI CEO Sam Altman posted three times, centered on OpenAI's newly launched Skydive: it is very fast, and \"when it works well you feel like a superhero\" — a small reminder of how much better technology can get. He also teased \"some magic for you today\" and mentioned something else he's very happy about that is \"not our Christmas present.\"",
+      "insightZh": "Sam Altman 今天连发三条，核心是 OpenAI 新上线的 Skydive：他说 Skydive 非常快，\"用得顺的时候你会觉得自己是超级英雄\"，并称这是一个提醒——技术还能变得好得多。另外他预告\"今天有魔法\"，并提到另一件让他\"非常非常开心\"但\"不是我们的圣诞礼物\"的事。",
+      "tags": [
+        "OpenAI",
+        "Product"
+      ],
+      "url": "https://x.com/sama/status/2132570430586376613",
+      "publishedAt": "2026-12-14T18:47:03.000Z",
+      "metrics": {
+        "likes": 9934,
+        "retweets": 295,
+        "replies": 997,
+        "score": 13108
+      }
+    },
+    {
+      "id": "digest-x-1-VGhpYmF1bH",
+      "kind": "x",
+      "source": "X",
+      "sourceName": "Thibault Sottiaux",
+      "handle": "thsottiaux",
+      "title": "Thibault Sottiaux · OpenAI Codex & ChatGPT 负责人",
+      "summaryEn": "OpenAI Codex & ChatGPT lead Thibault Sottiaux added rollout details: available on all Pro and Business 100 plans, with some access for Plus over the holidays because \"it's quite compute intensive.\" It starts on macOS, Windows to follow. He also joked: \"48 days later. Narrator: it turns out, they indeed had locked in.\"",
+      "insightZh": "OpenAI Codex / ChatGPT 负责人 Thibault Sottiaux 补充了发布细节：新功能面向所有 Pro 和 Business 100 套餐开放，节假日期间会给 Plus 用户部分额度，因为它\"相当吃算力\"；先上 macOS，Windows 随后跟进。他还调侃团队\"48 天后，旁白：事实证明他们确实 lock in 了\"。",
+      "tags": [
+        "OpenAI",
+        "Coding"
+      ],
+      "url": "https://x.com/thsottiaux/status/2132558049995010532",
+      "publishedAt": "2026-12-14T19:27:14.000Z",
+      "metrics": {
+        "likes": 2081,
+        "retweets": 38,
+        "replies": 316,
+        "score": 2865
+      }
+    },
+    {
+      "id": "digest-podcast-0-VW5zdXBlcn",
+      "kind": "podcast",
+      "source": "Podcast",
+      "sourceName": "Unsupervised Learning",
+      "title": "Ep 99: What's Next for AI Training Data: Synthetic Data, RL & Owning Your Model",
+      "summaryEn": "The \"data wall\" is overblown — the public internet is far from exhausted, synthetic data done right (rephrasing, not whole-cloth generation) can break the teacher ceiling, and enterprises will ultimately own specialized models for cost and control. Ari, founder of newly-minted unicorn Datalogy, traces the shift from label-limited supervised learning to self-supervised learning on the entire internet — the underrated driver of the LLM revolution. Now data is abundant but compute is finite even at frontier labs, so most data either wastes compute or actively harms models. Data work has been culturally treated as low-status plumbing; Anthropic's outsized investment in data is a real driver of its progress, and labs openly discuss architectures but stay silent on data mixes. On synthetic data, generator-driven approaches are distillation in disguise and risk mode collapse, while rephrasing…",
+      "insightZh": "Datalogy 创始人 Ari 认为\"数据墙\"被严重高估——公共互联网远未被榨干，做对的合成数据（改写而非凭空生成）能突破天花板，而企业为了成本和控制权终将拥有自己的专用模型。 Datalogy 刚成为独角兽，创始人 Ari 回顾了数据范式演变：2010 年代的监督学习受限于人工标注量，而自监督学习让模型可以从整个互联网学习，这才是 LLM 革命被低估的关键。但如今数据过剩、算力有限（前沿实验室也一样），大多数数据要么冗余浪费算力，要么像\"把猫标成飞机\"一样主动拖累模型。他认为数据工作长期被视为低地位的\"管道活\"，Anthropic 正是因为在数据上投入远超同行而获益——技术报告里各家都愿意谈架构，却对数据配比讳莫如深。 关于合成数据，他区分两类：一是让大模型凭空生成（如\"Textbooks Are All You Need\"），本质是蒸馏，学生无法超越老师，反复迭代会模式坍缩；二是 Datalogy 押注的\"改写\"——挑选高质量的真实数据点，再让小模型把它变成阅读理解题、播客对话等多种形式，信息来自源数据而非模型，因此能突破改写模型自身的上限。多样性是数据策展最重要的一条，而最大的错误是把合成数据用在选错的数据上。他认为 Ilya 关于\"预训练已死\"的判断错了：不同过滤方法从同一份 Common Crawl 选出几乎不重叠的数据却达到相近效果，说明互联网像一个\"手榨过的橙子\"，还能榨出更多汁，更不用说企业私有数据。 RL 环境方面，好环境要处在模型的\"金发姑娘区间\"——太难零奖励、太简单满分都是浪费算力；另一大问题是可被 hack，他用自己训练猴子的经历类比（猴子靠屏幕亮度差 0.5% 作弊），并点名一些法律类基准可被简单格式技巧破解。对企业，他认为同等成本下专用模型永远胜过通用模型，多数公司有 3–10 个关键任务值得自训模型，大型金融机构可能有几十到上百个；到 2027 年底企业几乎不需要 AI 人才也能做到。更根本的理由是控制权：依赖前沿实验室 API，对方可能竞争、提价甚至断供。",
+      "tags": [
+        "Claude",
+        "Product",
+        "Eval",
+        "Startup"
+      ],
+      "url": "https://www.youtube.com/watch?v=dL4GstJ-s-Y",
+      "publishedAt": "2026-12-14T13:55:09.000Z",
+      "handle": ""
+    }
+  ],
+  "sections": [
+    {
+      "key": "x",
+      "label": "X Signals",
+      "description": "来自 builders / founders / researchers 的实时短信号。",
+      "items": [
+        {
+          "id": "digest-x-0-U2FtIEFsdG",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Sam Altman",
+          "handle": "sama",
+          "title": "Sam Altman · OpenAI CEO",
+          "summaryEn": "OpenAI CEO Sam Altman posted three times, centered on OpenAI's newly launched Skydive: it is very fast, and \"when it works well you feel like a superhero\" — a small reminder of how much better technology can get. He also teased \"some magic for you today\" and mentioned something else he's very happy about that is \"not our Christmas present.\"",
+          "insightZh": "Sam Altman 今天连发三条，核心是 OpenAI 新上线的 Skydive：他说 Skydive 非常快，\"用得顺的时候你会觉得自己是超级英雄\"，并称这是一个提醒——技术还能变得好得多。另外他预告\"今天有魔法\"，并提到另一件让他\"非常非常开心\"但\"不是我们的圣诞礼物\"的事。",
+          "tags": [
+            "OpenAI",
+            "Product"
+          ],
+          "url": "https://x.com/sama/status/2132570430586376613",
+          "publishedAt": "2026-12-14T18:47:03.000Z",
+          "metrics": {
+            "likes": 9934,
+            "retweets": 295,
+            "replies": 997,
+            "score": 13108
+          }
+        },
+        {
+          "id": "digest-x-1-VGhpYmF1bH",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Thibault Sottiaux",
+          "handle": "thsottiaux",
+          "title": "Thibault Sottiaux · OpenAI Codex & ChatGPT 负责人",
+          "summaryEn": "OpenAI Codex & ChatGPT lead Thibault Sottiaux added rollout details: available on all Pro and Business 100 plans, with some access for Plus over the holidays because \"it's quite compute intensive.\" It starts on macOS, Windows to follow. He also joked: \"48 days later. Narrator: it turns out, they indeed had locked in.\"",
+          "insightZh": "OpenAI Codex / ChatGPT 负责人 Thibault Sottiaux 补充了发布细节：新功能面向所有 Pro 和 Business 100 套餐开放，节假日期间会给 Plus 用户部分额度，因为它\"相当吃算力\"；先上 macOS，Windows 随后跟进。他还调侃团队\"48 天后，旁白：事实证明他们确实 lock in 了\"。",
+          "tags": [
+            "OpenAI",
+            "Coding"
+          ],
+          "url": "https://x.com/thsottiaux/status/2132558049995010532",
+          "publishedAt": "2026-12-14T19:27:14.000Z",
+          "metrics": {
+            "likes": 2081,
+            "retweets": 38,
+            "replies": 316,
+            "score": 2865
+          }
+        },
+        {
+          "id": "digest-x-2-UGV0ZXIgWW",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Peter Yang",
+          "title": "Peter Yang · Roblox 产品负责人、AI 教程创作者",
+          "summaryEn": "Peter Yang tested Skydive on StarCraft 2: it beats Easy and maybe Medium AI but dies to Hard — good at macro, poor at micro; maybe he needs the $500 plan for Skydive fast mode. He argues what unlocked faster computer use is models that natively understand video and audio (which both OpenAI and Gemini now have), and credits @FarzaTV and @heyclicky for pioneering this six months ago.",
+          "insightZh": "Peter Yang 实测 Skydive 打星际争霸 2：能赢简单电脑、或许中等，但打不过困难——宏观运营不错，微操很差，他调侃也许得买 500 美元套餐开\"快速模式\"。他认为解锁 Skydive 更快的 computer use 的关键，是能原生理解视频和音频的模型（OpenAI 和 Gemini 现在都有），同时也给 6 个月前率先做这件事的 @FarzaTV 和 @heyclicky 记了一功。",
+          "tags": [
+            "OpenAI",
+            "Startup",
+            "Research"
+          ],
+          "url": "https://x.com/petergyang/status/2132709803478905193",
+          "publishedAt": null,
+          "handle": ""
+        },
+        {
+          "id": "digest-x-3-UGV0ZXIgU3",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Peter Steinberger",
+          "handle": "steipete",
+          "title": "Peter Steinberger · OpenClaw 创始人、OpenAI",
+          "summaryEn": "Peter Steinberger notes that now that Astra understands audio and video natively, instead of relying on tricks or transcription, many use cases just got significantly better, faster and cheaper — \"this is just the start.\"",
+          "insightZh": "Peter Steinberger 指出，Astra 现在原生理解音频和视频，不再依赖各种技巧或转写，大量场景因此变得明显更好、更快、更便宜——\"这只是开始\"。",
+          "tags": [
+            "OpenAI"
+          ],
+          "url": "https://x.com/steipete/status/2132570587646365909",
+          "publishedAt": "2026-12-14T20:17:03.000Z",
+          "metrics": {
+            "likes": 2407,
+            "retweets": 87,
+            "replies": 122,
+            "score": 2999
+          }
+        },
+        {
+          "id": "digest-x-4-U3d5eCDCty",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Swyx",
+          "title": "Swyx · Latent Space / AI Engineer 创办人",
+          "summaryEn": "Swyx points out that just six months ago, computer use was regarded as \"so slow\" that people thought a new training paradigm was needed.",
+          "insightZh": "Swyx 提醒大家记住节奏：仅仅 6 个月前，computer use 还被普遍认为\"太慢\"，以至于很多人觉得需要一种全新的训练范式。",
+          "tags": [],
+          "url": "https://x.com/swyx/status/2132643502832169199",
+          "publishedAt": null,
+          "handle": ""
+        },
+        {
+          "id": "digest-x-5-RGFuIFNoaX",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Dan Shipper",
+          "title": "Dan Shipper · Every CEO",
+          "summaryEn": "Every CEO Dan Shipper published his vibe check of OpenAI's Skydive and Every's full take. Separately he quipped that op-eds by famous people have always been largely ghost-written — now it's just cheaper.",
+          "insightZh": "Dan Shipper 发布了他对 OpenAI Skydive 的 vibe check 以及 Every 的完整评测。另外他吐槽：名人专栏一直以来大多是代笔的，现在只是更便宜了。",
+          "tags": [
+            "OpenAI"
+          ],
+          "url": "https://x.com/danshipper/status/2132636143149887702",
+          "publishedAt": null,
+          "handle": ""
+        },
+        {
+          "id": "digest-x-6-QWxleCBBbG",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Alex Albert",
+          "handle": "alexalbert__",
+          "title": "Alex Albert · Anthropic Research",
+          "summaryEn": "Anthropic's Alex Albert says an AI that watches you work and talks you through building anything like you're Tony Stark would have been his childhood dream. Soon it will be normal to prop up a camera and get real-time coaching on anything from soldering to your golf swing.",
+          "insightZh": "Anthropic 的 Alex Albert 说，一个看着你干活、像对托尼·斯塔克那样一步步指导你造东西的 AI，是他儿时的梦想；很快，架个摄像头就能获得实时指导——从焊接到高尔夫挥杆——会变得稀松平常。",
+          "tags": [
+            "Claude",
+            "Research"
+          ],
+          "url": "https://x.com/alexalbert__/status/2132636504531046574",
+          "publishedAt": "2026-12-15T00:38:59.000Z",
+          "metrics": {
+            "likes": 84,
+            "retweets": 4,
+            "replies": 24,
+            "score": 148
+          }
+        },
+        {
+          "id": "digest-x-7-Sm9zaCBXb2",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Josh Woodward",
+          "handle": "joshwoodward",
+          "title": "Josh Woodward · Google Labs / Gemini App VP",
+          "summaryEn": "Google VP Josh Woodward announced the new Gemini agent: one continuous thread, like texting a trusted assistant for quick questions and background errands. It's free and rolling out today in the US, Canada, Australia and South Korea. It crossed a key threshold internally — when temporarily turned off, people complained and wanted it back. Normal chats remain for writing, coding and deep work, and an upgraded chat harness matching the new agentic harness is being tested.",
+          "insightZh": "Google VP Josh Woodward 宣布新版 Gemini agent 上线：一条连续的对话线程，像给可信助理发消息，处理快问快答和后台跑腿；免费，今天起在美国、加拿大、澳大利亚、韩国陆续推出。内部测试中跨过了一个关键门槛——临时关掉时大家抱怨要求恢复。普通聊天仍保留用于写作、编码和深度工作，内部也在测试与新 agent harness 对齐的升级版聊天 harness。",
+          "tags": [
+            "Agent",
+            "Coding",
+            "Product"
+          ],
+          "url": "https://x.com/joshwoodward/status/2132521071551402326",
+          "publishedAt": "2026-12-14T17:00:18.000Z",
+          "metrics": {
+            "likes": 4321,
+            "retweets": 379,
+            "replies": 504,
+            "score": 6845
+          }
+        },
+        {
+          "id": "digest-x-8-Q2xhdWRlIM",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Claude",
+          "handle": "claudeai",
+          "title": "Claude · Anthropic 官方",
+          "summaryEn": "Claude now lets you build your own Home Screen widgets: describe what you want — meeting notes, a pickleball scoreboard — and Claude builds it, pulling from connected apps and staying up to date. On Android you can scroll and type inside widgets, e.g. browse upcoming meetings or enter groceries sorted by aisle. Beta on Pro, Max and Ultra plans, iOS 26.4+ / Android 12+.",
+          "insightZh": "Claude 推出自定义手机主屏小组件：描述你想看的内容（如下次会议笔记、匹克球记分牌），Claude 就帮你搭好，可连接 App 并保持实时更新。Android 上还能在小组件里滚动和输入，比如浏览即将到来的会议、输入购物清单并按货架分类。目前在 Pro、Max、Ultra 套餐 beta，需 iOS 26.4+ 或 Android 12+。",
+          "tags": [
+            "Claude",
+            "Product"
+          ],
+          "url": "https://x.com/claudeai/status/2132534213522149429",
+          "publishedAt": "2026-12-14T17:52:31.000Z",
+          "metrics": {
+            "likes": 71925,
+            "retweets": 4192,
+            "replies": 1220,
+            "score": 91133
+          }
+        },
+        {
+          "id": "digest-x-9-R3VpbGxlcm",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Guillermo Rauch",
+          "handle": "rauchg",
+          "title": "Guillermo Rauch · Vercel CEO",
+          "summaryEn": "Vercel CEO Guillermo Rauch announced that @bot, \"the best agent interface,\" is now supported by Vercel: a team of bots can build and operate an end-to-end online business of any kind, at any scale — from one visitor to billions.",
+          "insightZh": "Vercel CEO Guillermo Rauch 宣布 @bot 这一 agent 界面现已支持 Vercel 部署：一组 bots 可以端到端搭建并运营任何类型、任何规模的线上业务，从一个访客到数十亿。",
+          "tags": [
+            "Agent",
+            "Product"
+          ],
+          "url": "https://x.com/rauchg/status/2132615010811851148",
+          "publishedAt": "2026-12-14T23:13:35.000Z",
+          "metrics": {
+            "likes": 1520,
+            "retweets": 132,
+            "replies": 136,
+            "score": 2320
+          }
+        },
+        {
+          "id": "digest-x-10-QWFyb24gTG",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Aaron Levie",
+          "title": "Aaron Levie · Box CEO",
+          "summaryEn": "Box CEO Aaron Levie on future moats: assume producing anything digital — software, research, insights, entertainment, manufacturing designs — gets at least 100X faster, so your digital output alone can't be the moat. Long-run moats are what can't be accelerated at that rate: physics constraints, network effects, customer trust, amassing large data, deep regulatory/IP work, and unique expertise from customer feedback loops models can't capture. Their strength will erode over time but they remain the safer bet; the…",
+          "insightZh": "Box CEO Aaron Levie 谈未来的护城河：要假设一切数字化产出（软件、研究、洞察、娱乐、制造设计等）的速度都会加快至少 100 倍，所以组织的数字产出本身不再是护城河。长期护城河是那些无法以同样速度加速的东西：物理定律约束、用户/客户网络效应、客户信任、大规模数据积累、深度处理监管与 IP、基于客户反馈闭环形成且模型难以捕获的独特专长。这些护城河会被削弱，但仍是更安全的押注，关键是选准去打磨哪几个。",
+          "tags": [
+            "Research"
+          ],
+          "url": "https://x.com/levie/status/2132709049334734938",
+          "publishedAt": null,
+          "handle": ""
+        },
+        {
+          "id": "digest-x-11-QWRpdHlhIE",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Aditya Agarwal",
+          "handle": "adityaag",
+          "title": "Aditya Agarwal · South Park Commons GP、前 Dropbox CTO",
+          "summaryEn": "Aditya Agarwal says Apple has no clue how much its software/OS/app stack is being disrupted, while still talking about a Siri AI that can't even do speech-to-text. He also notes most tech commentary asks \"what does it mean\" and \"when will it happen\" — the answer is no one knows; chill, more will be revealed.",
+          "insightZh": "Aditya Agarwal 认为苹果完全没意识到它的软件/操作系统/App 体系正在被颠覆的程度，还在谈连语音转文字都做不好的 Siri AI。他另一条说：科技评论总在问\"这意味着什么\"\"何时发生\"，答案是没人知道，放轻松，更多会逐渐揭晓。",
+          "tags": [
+            "Product"
+          ],
+          "url": "https://x.com/adityaag/status/2132698868924170478",
+          "publishedAt": "2026-12-15T04:46:48.000Z",
+          "metrics": {
+            "likes": 91,
+            "retweets": 1,
+            "replies": 13,
+            "score": 121
+          }
+        },
+        {
+          "id": "digest-x-12-TWF0dCBUdX",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Matt Turck",
+          "title": "Matt Turck · FirstMark Capital VC",
+          "summaryEn": "Matt Turck observes candidates now ask AI to \"write an email with every single thing I should be asking for in my offer,\" inflating terms and dollars in comp negotiations. He also congratulated ClickHouse on continuing to accelerate and compound at scale.",
+          "insightZh": "Matt Turck 观察到：候选人在薪酬谈判时会让 AI \"写一封列出我 offer 里该争取的所有条款的邮件\"，导致条款和金额双双通胀。他也祝贺 ClickHouse 在规模化之后仍在加速复利增长。",
+          "tags": [],
+          "url": "https://x.com/mattturck/status/2132569245603045706",
+          "publishedAt": null,
+          "handle": ""
+        },
+        {
+          "id": "digest-x-13-R29vZ2xlIE",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Google Labs",
+          "title": "Google Labs · Google AI 实验产品",
+          "summaryEn": "Google Labs shared behind-the-scenes on Pillowfort, built in partnership with real design studios to see how it fits existing workflows — featuring ustwo building their game Hoard, playable and remixable in the showcase.",
+          "insightZh": "Google Labs 分享了 Pillowfort 的幕后：他们与真实设计工作室合作，观察工具如何融入既有工作流。示例是 ustwo 用 Pillowfort 制作游戏 Hoard，可在 showcase 中游玩或 remix。",
+          "tags": [],
+          "url": "https://x.com/GoogleLabs/status/2132556447838007673",
+          "publishedAt": null,
+          "handle": ""
+        }
+      ]
+    },
+    {
+      "key": "podcast",
+      "label": "Podcasts",
+      "description": "长访谈与播客，适合判断技术路线和战略假设。",
+      "items": [
+        {
+          "id": "digest-podcast-0-VW5zdXBlcn",
+          "kind": "podcast",
+          "source": "Podcast",
+          "sourceName": "Unsupervised Learning",
+          "title": "Ep 99: What's Next for AI Training Data: Synthetic Data, RL & Owning Your Model",
+          "summaryEn": "The \"data wall\" is overblown — the public internet is far from exhausted, synthetic data done right (rephrasing, not whole-cloth generation) can break the teacher ceiling, and enterprises will ultimately own specialized models for cost and control. Ari, founder of newly-minted unicorn Datalogy, traces the shift from label-limited supervised learning to self-supervised learning on the entire internet — the underrated driver of the LLM revolution. Now data is abundant but compute is finite even at frontier labs, so most data either wastes compute or actively harms models. Data work has been culturally treated as low-status plumbing; Anthropic's outsized investment in data is a real driver of its progress, and labs openly discuss architectures but stay silent on data mixes. On synthetic data, generator-driven approaches are distillation in disguise and risk mode collapse, while rephrasing…",
+          "insightZh": "Datalogy 创始人 Ari 认为\"数据墙\"被严重高估——公共互联网远未被榨干，做对的合成数据（改写而非凭空生成）能突破天花板，而企业为了成本和控制权终将拥有自己的专用模型。 Datalogy 刚成为独角兽，创始人 Ari 回顾了数据范式演变：2010 年代的监督学习受限于人工标注量，而自监督学习让模型可以从整个互联网学习，这才是 LLM 革命被低估的关键。但如今数据过剩、算力有限（前沿实验室也一样），大多数数据要么冗余浪费算力，要么像\"把猫标成飞机\"一样主动拖累模型。他认为数据工作长期被视为低地位的\"管道活\"，Anthropic 正是因为在数据上投入远超同行而获益——技术报告里各家都愿意谈架构，却对数据配比讳莫如深。 关于合成数据，他区分两类：一是让大模型凭空生成（如\"Textbooks Are All You Need\"），本质是蒸馏，学生无法超越老师，反复迭代会模式坍缩；二是 Datalogy 押注的\"改写\"——挑选高质量的真实数据点，再让小模型把它变成阅读理解题、播客对话等多种形式，信息来自源数据而非模型，因此能突破改写模型自身的上限。多样性是数据策展最重要的一条，而最大的错误是把合成数据用在选错的数据上。他认为 Ilya 关于\"预训练已死\"的判断错了：不同过滤方法从同一份 Common Crawl 选出几乎不重叠的数据却达到相近效果，说明互联网像一个\"手榨过的橙子\"，还能榨出更多汁，更不用说企业私有数据。 RL 环境方面，好环境要处在模型的\"金发姑娘区间\"——太难零奖励、太简单满分都是浪费算力；另一大问题是可被 hack，他用自己训练猴子的经历类比（猴子靠屏幕亮度差 0.5% 作弊），并点名一些法律类基准可被简单格式技巧破解。对企业，他认为同等成本下专用模型永远胜过通用模型，多数公司有 3–10 个关键任务值得自训模型，大型金融机构可能有几十到上百个；到 2027 年底企业几乎不需要 AI 人才也能做到。更根本的理由是控制权：依赖前沿实验室 API，对方可能竞争、提价甚至断供。",
+          "tags": [
+            "Claude",
+            "Product",
+            "Eval",
+            "Startup"
+          ],
+          "url": "https://www.youtube.com/watch?v=dL4GstJ-s-Y",
+          "publishedAt": "2026-12-14T13:55:09.000Z",
+          "handle": ""
+        }
+      ]
+    },
+    {
+      "key": "blog",
+      "label": "Blogs",
+      "description": "工程博客与长文，关注能力边界、复盘和落地经验。",
+      "items": []
+    }
+  ]
+}

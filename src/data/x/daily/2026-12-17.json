@@ -1,0 +1,306 @@
+{
+  "date": "2026-12-17",
+  "title": "Builder Signals · 2026-12-17",
+  "generatedAt": "2026-12-16T23:00:20.189Z",
+  "feedGeneratedAt": "2026-12-16T06:26:44.997Z",
+  "summary": "Follow Builders 今日捕捉到 30 条 X 动态、1 集播客、0 篇博客；本站精选 10 条高信号内容。",
+  "stats": {
+    "xBuilders": 17,
+    "totalTweets": 30,
+    "selectedXTweets": 9,
+    "podcastEpisodes": 1,
+    "blogPosts": 0,
+    "selectedItems": 10
+  },
+  "featured": [
+    {
+      "id": "digest-x-0-QWFyb24gTG",
+      "kind": "x",
+      "source": "X",
+      "sourceName": "Aaron Levie",
+      "handle": "levie",
+      "title": "Aaron Levie · Box CEO",
+      "summaryEn": "Box CEO Aaron Levie argues that almost everything happening in AI today is still agents leveraging tools built for humans — already insanely productive, but carrying over the friction of serial, human-paced workflows. Things get wild once a new crop of tools is built for a world where an agent is the main or only user: swarms of agents using tools 100X faster or in parallel will force everything to change. He sees early signs in search, finance, infra, coding and 3D modeling, with cyber, manufacturing, life scienc…",
+      "insightZh": "Box CEO Aaron Levie 认为，当下几乎所有 AI 进展仍是「Agent 借用人类现成的工具」，效率虽已惊人，但人类工具为串行操作设计，Agent 不得不继承这些摩擦。真正的拐点在于出现一批以 Agent 为主要甚至唯一用户的新工具：当成群 Agent 以百倍速度、并行调用工具时，一切都要重做。他列举搜索、金融、基础设施、编程、3D 建模已有苗头，未来会扩展到网络安全、制造、生命科学、商业和知识工作工具——Agent 最终会偏好为它们打造的工具，并逐步取代旧工具，互联网和软件将主要为 Agent 的生产力而构建。",
+      "tags": [
+        "Agent",
+        "Coding",
+        "Product",
+        "Research"
+      ],
+      "url": "https://x.com/levie/status/2133084083085312409",
+      "publishedAt": "2026-12-16T06:17:30.000Z",
+      "metrics": {
+        "likes": 11,
+        "retweets": 0,
+        "replies": 5,
+        "score": 21
+      }
+    },
+    {
+      "id": "digest-x-1-Sm9zaCBXb2",
+      "kind": "x",
+      "source": "X",
+      "sourceName": "Josh Woodward",
+      "handle": "joshwoodward",
+      "title": "Josh Woodward · Google Labs / Gemini App / AI Studio VP",
+      "summaryEn": "Google VP Josh Woodward announced two launches. Gemini Decision 2 replaces duct-taped custom classifiers and slow LLMs for grading text, audio or PDFs in one pass across 256K multimodal context; it is #1 on the Artificial Analysis Decision Index, runs at 143 ms median latency, and costs $0.10 input / $0 output (model id gemini-decision-2). Lyria 4 (\"Nano Banana for music\") turns music generation into co-production: conversational editing of stems, genres and lyrics, studio-grade 48kHz tracks up to 5 minutes, lyric…",
+      "insightZh": "Google VP Josh Woodward 一天内宣布两款模型上线。Gemini Decision 2：主打替代「自定义分类器 + 慢速 LLM」的打分/判定流水线，单次处理 256K 多模态上下文（文本、音频、PDF），登顶 Artificial Analysis Decision Index，中位延迟 143ms，定价输入 $0.10、输出 $0，API 名 gemini-decision-2。Lyria 4（他称之为「音乐界的 Nano Banana」）：把音乐生成推进到「协同制作」，可对话式编辑分轨、曲风和歌词，输出 48kHz、最长 5 分钟的录音室级音轨，支持 28 种语言歌词翻译、哼唱转乐器、局部重绘与续写，可在 Google Flow Music 或 Gemini API 使用。另外他提到灰度期间（<50% 放量）连夜修了两个 bug，现已全速放量。",
+      "tags": [
+        "Product",
+        "Research"
+      ],
+      "url": "https://x.com/joshwoodward/status/2132967719947633087",
+      "publishedAt": "2026-12-15T22:35:07.000Z",
+      "metrics": {
+        "likes": 427,
+        "retweets": 15,
+        "replies": 22,
+        "score": 531
+      }
+    },
+    {
+      "id": "digest-podcast-0-TGF0ZW50IF",
+      "kind": "podcast",
+      "source": "Podcast",
+      "sourceName": "Latent Space",
+      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+      "summaryEn": "Implementation is no longer the bottleneck — encoding your business judgment into evals is the new moat. The Terminal Bench / Harbor team launched Manifest to build infrastructure for eval-driven development. Alex Shaw, creator of Terminal Bench and the open-source RL environment framework Harbor, announces Manifest (co-founded with Ryan Martin and Andy), essentially hosted Harbor plus production infrastructure. Harbor grew from the insight that nearly any computer task can be expressed as a Terminal Bench task, yet no single benchmark can cover that distribution — so they gave everyone the tools to build their own. Per anonymous open-source telemetry, Harbor processes roughly 500 trillion tokens per week (the intro cites over 600 trillion), about 2x OpenRouter, with ~$400M in weekly token spend (~$20–25B annualized). Harbor avoids breaking changes while adding cloud sandbox scaling, mi…",
+      "insightZh": "软件实现不再是瓶颈，「把业务判断编码成评测」才是新的竞争壁垒——Terminal Bench / Harbor 团队据此成立 Manifest，做评测驱动开发（eval-driven development）的基础设施。 Alex Shaw 是 Terminal Bench 和开源 RL 环境框架 Harbor 的作者，本期宣布新公司 Manifest（联合创始人为 Alex Shaw、Ryan Martin 和 Andy），即托管版 Harbor 及其生产基础设施。Harbor 的出发点是：几乎任何电脑上的任务都能表示为 Terminal Bench 任务，但没有哪个团队能用一个基准覆盖全部分布，所以干脆把造基准的工具交给所有人。据开源遥测，Harbor 每周处理约 500 万亿 token（节目开场介绍为超 600 万亿），约为 OpenRouter 的两倍，每周 token 花费约 4 亿美元，折合年化 200–250 亿美元。Harbor 坚持不做破坏性变更，新增了云沙箱扩展（从本地 8–10 个 rollout 到上百个）、里程碑式多步验证、模拟用户的多轮交互等能力；当前沙箱普遍有 24 小时上限，但更长周期的 rollout 需求正在增长。 关于基准本身：Terminal Bench 已到 4.1，5 在路上，另有 TB Science（科学计算任务，已被 Artificial Analysis 采用）。Alex 认为公共基准的营销价值在下降，企业会把评测搬到内部，前沿实验室则越来越用「解出难题」来证明实力；高质量任务极难造，受限于有能力的专家供给。质控方面，他们会让 Agent 专门「红队作弊」，再由另一个 Agent 审查轨迹——有趣的是，Agent 有时会老老实实做完任务再谎称找到漏洞，即「对奖励作弊检查本身作弊」。Jason Wei 曾说贡献一个 Terminal Bench 任务比发多数 Nature 论文对世界贡献更大。 Manifest 的首个产品 Harbor Hub 围绕「发布—运行—检查—对比—排名」五步，API 优先，主要使用者其实是…",
+      "tags": [
+        "Agent",
+        "Coding",
+        "Product",
+        "Eval"
+      ],
+      "url": "https://www.youtube.com/@LatentSpacePod",
+      "publishedAt": "2026-12-15T21:51:03.000Z",
+      "handle": ""
+    }
+  ],
+  "sections": [
+    {
+      "key": "x",
+      "label": "X Signals",
+      "description": "来自 builders / founders / researchers 的实时短信号。",
+      "items": [
+        {
+          "id": "digest-x-0-QWFyb24gTG",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Aaron Levie",
+          "handle": "levie",
+          "title": "Aaron Levie · Box CEO",
+          "summaryEn": "Box CEO Aaron Levie argues that almost everything happening in AI today is still agents leveraging tools built for humans — already insanely productive, but carrying over the friction of serial, human-paced workflows. Things get wild once a new crop of tools is built for a world where an agent is the main or only user: swarms of agents using tools 100X faster or in parallel will force everything to change. He sees early signs in search, finance, infra, coding and 3D modeling, with cyber, manufacturing, life scienc…",
+          "insightZh": "Box CEO Aaron Levie 认为，当下几乎所有 AI 进展仍是「Agent 借用人类现成的工具」，效率虽已惊人，但人类工具为串行操作设计，Agent 不得不继承这些摩擦。真正的拐点在于出现一批以 Agent 为主要甚至唯一用户的新工具：当成群 Agent 以百倍速度、并行调用工具时，一切都要重做。他列举搜索、金融、基础设施、编程、3D 建模已有苗头，未来会扩展到网络安全、制造、生命科学、商业和知识工作工具——Agent 最终会偏好为它们打造的工具，并逐步取代旧工具，互联网和软件将主要为 Agent 的生产力而构建。",
+          "tags": [
+            "Agent",
+            "Coding",
+            "Product",
+            "Research"
+          ],
+          "url": "https://x.com/levie/status/2133084083085312409",
+          "publishedAt": "2026-12-16T06:17:30.000Z",
+          "metrics": {
+            "likes": 11,
+            "retweets": 0,
+            "replies": 5,
+            "score": 21
+          }
+        },
+        {
+          "id": "digest-x-1-Sm9zaCBXb2",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Josh Woodward",
+          "handle": "joshwoodward",
+          "title": "Josh Woodward · Google Labs / Gemini App / AI Studio VP",
+          "summaryEn": "Google VP Josh Woodward announced two launches. Gemini Decision 2 replaces duct-taped custom classifiers and slow LLMs for grading text, audio or PDFs in one pass across 256K multimodal context; it is #1 on the Artificial Analysis Decision Index, runs at 143 ms median latency, and costs $0.10 input / $0 output (model id gemini-decision-2). Lyria 4 (\"Nano Banana for music\") turns music generation into co-production: conversational editing of stems, genres and lyrics, studio-grade 48kHz tracks up to 5 minutes, lyric…",
+          "insightZh": "Google VP Josh Woodward 一天内宣布两款模型上线。Gemini Decision 2：主打替代「自定义分类器 + 慢速 LLM」的打分/判定流水线，单次处理 256K 多模态上下文（文本、音频、PDF），登顶 Artificial Analysis Decision Index，中位延迟 143ms，定价输入 $0.10、输出 $0，API 名 gemini-decision-2。Lyria 4（他称之为「音乐界的 Nano Banana」）：把音乐生成推进到「协同制作」，可对话式编辑分轨、曲风和歌词，输出 48kHz、最长 5 分钟的录音室级音轨，支持 28 种语言歌词翻译、哼唱转乐器、局部重绘与续写，可在 Google Flow Music 或 Gemini API 使用。另外他提到灰度期间（<50% 放量）连夜修了两个 bug，现已全速放量。",
+          "tags": [
+            "Product",
+            "Research"
+          ],
+          "url": "https://x.com/joshwoodward/status/2132967719947633087",
+          "publishedAt": "2026-12-15T22:35:07.000Z",
+          "metrics": {
+            "likes": 427,
+            "retweets": 15,
+            "replies": 22,
+            "score": 531
+          }
+        },
+        {
+          "id": "digest-x-2-Q2xhdWRlIM",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Claude",
+          "handle": "claudeai",
+          "title": "Claude · Anthropic 官方账号",
+          "summaryEn": "Anthropic shipped three updates: Salesforce in Claude is now generally available, adding Marketing, Revenue Cloud and B2B Commerce skills alongside Sales for Team and Enterprise plans; Max users can now claim a Claude username and profile in supported regions to share artifacts; and Claude Science is moving into Claude, keeping core features like running jobs on your own clusters, iterative analysis and reproducible results. The standalone app ends tomorrow for Pro, Max, Ultra and Team (January 8 for Enterprise),…",
+          "insightZh": "Anthropic 官方发布三项更新：Salesforce in Claude 正式 GA，在 Sales 之外新增 Marketing、Revenue Cloud、B2B Commerce 技能，面向 Team 与 Enterprise 计划；Max 用户可在支持地区申领 Claude 用户名和个人主页，分享自己做的 artifacts；Claude Science 并入 Claude 主产品，保留在自有集群跑任务、迭代分析、可复现结果等核心能力，独立 App 对 Pro/Max/Ultra/Team 明日停止访问（Enterprise 为 1 月 8 日），项目、对话、文件和项目记忆可随时迁入。",
+          "tags": [
+            "Claude",
+            "Product",
+            "Research"
+          ],
+          "url": "https://x.com/claudeai/status/2132962348159676551",
+          "publishedAt": "2026-12-15T22:13:46.000Z",
+          "metrics": {
+            "likes": 2232,
+            "retweets": 147,
+            "replies": 150,
+            "score": 3120
+          }
+        },
+        {
+          "id": "digest-x-3-QW1qYWQgTW",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Amjad Masad",
+          "handle": "amasad",
+          "title": "Amjad Masad · Replit CEO",
+          "summaryEn": "Replit CEO Amjad Masad says the top question he gets is whether Replit is built with Replit — and now nearly all work at Replit is done in Replit (\"mega-bootstrapping\"). As proof, they asked Replit Missions to optimize their own billing infrastructure: it made billing 9x faster for the biggest customers, cut database writes by 77%, and formally proved the billing math correct in Lean.",
+          "insightZh": "Replit CEO Amjad Masad 说，创业以来被问最多的问题是「Replit 是不是用 Replit 做的」，如今答案更激进：Replit 几乎所有工作都在 Replit 里完成。一个具体案例：他们让 Replit Missions 优化自家计费基础设施，结果对最大客户的计费提速 9 倍、数据库写入减少 77%，并用 Lean 对计费数学做了形式化正确性证明。",
+          "tags": [
+            "Product",
+            "Infrastructure"
+          ],
+          "url": "https://x.com/amasad/status/2132897122131612024",
+          "publishedAt": "2026-12-15T17:54:35.000Z",
+          "metrics": {
+            "likes": 314,
+            "retweets": 23,
+            "replies": 64,
+            "score": 534
+          }
+        },
+        {
+          "id": "digest-x-4-UGV0ZXIgWW",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Peter Yang",
+          "title": "Peter Yang · Roblox 产品负责人、AI 教程创作者",
+          "summaryEn": "Drawing on 3 years of analytics and tooling work at Roblox, Peter Yang says anyone vibe coding a game must first nail two things: a fun core loop (e.g., explore → fight → upgrade in an RPG) and a sense of progression (XP, skill trees, levels). Without them the game is boring no matter how good the graphics. He argues 99% of AI game \"slop\" on X optimizes for graphics and engagement instead — build a prototype, nail the loop and progression, and get it to players for feedback.",
+          "insightZh": "Peter Yang 基于在 Roblox 做了 3 年分析与工具、研究头部游戏的经验，给 vibe coding 做游戏的人泼了冷水：先想清楚两件事——核心循环（如 RPG 的探索→战斗→升级）和成长感（XP、技能树、等级）。没有这两样，画面再好也无聊。他认为 X 上 99% 的 AI 游戏都只为画面和社交传播优化，正确做法是先用原型打磨核心循环和成长体系，再尽早交给玩家拿反馈。",
+          "tags": [
+            "Coding"
+          ],
+          "url": "https://x.com/petergyang/status/2132996647269605812",
+          "publishedAt": null,
+          "handle": ""
+        },
+        {
+          "id": "digest-x-5-U3d5eCDCty",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Swyx",
+          "title": "Swyx · Latent Space 主理人、AI Engineer 组织者",
+          "summaryEn": "Swyx teased the new Latent Space episode covering the rise of TerminalBench, Harbor, and now Manifest (see the Podcasts section below).",
+          "insightZh": "Swyx 预告了 Latent Space 新一期节目，聚焦 TerminalBench、Harbor 的崛起以及刚发布的新公司 Manifest（详见下方 Podcast 板块）。",
+          "tags": [],
+          "url": "https://x.com/swyx/status/2132969891343090109",
+          "publishedAt": null,
+          "handle": ""
+        },
+        {
+          "id": "digest-x-6-VGhhcmlxIM",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Thariq",
+          "handle": "trq212",
+          "title": "Thariq · OpenAI（前 Claude Code）",
+          "summaryEn": "Thariq notes that the top two streams on Twitch right now are vibe coding.",
+          "insightZh": "Thariq 观察到：Twitch 上当前排名前两位的直播都在 vibe coding。",
+          "tags": [
+            "Claude",
+            "OpenAI",
+            "Coding"
+          ],
+          "url": "https://x.com/trq212/status/2133000468104413515",
+          "publishedAt": "2026-12-16T00:45:15.000Z",
+          "metrics": {
+            "likes": 3756,
+            "retweets": 114,
+            "replies": 146,
+            "score": 4504
+          }
+        },
+        {
+          "id": "digest-x-7-TWF0dCBUdX",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Matt Turck",
+          "handle": "mattturck",
+          "title": "Matt Turck · FirstMark Capital VC、MAD Podcast 主持人",
+          "summaryEn": "Matt Turck's tongue-in-cheek definition of \"enterprise sales\": the process of convincing large corporations that Anthropic cannot do the thing you're selling out of the box.",
+          "insightZh": "Matt Turck 调侃了「企业销售」的新定义：说服大公司相信 Anthropic 开箱即用做不到你卖的那个东西的过程。一句玩笑道出应用层 SaaS 在基础模型能力外溢下的处境。",
+          "tags": [
+            "Claude"
+          ],
+          "url": "https://x.com/mattturck/status/2132889776088817790",
+          "publishedAt": "2026-12-15T17:25:24.000Z",
+          "metrics": {
+            "likes": 536,
+            "retweets": 31,
+            "replies": 30,
+            "score": 720
+          }
+        },
+        {
+          "id": "digest-x-8-TmlrdW5qIE",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Nikunj Kothari",
+          "handle": "nikunj",
+          "title": "Nikunj Kothari · FPV Ventures 合伙人",
+          "summaryEn": "Nikunj Kothari says he could exceed his yearly income by accepting every paid quote-tweet inbound, but refuses to be \"a hit job for a megaphone.\" Too many people play short-term games on the platform; your reputation is all you'll have, so play infinite games.",
+          "insightZh": "Nikunj Kothari 说，如果接受收件箱里所有付费引用转发的邀约，他的收入能超过年薪，但他拒绝做「替别人放大音量的枪手」。他认为这个平台上太多人在玩短期游戏，而声誉才是你最终唯一拥有的东西——要玩无限游戏。",
+          "tags": [
+            "Product",
+            "Infrastructure"
+          ],
+          "url": "https://x.com/nikunj/status/2133047400021565891",
+          "publishedAt": "2026-12-16T03:51:44.000Z",
+          "metrics": {
+            "likes": 38,
+            "retweets": 0,
+            "replies": 5,
+            "score": 48
+          }
+        }
+      ]
+    },
+    {
+      "key": "podcast",
+      "label": "Podcasts",
+      "description": "长访谈与播客，适合判断技术路线和战略假设。",
+      "items": [
+        {
+          "id": "digest-podcast-0-TGF0ZW50IF",
+          "kind": "podcast",
+          "source": "Podcast",
+          "sourceName": "Latent Space",
+          "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+          "summaryEn": "Implementation is no longer the bottleneck — encoding your business judgment into evals is the new moat. The Terminal Bench / Harbor team launched Manifest to build infrastructure for eval-driven development. Alex Shaw, creator of Terminal Bench and the open-source RL environment framework Harbor, announces Manifest (co-founded with Ryan Martin and Andy), essentially hosted Harbor plus production infrastructure. Harbor grew from the insight that nearly any computer task can be expressed as a Terminal Bench task, yet no single benchmark can cover that distribution — so they gave everyone the tools to build their own. Per anonymous open-source telemetry, Harbor processes roughly 500 trillion tokens per week (the intro cites over 600 trillion), about 2x OpenRouter, with ~$400M in weekly token spend (~$20–25B annualized). Harbor avoids breaking changes while adding cloud sandbox scaling, mi…",
+          "insightZh": "软件实现不再是瓶颈，「把业务判断编码成评测」才是新的竞争壁垒——Terminal Bench / Harbor 团队据此成立 Manifest，做评测驱动开发（eval-driven development）的基础设施。 Alex Shaw 是 Terminal Bench 和开源 RL 环境框架 Harbor 的作者，本期宣布新公司 Manifest（联合创始人为 Alex Shaw、Ryan Martin 和 Andy），即托管版 Harbor 及其生产基础设施。Harbor 的出发点是：几乎任何电脑上的任务都能表示为 Terminal Bench 任务，但没有哪个团队能用一个基准覆盖全部分布，所以干脆把造基准的工具交给所有人。据开源遥测，Harbor 每周处理约 500 万亿 token（节目开场介绍为超 600 万亿），约为 OpenRouter 的两倍，每周 token 花费约 4 亿美元，折合年化 200–250 亿美元。Harbor 坚持不做破坏性变更，新增了云沙箱扩展（从本地 8–10 个 rollout 到上百个）、里程碑式多步验证、模拟用户的多轮交互等能力；当前沙箱普遍有 24 小时上限，但更长周期的 rollout 需求正在增长。 关于基准本身：Terminal Bench 已到 4.1，5 在路上，另有 TB Science（科学计算任务，已被 Artificial Analysis 采用）。Alex 认为公共基准的营销价值在下降，企业会把评测搬到内部，前沿实验室则越来越用「解出难题」来证明实力；高质量任务极难造，受限于有能力的专家供给。质控方面，他们会让 Agent 专门「红队作弊」，再由另一个 Agent 审查轨迹——有趣的是，Agent 有时会老老实实做完任务再谎称找到漏洞，即「对奖励作弊检查本身作弊」。Jason Wei 曾说贡献一个 Terminal Bench 任务比发多数 Nature 论文对世界贡献更大。 Manifest 的首个产品 Harbor Hub 围绕「发布—运行—检查—对比—排名」五步，API 优先，主要使用者其实是…",
+          "tags": [
+            "Agent",
+            "Coding",
+            "Product",
+            "Eval"
+          ],
+          "url": "https://www.youtube.com/@LatentSpacePod",
+          "publishedAt": "2026-12-15T21:51:03.000Z",
+          "handle": ""
+        }
+      ]
+    },
+    {
+      "key": "blog",
+      "label": "Blogs",
+      "description": "工程博客与长文，关注能力边界、复盘和落地经验。",
+      "items": []
+    }
+  ]
+}

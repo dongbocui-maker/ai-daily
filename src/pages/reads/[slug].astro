@@ -32,11 +32,14 @@ function renderMd(md: string): string {
         return `<figure class="my-6"><img src="${escapeHtml(imgMatch[2])}" alt="${escapeHtml(imgMatch[1])}" class="w-full rounded border border-accent-gray-200 bg-white" loading="lazy" />${cap}</figure>`;
       }
       // 标题
+      if (trimmed.startsWith('#### ')) {
+        return `<h4 class="text-[length:var(--fs-h3)] font-bold mt-6 mb-2">${formatInline(trimmed.slice(5))}</h4>`;
+      }
       if (trimmed.startsWith('### ')) {
-        return `<h3 class="text-[length:var(--fs-h3)] lg:text-[length:var(--fs-h3lg)] font-bold mt-8 mb-3">${escapeHtml(trimmed.slice(4))}</h3>`;
+        return `<h3 class="text-[length:var(--fs-h3)] lg:text-[length:var(--fs-h3lg)] font-bold mt-8 mb-3">${formatInline(trimmed.slice(4))}</h3>`;
       }
       if (trimmed.startsWith('## ')) {
-        return `<h2 class="text-[length:var(--fs-h2)] font-extrabold mt-10 mb-4">${escapeHtml(trimmed.slice(3))}</h2>`;
+        return `<h2 class="text-[length:var(--fs-h2)] font-extrabold mt-10 mb-4">${formatInline(trimmed.slice(3))}</h2>`;
       }
       // 引用
       if (trimmed.startsWith('> ')) {
@@ -61,14 +64,41 @@ function escapeHtml(s: string): string {
   return s
     .replace(/&/g, '&amp;')
     .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;');
+    .replace(/>/g, '&gt;')
+    // NUL 是 formatInline 的链接占位符，数据里不该有，去掉以免被当成占位符
+    .replace(/\u0000/g, '');
+}
+
+// 行内强调：**加粗** 与 _斜体_（斜体两侧不能紧贴 ASCII 字母数字，避免误伤 snake_case）
+function formatEmphasis(s: string): string {
+  return s
+    .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
+    .replace(/(^|[^A-Za-z0-9_\\])_([^_\s](?:[^_\n]*[^_\s\\])?)_(?![A-Za-z0-9_])/g, '$1<em>$2</em>');
 }
 
 function formatInline(s: string): string {
   // 先转义 HTML
   let out = escapeHtml(s);
-  // 加粗
-  out = out.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+  // 行内链接 [text](url)：先换成占位符，避免 URL 里的 _ 和 * 被强调规则误伤
+  //   - http(s) 链接 → 新窗口打开的 <a>
+  //   - 站内链接（以 / 开头，不含 //）→ 本窗口打开的 <a>
+  //   - 页内锚点（#footnote-1 这类脚注标记，本页没有对应锚点）→ 上标数字
+  const links: string[] = [];
+  out = out.replace(/\[([^\[\]]+)\]\(((?:https?:\/\/|#|\/(?!\/))[^\s()]*(?:\([^\s()]*\)[^\s()]*)*)\)/g, (_m, text, url) => {
+    // 源 markdown 里 URL 常带转义反斜杠（如 \(security\)），写进 href 前去掉
+    const href = url.replace(/\\/g, '').replace(/"/g, '&quot;');
+    links.push(
+      url.startsWith('#')
+        ? `<sup class="reads-fn">${text}</sup>`
+        : url.startsWith('/')
+          ? `<a class="reads-link" href="${href}">${formatEmphasis(text)}</a>`
+          : `<a class="reads-link" href="${href}" target="_blank" rel="noopener noreferrer">${formatEmphasis(text)}</a>`
+    );
+    return `\u0000${links.length - 1}\u0000`;
+  });
+  out = formatEmphasis(out);
+  // 还原链接
+  out = out.replace(/\u0000(\d+)\u0000/g, (_m, i) => links[Number(i)]);
   return out;
 }
 ---
@@ -341,4 +371,8 @@ function formatInline(s: string): string {
   /* renderMd 输出的正文段落对齐放大后基准 */
   .reads-content .reads-body p { font-size: var(--fs-body); line-height: 1.85; }
   .reads-content .reads-body li { font-size: var(--fs-body); }
+  /* 行内链接与脚注上标（formatInline 输出） */
+  .reads-content a.reads-link { color: var(--acc-deep); text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--acc-deep) 35%, transparent); text-underline-offset: 3px; overflow-wrap: anywhere; }
+  .reads-content a.reads-link:hover { text-decoration-color: var(--acc-deep); }
+  .reads-content sup.reads-fn { font-size: .72em; font-weight: 700; color: var(--acc-deep); margin-left: 1px; }
 </style>

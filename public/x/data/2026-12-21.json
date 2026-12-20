@@ -1,0 +1,309 @@
+{
+  "date": "2026-12-21",
+  "title": "Builder Signals · 2026-12-21",
+  "generatedAt": "2026-12-20T23:00:19.784Z",
+  "feedGeneratedAt": "2026-12-20T06:25:51.553Z",
+  "summary": "Follow Builders 今日捕捉到 29 条 X 动态、1 集播客、0 篇博客；本站精选 11 条高信号内容。",
+  "stats": {
+    "xBuilders": 14,
+    "totalTweets": 29,
+    "selectedXTweets": 10,
+    "podcastEpisodes": 1,
+    "blogPosts": 0,
+    "selectedItems": 11
+  },
+  "featured": [
+    {
+      "id": "digest-x-0-QWFyb24gTG",
+      "kind": "x",
+      "source": "X",
+      "sourceName": "Aaron Levie",
+      "handle": "levie",
+      "title": "Aaron Levie · Box CEO",
+      "summaryEn": "Box CEO Aaron Levie posted two long threads on the structural gap in enterprise agent adoption. First: a few years ago a \"cracked\" AI team vs. an average one meant a 10–20% productivity difference; today it's closer to 10–20X, because agents can do large amounts of work in the background. AI-native startups design workflows from scratch with agents at the center and decide upfront who (or no one) is accountable for each step; enterprises grafting agents onto multi-department workflows keep the same people and step…",
+      "insightZh": "Box CEO Aaron Levie 本期连发两篇长文，都在讲企业 Agent 落地的结构性鸿沟。第一篇：两三年前，「会用 AI 的团队」和普通团队之间的生产力差距大概是 10–20%，今天可能已经是 10–20 倍——因为 Agent 能在后台独立干大量活。从零设计、以 Agent 为中心的创业团队，可以一开始就决定流程中谁（或者没有人）对什么负责；而大企业把 Agent 嫁接到跨部门的既有流程上，人和步骤都还在，只是逐个提速，往往只能拿到 2 倍收益，而且瓶颈不会随模型进步而改善，无法跟上 AI 进步的复利。第二篇：市场严重低估了在企业里推开 Agent 所需的人才量——重构工作流、维护 eval、Agent 集群、安全、后训练，几乎每个企业都卡在这里，他称之为「FDE（前线部署工程师）的时代」，对新创公司和愿意学这套技能的人都是代际机会。",
+      "tags": [
+        "Agent",
+        "Product",
+        "Eval",
+        "Startup"
+      ],
+      "url": "https://x.com/levie/status/2134492217263935788",
+      "publishedAt": "2026-12-20T03:32:56.000Z",
+      "metrics": {
+        "likes": 291,
+        "retweets": 17,
+        "replies": 79,
+        "score": 517
+      }
+    },
+    {
+      "id": "digest-x-1-RGFuIFNoaX",
+      "kind": "x",
+      "source": "X",
+      "sourceName": "Dan Shipper",
+      "title": "Dan Shipper · Every CEO",
+      "summaryEn": "Every CEO Dan Shipper said a stance of \"we made something so powerful only we can be trusted to use it\" makes him quite angry — morally bankrupt, especially when the same move cements your commercial position. The only consistent moral position, he argues, is to treat yourself with the same suspicion and controls as everyone else, or e.g. give verified developers the same level of access you have. \"If you use the sum total of human knowledge to make a thing, you can't keep that thing only for yourself and call it…",
+      "insightZh": "Every CEO Dan Shipper 对「我们造出的东西太强大，只有我们自己能被信任使用」这一立场表达了强烈愤怒：这在道德上站不住，尤其当同一举动还顺带巩固了自己的商业地位。他认为唯一自洽的道德立场是：用对待别人的同等怀疑和管控来对待自己，或者比如让经过验证的开发者获得同等级别的访问。「如果你用全人类知识的总和造出一样东西，就不能把它只留给自己还称之为道德。」",
+      "tags": [
+        "Coding"
+      ],
+      "url": "https://x.com/danshipper/status/2134325134206833023",
+      "publishedAt": null,
+      "handle": ""
+    },
+    {
+      "id": "digest-podcast-0-VW5zdXBlcn",
+      "kind": "podcast",
+      "source": "Podcast",
+      "sourceName": "Unsupervised Learning",
+      "title": "Ep 100: The State of Compute With Sail CEO Neil Movva",
+      "summaryEn": "Inference is becoming a heterogeneous, economics-driven game. Sail CEO Neil Movva expects the majority of inference to run on non-NVIDIA chips by 2028, and argues the winning strategy isn't out-earning Anthropic per megawatt but using *different* megawatts — long-tail chips, distributed power, older process nodes. On the compute market: post-midterms, big data centers near population centers are hard to permit, pushing modular and fringe sites; roughly 20% of NVIDIA demand vanished overnight from one customer class, yet forward contract prices haven't dropped. Buying compute is still late-night WhatsApp deals through up to five layers of brokers; he assumes under 20% hit rate on offered clusters and bakes 2–3 months of delay into nearly every deal — delays that can force neolabs into emergency compute (he names SpaceX) at 2–3x the price. NVIDIA deliberately allocates perhaps half its su…",
+      "insightZh": "推理的未来是「异构 + 经济学」——Sail CEO Neil Movva 认为到 2028 年大部分推理会跑在非 NVIDIA 芯片上，赢家不是比谁每兆瓦赚得多，而是去用别人看不上的「另一类兆瓦」：长尾芯片、分散电力、旧制程。 算力市场现状：中期选举后在人口密集区新建大型数据中心越来越难审批，行业转向模块化、往边缘地带推；某类客户被禁购后 NVIDIA 约 20% 需求「一夜消失」，但长约数据中心报价尚未下降。算力交易仍是「深夜 WhatsApp + 多层掮客」的蛮荒市场，他假设报给他的集群成交率不到 20%，并在几乎所有集群上预留 2–3 个月延期；交付延期会逼新实验室去应急市场（他点名 SpaceX）付 2–3 倍溢价，烧光种子轮。NVIDIA 刻意把约一半算力分给长尾 neocloud 以维持生态多样性，但这种「压价分配」是暂时的，Jensen 可能只是为替代芯片（AMD、Intel、Trainium、TPU）争取了时间。 芯片观点：他看空 SRAM 路线（SRAM 密度不再随制程提升）；Cerebras 片上带宽强但每晶圆仅约 50GB 内存、片外带宽受周长限制，大模型只能用流水线并行，「纸面带宽」无法叠加；真正关键是机架级 scale-up 网络（NVLink、OpenAI 与 Broadcom 的 Jalapeno、Trainium 3、Etched）。芯片设计本身已趋同（脉动阵列 + 存储加速 + 向量核），护城河在流片、可编程性、机架设计和融资——NVIDIA 二十年的残值与回购托底是替代芯片最难复制的。TPU 外售是 Google 降低资本成本的正确产品化，而非认输。训练仍会留在 NVIDIA（没人敢拿训练任务赌便宜芯片），推理则按经济性分流。他还认为中国在旧制程上通过堆规模已「非常接近」，GLM 5.4 及下一代 DeepSeek 都在华为芯片上训练。 商业模式：Sail 只按 token 卖、不卖专属算力，保留把负载迁移到最优芯片的权利；不做后训练服务（模型寿命仅 2–3 个月，且不想为别人的预训练质量负责）；OpenRouter 上开源模型…",
+      "tags": [
+        "Claude",
+        "OpenAI",
+        "Product",
+        "Eval"
+      ],
+      "url": "https://www.youtube.com/@RedpointAI",
+      "publishedAt": "2026-12-17T13:55:47.000Z",
+      "handle": ""
+    }
+  ],
+  "sections": [
+    {
+      "key": "x",
+      "label": "X Signals",
+      "description": "来自 builders / founders / researchers 的实时短信号。",
+      "items": [
+        {
+          "id": "digest-x-0-QWFyb24gTG",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Aaron Levie",
+          "handle": "levie",
+          "title": "Aaron Levie · Box CEO",
+          "summaryEn": "Box CEO Aaron Levie posted two long threads on the structural gap in enterprise agent adoption. First: a few years ago a \"cracked\" AI team vs. an average one meant a 10–20% productivity difference; today it's closer to 10–20X, because agents can do large amounts of work in the background. AI-native startups design workflows from scratch with agents at the center and decide upfront who (or no one) is accountable for each step; enterprises grafting agents onto multi-department workflows keep the same people and step…",
+          "insightZh": "Box CEO Aaron Levie 本期连发两篇长文，都在讲企业 Agent 落地的结构性鸿沟。第一篇：两三年前，「会用 AI 的团队」和普通团队之间的生产力差距大概是 10–20%，今天可能已经是 10–20 倍——因为 Agent 能在后台独立干大量活。从零设计、以 Agent 为中心的创业团队，可以一开始就决定流程中谁（或者没有人）对什么负责；而大企业把 Agent 嫁接到跨部门的既有流程上，人和步骤都还在，只是逐个提速，往往只能拿到 2 倍收益，而且瓶颈不会随模型进步而改善，无法跟上 AI 进步的复利。第二篇：市场严重低估了在企业里推开 Agent 所需的人才量——重构工作流、维护 eval、Agent 集群、安全、后训练，几乎每个企业都卡在这里，他称之为「FDE（前线部署工程师）的时代」，对新创公司和愿意学这套技能的人都是代际机会。",
+          "tags": [
+            "Agent",
+            "Product",
+            "Eval",
+            "Startup"
+          ],
+          "url": "https://x.com/levie/status/2134492217263935788",
+          "publishedAt": "2026-12-20T03:32:56.000Z",
+          "metrics": {
+            "likes": 291,
+            "retweets": 17,
+            "replies": 79,
+            "score": 517
+          }
+        },
+        {
+          "id": "digest-x-1-RGFuIFNoaX",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Dan Shipper",
+          "title": "Dan Shipper · Every CEO",
+          "summaryEn": "Every CEO Dan Shipper said a stance of \"we made something so powerful only we can be trusted to use it\" makes him quite angry — morally bankrupt, especially when the same move cements your commercial position. The only consistent moral position, he argues, is to treat yourself with the same suspicion and controls as everyone else, or e.g. give verified developers the same level of access you have. \"If you use the sum total of human knowledge to make a thing, you can't keep that thing only for yourself and call it…",
+          "insightZh": "Every CEO Dan Shipper 对「我们造出的东西太强大，只有我们自己能被信任使用」这一立场表达了强烈愤怒：这在道德上站不住，尤其当同一举动还顺带巩固了自己的商业地位。他认为唯一自洽的道德立场是：用对待别人的同等怀疑和管控来对待自己，或者比如让经过验证的开发者获得同等级别的访问。「如果你用全人类知识的总和造出一样东西，就不能把它只留给自己还称之为道德。」",
+          "tags": [
+            "Coding"
+          ],
+          "url": "https://x.com/danshipper/status/2134325134206833023",
+          "publishedAt": null,
+          "handle": ""
+        },
+        {
+          "id": "digest-x-2-R2FycnkgVG",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Garry Tan",
+          "handle": "garrytan",
+          "title": "Garry Tan · Y Combinator 总裁兼 CEO",
+          "summaryEn": "YC President & CEO Garry Tan weighed in on the same theme: \"The singularity happening private is a very bad thing,\" and, in a separate post, \"Imagine how awesome the world could be if founders and scientists could have Model 7\" — arguing frontier capability should reach builders.",
+          "insightZh": "YC 总裁 Garry Tan 在同一话题上表态：「奇点私下发生是一件非常糟糕的事」；另一条则说，想象一下如果创始人和科学家都能用上 Model 7，世界会有多棒——立场是强大模型应当向建设者开放。",
+          "tags": [
+            "Product",
+            "Startup",
+            "Research"
+          ],
+          "url": "https://x.com/garrytan/status/2134507027468845080",
+          "publishedAt": "2026-12-20T04:31:47.000Z",
+          "metrics": {
+            "likes": 255,
+            "retweets": 22,
+            "replies": 36,
+            "score": 415
+          }
+        },
+        {
+          "id": "digest-x-3-QW1qYWQgTW",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Amjad Masad",
+          "title": "Amjad Masad · Replit CEO",
+          "summaryEn": "Replit CEO Amjad Masad reads between the lines that AI is about to make pretraining significantly more efficient (cheaper) and lower barriers to entry — exciting, even if it's gate-kept for now.",
+          "insightZh": "Replit CEO Amjad Masad 读出了一个信号：从字里行间看，AI 即将让预训练显著更高效（更便宜），进而降低入场门槛——即使目前仍被少数人把持，这依然令人兴奋。",
+          "tags": [],
+          "url": "https://x.com/amasad/status/2134173987920113918",
+          "publishedAt": null,
+          "handle": ""
+        },
+        {
+          "id": "digest-x-4-U2FtIEFsdG",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Sam Altman",
+          "title": "Sam Altman · OpenAI CEO",
+          "summaryEn": "OpenAI CEO Sam Altman posted a link titled \"The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q\" (no further commentary), and announced Skydive for Windows, with some access for Plus users over the holidays.",
+          "insightZh": "OpenAI CEO Sam Altman 发了两条：一条只贴出「椭圆曲线在 Q 上的 Birch–Swinnerton-Dyer 秩猜想」并附链接（未展开说明）；另一条宣布 Skydive 推出 Windows 版，并在假期期间向 Plus 用户开放部分访问。",
+          "tags": [
+            "OpenAI"
+          ],
+          "url": "https://x.com/sama/status/2134459705598894566",
+          "publishedAt": null,
+          "handle": ""
+        },
+        {
+          "id": "digest-x-5-R3VpbGxlcm",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Guillermo Rauch",
+          "handle": "rauchg",
+          "title": "Guillermo Rauch · Vercel CEO",
+          "summaryEn": "Vercel CEO Guillermo Rauch said all Node.js 26.x Functions on Vercel have been patched across 19 regions with no redeploy needed, with mitigation details for Sandbox, Builds and Containers (Dockerfile). Vercel also launched a $10 holiday bundle (Pro + Token Pass) and is giving away free months in the replies to people who say what they want to ship.",
+          "insightZh": "Vercel CEO Guillermo Rauch 通报：Vercel 已在 19 个区域为所有 Node.js 26.x Functions 打上补丁，无需重新部署，并附上 Sandbox、Builds、Containers（Dockerfile）的缓解细节。同时推出圣诞季 10 美元套餐（Pro + Token Pass），并在评论区送出一个月免费名额，号召大家假期「ship 最有野心的项目」。",
+          "tags": [
+            "Product"
+          ],
+          "url": "https://x.com/rauchg/status/2134495279487549595",
+          "publishedAt": "2026-12-20T03:45:06.000Z",
+          "metrics": {
+            "likes": 121,
+            "retweets": 3,
+            "replies": 30,
+            "score": 193
+          }
+        },
+        {
+          "id": "digest-x-6-UnlvIEx1IM",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Ryo Lu",
+          "handle": "ryolu_",
+          "title": "Ryo Lu · 前 Cursor / Notion / Stripe 设计",
+          "summaryEn": "",
+          "insightZh": "前 Cursor、Notion、Stripe 设计师 Ryo Lu 把自己的屏保「日月潭」做成了浏览器里的开放世界多人游戏：有汽车、船、实时天气、配音、支线任务、电台，以及一部装了 9 个 App 的手机——全部用 GPT-6.3 Astra 构建，可单人或和朋友一起玩。 Ryo Lu (designed Cursor, Notion, Stripe) turned his 日月潭 (Sun Moon Lake) screensaver into an open-world multiplayer browser game with cars, boats, live weather, voice acting, side quests, a radio station and an in-game phone with 9 apps — all made with GPT-6.3 Astra. Playable solo or with friends.",
+          "tags": [
+            "OpenAI",
+            "Product"
+          ],
+          "url": "https://x.com/ryolu_/status/2134499713105920390",
+          "publishedAt": "2026-12-20T04:02:43.000Z",
+          "metrics": {
+            "likes": 126,
+            "retweets": 4,
+            "replies": 14,
+            "score": 170
+          }
+        },
+        {
+          "id": "digest-x-7-VGhhcmlxIM",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Thariq",
+          "handle": "trq212",
+          "title": "Thariq · OpenAI（前 Claude Code）",
+          "summaryEn": "Thariq (OpenAI, formerly Claude Code at Anthropic) shipped streamer mode, noting it's actually hard to get the model to output sensitive info at all, so the effect may be subtle; he's asking whether to hide pinned chats and custom sections in streamer mode, or truncate chat titles to the first letter like Discord. He also observed that the really good vibe-coded game content lives on Instagram — and creators don't mention AI or agents at all.",
+          "insightZh": "OpenAI 的 Thariq（前 Anthropic Claude Code）宣布 streamer mode（直播模式）上线，但坦言实测很难让模型输出敏感信息，所以效果可能不明显；下一步考虑在直播模式下隐藏置顶聊天和自定义分组，或像 Discord 那样只显示会话标题首字母，正在征求意见。另外他观察到：真正好的 vibe-coded 游戏内容都在 Instagram 上，而且作者根本不提 AI 或 Agent。",
+          "tags": [
+            "Claude",
+            "OpenAI",
+            "Agent",
+            "Coding"
+          ],
+          "url": "https://x.com/trq212/status/2134383291226787907",
+          "publishedAt": "2026-12-19T20:20:06.000Z",
+          "metrics": {
+            "likes": 2421,
+            "retweets": 77,
+            "replies": 142,
+            "score": 3013
+          }
+        },
+        {
+          "id": "digest-x-8-TmlrdW5qIE",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Nikunj Kothari",
+          "handle": "nikunj",
+          "title": "Nikunj Kothari · FPV Ventures 合伙人",
+          "summaryEn": "FPV Ventures partner Nikunj Kothari recapped being pulled on stage by Vijay Shekhar at Communion India. Two threads: first, widespread fear — people keep asking how to use AI but admit they use ChatGPT/Claude sparingly; his advice is to drop the ego, use it a lot, treat it as a supervisor rather than a copilot, and push until it's proactive. Second, parents asked less about work and more about kids — is college worth it, what to learn. His answer: teach them to love learning and be curious, and learn alongside the…",
+          "insightZh": "FPV Ventures 合伙人 Nikunj Kothari 复盘了在印度 Communion 活动上被 Vijay Shekhar 拉上台的问答。两个主线：一是大家对 AI 普遍「怕」——反复问怎么用 AI，但追问下去几乎都很少真用 ChatGPT/Claude；他的建议是放下自尊、大量使用，把 AI 当 supervisor 而不是 copilot，一直推到它变得主动。二是家长最关心的不是职场而是孩子：大学还值不值、该学什么。他的回答是培养热爱学习和好奇心，和孩子一起学；有位家长每晚饭桌让家人分享当天问了 ChatGPT 哪些问题。",
+          "tags": [
+            "Claude",
+            "OpenAI",
+            "Product"
+          ],
+          "url": "https://x.com/nikunj/status/2134288652058382737",
+          "publishedAt": "2026-12-19T14:04:02.000Z",
+          "metrics": {
+            "likes": 43,
+            "retweets": 2,
+            "replies": 11,
+            "score": 73
+          }
+        },
+        {
+          "id": "digest-x-9-WmFyYSBaaG",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Zara Zhang",
+          "title": "Zara Zhang · Follow Builders 作者",
+          "summaryEn": "Zara Zhang noted that everyone-making-software has been happening for at least a year, but for software people seem to enjoy creating more than consuming — no one really consumes software as content. She also recommended a weekend/holiday project (\"the dots only connect looking backward\") and praised a delightful new app.",
+          "insightZh": "Zara Zhang 指出「人人都在做软件」这件事已经发生至少一年，但区别在于：对软件来说，人们似乎更享受创造过程而不是消费——也没人真的把软件当内容来消费。她还推荐了一个适合周末/假期动手的项目，并称赞了一款「很久没用过这么可爱的 App」。",
+          "tags": [
+            "Product"
+          ],
+          "url": "https://x.com/zarazhangrui/status/2134316320389026099",
+          "publishedAt": null,
+          "handle": ""
+        }
+      ]
+    },
+    {
+      "key": "podcast",
+      "label": "Podcasts",
+      "description": "长访谈与播客，适合判断技术路线和战略假设。",
+      "items": [
+        {
+          "id": "digest-podcast-0-VW5zdXBlcn",
+          "kind": "podcast",
+          "source": "Podcast",
+          "sourceName": "Unsupervised Learning",
+          "title": "Ep 100: The State of Compute With Sail CEO Neil Movva",
+          "summaryEn": "Inference is becoming a heterogeneous, economics-driven game. Sail CEO Neil Movva expects the majority of inference to run on non-NVIDIA chips by 2028, and argues the winning strategy isn't out-earning Anthropic per megawatt but using *different* megawatts — long-tail chips, distributed power, older process nodes. On the compute market: post-midterms, big data centers near population centers are hard to permit, pushing modular and fringe sites; roughly 20% of NVIDIA demand vanished overnight from one customer class, yet forward contract prices haven't dropped. Buying compute is still late-night WhatsApp deals through up to five layers of brokers; he assumes under 20% hit rate on offered clusters and bakes 2–3 months of delay into nearly every deal — delays that can force neolabs into emergency compute (he names SpaceX) at 2–3x the price. NVIDIA deliberately allocates perhaps half its su…",
+          "insightZh": "推理的未来是「异构 + 经济学」——Sail CEO Neil Movva 认为到 2028 年大部分推理会跑在非 NVIDIA 芯片上，赢家不是比谁每兆瓦赚得多，而是去用别人看不上的「另一类兆瓦」：长尾芯片、分散电力、旧制程。 算力市场现状：中期选举后在人口密集区新建大型数据中心越来越难审批，行业转向模块化、往边缘地带推；某类客户被禁购后 NVIDIA 约 20% 需求「一夜消失」，但长约数据中心报价尚未下降。算力交易仍是「深夜 WhatsApp + 多层掮客」的蛮荒市场，他假设报给他的集群成交率不到 20%，并在几乎所有集群上预留 2–3 个月延期；交付延期会逼新实验室去应急市场（他点名 SpaceX）付 2–3 倍溢价，烧光种子轮。NVIDIA 刻意把约一半算力分给长尾 neocloud 以维持生态多样性，但这种「压价分配」是暂时的，Jensen 可能只是为替代芯片（AMD、Intel、Trainium、TPU）争取了时间。 芯片观点：他看空 SRAM 路线（SRAM 密度不再随制程提升）；Cerebras 片上带宽强但每晶圆仅约 50GB 内存、片外带宽受周长限制，大模型只能用流水线并行，「纸面带宽」无法叠加；真正关键是机架级 scale-up 网络（NVLink、OpenAI 与 Broadcom 的 Jalapeno、Trainium 3、Etched）。芯片设计本身已趋同（脉动阵列 + 存储加速 + 向量核），护城河在流片、可编程性、机架设计和融资——NVIDIA 二十年的残值与回购托底是替代芯片最难复制的。TPU 外售是 Google 降低资本成本的正确产品化，而非认输。训练仍会留在 NVIDIA（没人敢拿训练任务赌便宜芯片），推理则按经济性分流。他还认为中国在旧制程上通过堆规模已「非常接近」，GLM 5.4 及下一代 DeepSeek 都在华为芯片上训练。 商业模式：Sail 只按 token 卖、不卖专属算力，保留把负载迁移到最优芯片的权利；不做后训练服务（模型寿命仅 2–3 个月，且不想为别人的预训练质量负责）；OpenRouter 上开源模型…",
+          "tags": [
+            "Claude",
+            "OpenAI",
+            "Product",
+            "Eval"
+          ],
+          "url": "https://www.youtube.com/@RedpointAI",
+          "publishedAt": "2026-12-17T13:55:47.000Z",
+          "handle": ""
+        }
+      ]
+    },
+    {
+      "key": "blog",
+      "label": "Blogs",
+      "description": "工程博客与长文，关注能力边界、复盘和落地经验。",
+      "items": []
+    }
+  ]
+}

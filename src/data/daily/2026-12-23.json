@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-23",
+  "title": "AI 日报 · 2026-12-23",
+  "sections": [
+    {
+      "key": "news",
+      "title": "🔥 AI 热点新闻",
+      "items": [
+        {
+          "title": "👔 高层动态 | Nadella 发文炮轰前沿 AI 实验室：先制造网安危机、再靠卖防御赚钱",
+          "body": "微软 CEO Satya Nadella 周日在个人博客发表长文《The Asymmetry of Fire》，引用 Jamie Dimon「向纵火犯买灭火器」的比喻，公开批评前沿 AI 实验室一边让大模型成为全球最强黑客、一边把网络防御能力打包收费。他追问「随着 AI 进步，我们破坏的是否比建设的更多」，并呼吁实验室把更多精力投入验证等防御性技术，而不是把全球网络安全当成「保护费」生意。这是微软最高层首次如此直白地站到 OpenAI、Anthropic 的对立面。",
+          "insight": "最大云厂商与前沿实验室在「AI 网安定价权」上公开分歧，企业 CISO 采购 AI 防御能力时需同时评估供应商的利益冲突与锁定风险。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
+        },
+        {
+          "title": "🤝 合作 | 【进展】Axios 独家：OpenAI、Anthropic 向大企业兜售未发布模型访问权，单笔达九位数美元",
+          "body": "Axios 援引知情人士报道，OpenAI 与 Anthropic 正在与大型企业谈判「未发布前沿模型优先访问」协议，部分交易金额达到九位数美元，有客户形容条款带有强迫性：不签约就可能在下一代能力上落后于竞争对手。这一报道是在 OpenAI 公开 Voyager 计划之后的新进展，首次披露了此类付费早期访问的金额量级和谈判方式，显示前沿模型正从公开 API 产品转向分层、定向的战略级销售。",
+          "insight": "前沿能力开始「先卖给出得起价的人」，大企业的模型采购正在从按 token 计费转向战略级预付和准入谈判，议价和合规条款将成为新的竞争点。",
+          "source": "Axios",
+          "url": "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models"
+        },
+        {
+          "title": "📜 监管政策 | 印度非营利组织向 CCI 提出申诉：若 WhatsApp 不放行第三方 AI，就封禁 Meta Muse",
+          "body": "据 TechCrunch 获得的一份 505 页申诉文件，印度非营利组织 Together We Fight Society 上周向印度竞争委员会（CCI）提出申诉，要求 Meta 恢复第三方 AI 助手和 Agent 对 WhatsApp Business API 的访问；如果监管机构不这样做，就应禁止 Muse 在 WhatsApp 上运营。印度是 WhatsApp 最大的市场，用户超过 5 亿。Meta 在切断第三方 AI Agent 接入两天后就在印度上线了 Muse，被指利用通讯市场的支配地位为自家 AI 抢占入口。",
+          "insight": "继英国 CMA 之后，印度也可能对「超级 App 内置 AI 助手」开展反垄断审查，分发入口的开放性正在成为全球 AI 监管的新焦点。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
+        },
+        {
+          "title": "🚀 产品发布 | Meta 让 Muse 智能体互相对话：多个 Agent 可在共享空间协作完成同一目标",
+          "body": "The Verge 报道，Meta 为 Muse 智能体加入互相通信和协作的能力。不同用户的 Muse 可以在共享空间中交换信息、分工推进同一个目标，例如多人共同规划行程或组织活动。这是 Meta 在 Muse 月活快速增长之后，把个人助手扩展为「Agent 网络」的一步，也让 Muse 从单人工具变成社交关系链上的协作层。结合 Meta 在 WhatsApp 等渠道的分发优势，这一能力将直接影响消费级 Agent 的竞争格局。",
+          "insight": "Agent 之间的互操作正从企业 A2A 协议延伸到消费级社交场景，谁掌握关系链，谁就更可能定义多 Agent 协作的默认标准。",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces"
+        },
+        {
+          "title": "🌍 行业动向 | 伯克利数学系风波：教授借 ChatGPT Astra 一个周末证出博士生一年的课题，并抢先发 arXiv",
+          "body": "量子位报道，伯克利数学系四年级博士生 Josephine Hlavinka 花了一年多时间研究无环丛簇的同调镜像对称性，副教授 Vivek Shende 的博士后却用 ChatGPT Astra 在一个周末内完成了证明，双方随后在 arXiv 提交论文，教授团队早了约 19 小时。博士生公开的 10 页往来邮件显示，教授在回复中还拿丘成桐组织 800 人用 AI 以及中国的科研竞争作为理由。事件经加州理工教授 Lior Pachter 曝光后，原帖浏览量破百万。",
+          "insight": "AI 把高难度证明的成本压到一个周末，学术界的优先权、署名和导师伦理规则亟需重写，企业研发同样面临「AI 抢跑人类积累」的归属问题。",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/518871.html"
+        }
+      ]
+    },
+    {
+      "key": "enterprise",
+      "title": "🏢 企业级 AI 实践",
+      "items": [
+        {
+          "title": "🏭 内部实践 | Google 披露 Gemini 重回前沿的方法：重建后训练体系，每天由 10 万名工程师实测",
+          "body": "Google 官方博客发布对 Gemini 后训练负责人 Melvin Johnson 的访谈，介绍团队如何重建 Gemini 的后训练流程、如何构建安全的 Agent，以及如何把 Google 内部约 10 万名工程师变成每日测试用户，将真实工作流中的反馈直接送回模型迭代。文章把「内部大规模 dogfooding + 后训练快速闭环」视为 Gemini 重回前沿的关键，也说明大型组织本身就是 AI 产品最好的评测集。",
+          "insight": "企业自建 AI 能力时，「让员工在真实工作流中每天用、并把反馈回流到模型」比单纯刷基准分更能决定落地质量。",
+          "source": "Google Blog",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/"
+        },
+        {
+          "title": "🤖 产业落地 | 美国光伏装机缺工，AI 机器人上阵：单台每天配合工人安装 600 块面板",
+          "body": "Ars Technica 报道，美国太阳能装机增长面临严重劳动力短缺，开发商开始在光伏电站工地部署 AI 驱动的安装机器人。一台机器人与人类同事配合，每天可安装约 600 块太阳能面板，承担搬运、对位、固定等重复性重体力工序，工人则负责监督和异常处理。这类人机协作模式正在从试点走向规模化，用来缓解能源基础设施建设的人力瓶颈。",
+          "insight": "物理 AI 最先跑通 ROI 的场景是缺工、重复、标准化的工程现场，「一人管多机」的人机配比将成为能源与基建企业的新生产率指标。",
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/"
+        },
+        {
+          "title": "🇨🇳 中国落地 | 无问芯穹 Token 服务通过信通院安全可信评测：平台日均调用量一年增长 130 倍",
+          "body": "12 月 21 日，中国信通院在「2027 深度观察报告会」上发布「可信 AI」安全治理评测结果，无问芯穹大模型服务平台通过「词元（Token）服务安全可信专项评测」，评测覆盖模型真实性、服务可用性、计费透明和数据安全四个维度。该平台采用「M 种模型 × N 种芯片」的异构架构，端到端时延降低 40%-60%，吞吐提升 2-3 倍，首 Token 延迟降低 51.5%，单 Token 成本降低 37.5%，2026 年日均 Token 调用量增长 130 倍。",
+          "insight": "国内 Token 服务开始进入「第三方认证」阶段，企业选型大模型 API 时，模型是否货真价实、计费是否透明，将和价格一样成为硬指标。",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/518764.html"
+        },
+        {
+          "title": "🇨🇳 中国落地 | 优艾智合启动港股 IPO：移动操作机器人从晶圆厂走进燃煤电厂",
+          "body": "机器之心报道，合肥优艾智合机器人股份有限公司于 12 月 21 日启动港股全球发售。公司主打「移动 + 操作」一体化机器人，在半导体工厂中满足洁净度要求，能与生产节拍衔接，并对接设备完成取放；在燃煤电厂等能源场景中承担巡检与作业。这家公司的商业模式不是卖单台设备，而是提供贯穿物料流转与设备交互的系统级方案，是国产具身智能在严苛工业场景规模化落地的代表样本。",
+          "insight": "工业具身智能的价值在于嵌入产线节拍和设备系统，资本市场开始为「系统集成能力」而不只是「机器人本体」定价。",
+          "source": "机器之心",
+          "url": "https://www.jiqizhixin.com/articles/2026-12-22-4"
+        }
+      ]
+    },
+    {
+      "key": "coding",
+      "title": "💻 AI Coding 动态",
+      "items": [
+        {
+          "title": "🚀 产品发布 | Cognition 把 Devin 带上 iPhone 和 iPad：手机发起编码任务、审 PR、一键合并",
+          "body": "估值 780 亿美元的 Cognition 正式在 App Store 上线 Devin iOS 版。开发者可以在手机上发起编码会话，Devin 需要人工介入时会推送提醒，开发者可以直接在手机上审查并合并 PR，全程不用打开电脑。iOS 版自 9 月 28 日起处于候补内测阶段；Cognition 还透露，其 Android 应用本身就是由 Devin 的机器人构建的，目前已在 Google Play 开放测试。",
+          "insight": "编码 Agent 让「写代码」变成「审代码」，开发工作的主界面正在从 IDE 迁移到异步审批流，移动端审查将成为工程管理的常态。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+        },
+        {
+          "title": "📏 评测基准 | Einsia AI 发布长程黑盒软件复现基准：Claude Sonnet 5.5 登顶，但成本高出 15 倍",
+          "body": "机器之心报道，随着「SaaS 末日论」和用 AI 复刻 Photoshop 的开源项目 ArtCraft 在 GitHub 上走红，Einsia AI 发布了一套长程黑盒软件复现基准，测试 AI 能否只依据软件的外部行为完整重写一个软件。结果显示，Claude Sonnet 5.5 排名第一，但只比第二名多 4.5 分，成本却高出约 15 倍。代码审计还发现，许多看起来能跑的演示在功能完整性上有明显缺口。",
+          "insight": "「AI 重写整个软件」离生产可用还有距离，企业评估编码 Agent 时应同时看完成度和单位成本，不能只看榜首。",
+          "source": "机器之心",
+          "url": "https://www.jiqizhixin.com/articles/2026-12-22-7"
+        },
+        {
+          "title": "⭐ GitHub 趋势 | Agent 编排系统 ECC 单日新增 600+ Star：为 Claude Code、Codex、Cursor 提供技能、记忆与安全层",
+          "body": "据 12 月 22 日的 GitHub Trending 统计，affaan-m/ECC 单日新增 616 个 Star，总 Star 数超过 32.6 万。它把自己定位为「Agent harness 性能优化系统」，为 Claude Code、Codex、OpenCode、Cursor 等编码 Agent 提供可复用技能、行为本能、长期记忆、安全防护和研究先行的开发流程。同榜的 agentic-awesome-skills 收录 3,899 个以上 Agent 技能，单日新增 753 个 Star，说明开发者关注点已从选择哪个模型转向如何编排和加固 Agent。",
+          "insight": "编码 Agent 的竞争正在下沉到「harness 层」，企业应把技能库、记忆和安全策略当作跨工具的内部资产来沉淀。",
+          "source": "GitHub",
+          "url": "https://github.com/affaan-m/ECC"
+        },
+        {
+          "title": "📊 生态盘点 | 开源编码 Agent 12 月格局：发布节奏两极分化，Aider、Continue 等老牌项目停更",
+          "body": "TerminalBlog 对 21 个开源编码 Agent 的 GitHub 数据做了 12 月盘点。结果显示发布节奏明显分化：Oh My Pi 在 90 天内发布了 112 个稳定版，Codex CLI 发布了 347 个版本，但其中 309 个是预发布版；Aider 最后一个版本停在 2025 年 8 月，Continue 和 Void 也基本停滞。国产 Kimi Code CLI 在 90 天内发布了 39 个稳定版，最近一次是 12 月 15 日。Star 数仍在增长，但活跃度已经和热度脱钩。",
+          "insight": "选型开源编码 Agent 时要看发布节奏和维护活跃度，不能只看 Star 数，停更项目会给企业供应链安全留下隐患。",
+          "source": "TerminalBlog",
+          "url": "https://terminalblog.com/blog/state-of-open-source-coding-agents-december-2026"
+        }
+      ]
+    },
+    {
+      "key": "report",
+      "title": "📊 深度报告与论文",
+      "items": [
+        {
+          "title": "🔬 学术争议 | 数学家集体要求 OpenAI、Anthropic「出示证据」：千禧年难题成果缺乏论证与说明",
+          "body": "The Verge 报道，OpenAI 和 Anthropic 接连宣称解决了顶级数学难题，最新一项千禧年大奖难题成果只是在周六晚间通过网站更新低调公布。数学家们批评两家公司违背了「展示推导过程」这一学科基本规则：只扔出结果，不做报告、不做解释、也不说明背景，让研究者只能自己去消化。有学者甚至开玩笑要替 Sam Altman 出机票，请他来讲台上讲解，没想到真的引起了这位 CEO 的注意。",
+          "insight": "AI 产出科研成果的速度已经超过同行评审的消化能力，可验证、可复现的发布规范会成为 AI for Science 获得公信力的前提。",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize"
+        },
+        {
+          "title": "📈 政策分析 | Ars Technica 长文：美国选民投票否决数据中心之后，2027 年 AI 基建将走向何方",
+          "body": "Ars Technica 发表长篇分析，复盘 2026 年美国多地选民通过投票等方式否决新建数据中心项目的现象，并讨论 2027 年 AI 基础设施面临的关键问题：电力和用水成本向居民转嫁、地方税收优惠是否值得，以及社区否决权对超大规模算力扩张节奏的约束。文章认为，数据中心选址已经从企业和州政府之间的谈判，变成需要直接面对地方选民的政治议题。",
+          "insight": "算力扩张的瓶颈正在从芯片和电力转向「社会许可」，企业做 AI 基建和云区域规划时需要把社区沟通与选址政治风险纳入评估。",
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/"
+        },
+        {
+          "title": "🛡️ 安全研究 | 360「蚁蛀」研究：AI 把多个低危漏洞串成攻击链，波及公网数百万台主机",
+          "body": "量子位报道，360 披露了「蚁蛀」系列研究。其自研 AI 安全攻防系统图龙锋在今年 9 月针对 Web Server 的专项审计中，挖出 41 个确认有效的漏洞（累计记录 76 项），并发现多个低危漏洞与软件自带的正常功能、配置组合后，可以在特定条件下实现远程指令执行，部分问题可以追溯到 1996 年的代码。技术报告称，相关漏洞组合链的潜在影响范围覆盖公网数百万台存活主机。",
+          "insight": "AI 让「低危漏洞组合利用」规模化，企业的漏洞分级和修复优先级逻辑需要从单点评分转向攻击链视角。",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/518752.html"
+        },
+        {
+          "title": "🔬 论文 | 清华团队 EtherWM 登顶 WorldOracle 双榜：33B 视频模型跑通分钟级世界模型",
+          "body": "机器之心报道，清华大学助理研究员崔森领衔、联合张长水教授和华中科技大学史铁林教授的团队提出 EtherWM，基于 33B 视频模型构建分钟级世界模型，在 WorldOracle 两个榜单上排名第一。该模型可以在机器人动手前推演不同动作的后果，例如松开夹爪后布料会落进抽屉还是挂在外沿，从而帮助机器人选出更可靠的方案，是世界模型从生成视频走向支撑决策的重要进展。",
+          "insight": "世界模型正在成为具身智能的「预演层」，在制造和物流场景中，先仿真后执行可以显著降低试错成本。",
+          "source": "机器之心",
+          "url": "https://www.jiqizhixin.com/articles/2026-12-22-2"
+        }
+      ]
+    }
+  ],
+  "closing": [
+    "今天最值得关注的不是哪一个新模型，而是前沿能力的「分配权」之争。Axios 披露 OpenAI 和 Anthropic 以九位数美元向大企业出售未发布模型的访问权，Nadella 则公开指责实验室一边制造网安风险、一边出售防御能力。前沿 AI 正从普惠 API 走向分层准入，大企业的采购谈判和供应商风险评估都需要随之升级。",
+    "分发入口的开放性正在成为全球监管焦点。英国 CMA 之后，印度也出现要求 WhatsApp 放行第三方 AI 的申诉；Meta 同时让 Muse 智能体之间可以互相协作，把关系链优势延伸到 Agent 网络。谁控制超级 App，谁就可能控制消费级 Agent 的默认入口，这将直接影响品牌方在私域渠道部署 AI 客服和导购的策略。",
+    "在落地层面，从 Google 用 10 万名工程师每天实测 Gemini，到光伏工地上的安装机器人和国产移动操作机器人上市，AI 的价值正在真实工作流和物理现场中兑现。编码 Agent 则进一步走向移动审批和 harness 编排，开发工作的重心正从写代码转向审代码、编排和治理。",
+    "科研与安全两条线同时敲响警钟：AI 一个周末完成博士生一年的证明，数学界要求实验室公开推导过程；360 的研究显示，AI 能把多个低危漏洞串成覆盖数百万台主机的攻击链。速度红利背后，可验证性、归属规则和攻击链视角的安全治理，将是 2027 年企业 AI 治理的必修课。"
+  ],
+  "audit": {
+    "tieluFourScan": "铁律 4 全球 M&A/战略合作/大厂动向扫描（2026-12-23 执行）：已检索 OpenAI partnership/JV/acquisition、Anthropic Accenture/Deloitte/consulting、AI consulting services launch、OpenAI/Anthropic/Google/Meta/Microsoft 过去 7 天大动作。结果如下：(1) Axios 12/21 独家报道 OpenAI、Anthropic 以九位数美元向企业出售未发布模型访问权，已作为【进展】纳入热点（Voyager 计划本身已于此前发过）；(2) Nadella 12/20 博文抨击前沿实验室网安定价，已纳入；(3) 有报道称 OpenAI 正以 1.25 万亿美元估值进行新一轮融资（首笔 110 亿美元，尚未完成），仅见二手来源，暂不入选；(4) Anthropic 联合 Blackstone、Goldman 设立 15 亿美元合资企业属旧事件，不重复发布；(5) 今日无 Accenture、Deloitte 等咨询公司与前沿实验室的新合作或收并购公告，未发现含 Accenture 的条目；Reuters、Bloomberg 站内检索无当日 AI 并购结果。"
+  }
+}

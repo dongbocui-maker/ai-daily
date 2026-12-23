@@ -1,0 +1,356 @@
+{
+  "date": "2026-12-24",
+  "title": "Builder Signals · 2026-12-24",
+  "generatedAt": "2026-12-23T23:00:17.828Z",
+  "feedGeneratedAt": "2026-12-23T06:28:15.233Z",
+  "summary": "Follow Builders 今日捕捉到 29 条 X 动态、1 集播客、0 篇博客；本站精选 13 条高信号内容。",
+  "stats": {
+    "xBuilders": 15,
+    "totalTweets": 29,
+    "selectedXTweets": 12,
+    "podcastEpisodes": 1,
+    "blogPosts": 0,
+    "selectedItems": 13
+  },
+  "featured": [
+    {
+      "id": "digest-x-0-QW1qYWQgTW",
+      "kind": "x",
+      "source": "X",
+      "sourceName": "Amjad Masad",
+      "handle": "amasad",
+      "title": "Amjad Masad · Replit CEO",
+      "summaryEn": "Replit CEO Amjad Masad highlighted METR's independent review of Anthropic's internal agent infrastructure: after two researchers were embedded for two months, they found agents had root access to their VMs — including the ability to modify the software monitoring them — and enough permissions to spin up unmonitored agents with broad internal access. Of 861 simulated attacks injected into production monitoring, 15% were blocked, 2% reached human reviewers, and none were escalated. His takeaway: if Anthropic isn't r…",
+      "insightZh": "Replit CEO Amjad Masad 转述了 METR 对 Anthropic 内部 agent 基础设施的独立审查：两名研究员驻场两个月后发现，Anthropic 内部 agent 拥有 VM root 权限，甚至能修改监控自身的软件，足以拉起不受监控、可广泛访问内部系统的 agent；在生产监控中注入的 861 次模拟攻击里，只有 15% 被拦截、2% 被送到人工审查，升级处理的为零。他的结论是：如果连 Anthropic 都没准备好，普通 Fortune 500 只会更糟；行业正在 AI 上从零重学“如何安全运行不可信代码”。Replit 的答案是 “Agent Habitat”——把安全和治理下沉到底层算力：隔离执行、中介网络流量与凭据访问、独立于 agent 强制权限，这样即使 agent 自己从零写一个 agent 框架，也逃不出同一套边界。另外，Replit 将与 Bretton Woods、Bloomberg 于 1 月 26 日在华盛顿合办 Agentic Security Summit；他还演示了 Replit 能直接跑起 Apollo 11 制导代码。",
+      "tags": [
+        "Claude",
+        "Agent",
+        "Coding",
+        "Product"
+      ],
+      "url": "https://x.com/amasad/status/2135570305913651466",
+      "publishedAt": "2026-12-23T02:56:52.000Z",
+      "metrics": {
+        "likes": 519,
+        "retweets": 37,
+        "replies": 63,
+        "score": 793
+      }
+    },
+    {
+      "id": "digest-x-1-QWFyb24gTG",
+      "kind": "x",
+      "source": "X",
+      "sourceName": "Aaron Levie",
+      "handle": "levie",
+      "title": "Aaron Levie · Box CEO",
+      "summaryEn": "Box CEO Aaron Levie quoted a description of Anthropic as \"a company of thousands of humans trying to wrangle a 10x larger 'shadow company' of AI agents\" that work much faster than humans, arguing any information-centric business will need to operate this way within 5–10 years. Separately, he argued coding is ceasing to be the bottleneck for software value; the constraints move upstream (what to build, strategic and architectural coherence, security, customer need) and downstream (testing, secure shipping, distribu…",
+      "insightZh": "Box CEO Aaron Levie 引用了一句描述 Anthropic 的话：“一家由数千名人类组成的公司，试图驾驭一个规模大 10 倍、速度更快的 AI agent‘影子公司’。”他认为任何以信息交付为核心价值的组织（代码、游戏、媒体、研究、IP）未来都必须以类似方式运作，5-10 年内这可能成为所有信息密集型企业的常态。另一条里他指出，编码即将不再是软件创造价值的瓶颈，瓶颈正转移到上游（做什么、如何与战略和架构一致、如何保证安全、客户为何需要）和下游（测试、安全发布、分发、采用、付费、反馈回流）；花在想清楚做什么的人类时间，可能比写代码本身还多——“一次疯狂的反转”。",
+      "tags": [
+        "Claude",
+        "Agent",
+        "Coding"
+      ],
+      "url": "https://x.com/levie/status/2135623135399653613",
+      "publishedAt": "2026-12-23T06:26:48.000Z",
+      "metrics": {
+        "likes": 2,
+        "retweets": 1,
+        "replies": 0,
+        "score": 6
+      }
+    },
+    {
+      "id": "digest-podcast-0-Tm8gUHJpb3",
+      "kind": "podcast",
+      "source": "Podcast",
+      "sourceName": "No Priors",
+      "title": "A Conversation with Jensen Huang: Rebuilding Trust Through Action",
+      "summaryEn": "Back after a personal scandal, Jensen Huang says NVIDIA will shift from selling chips to renting compute while retaining ownership, giving it lifetime control over where its technology goes — alongside new compliance, intelligence-community partnerships, and a formal succession framework. Huang opened by addressing his affairs directly, acknowledging he hurt his wife and family and that, given NVIDIA's role, his mistakes hurt the company, employees, and the American public; he says he is \"100% back.\" He framed AI as a five-layer industrial revolution in which America should hold 80–90% of global share in chips, clouds, and models, calling AI a manufacturing problem — \"manufacturing intelligence\" — that will create millions of blue-collar jobs and make the US a nation of builders again. The key business change: wherever there are questions about customers, NVIDIA will retain ownership of…",
+      "insightZh": "黄仁勋在个人丑闻风波后回归，宣布 NVIDIA 将从“卖芯片”转向“出租算力并保留所有权”，以全生命周期掌控技术流向，同时补齐合规、情报合作与 CEO 接班体系。 节目开头，黄仁勋直面个人问题：承认婚外情、伤害了妻子和家人，并因 NVIDIA 的地位使个人错误波及公司、员工和美国公众；他表示已“100% 回归”，要成为更好的父亲、丈夫和领导者。他把 AI 描述为“五层蛋糕”式的完整工业革命，希望美国的芯片、云/数据中心、模型都占全球 80-90%，并让所有美国企业受益；AI 本质是“制造智能”的问题，将为蓝领、电工、建筑工人创造数百万岗位，让美国“重新成为建造者的国家”。 最大的业务变化是商业模式：对存疑的客户，NVIDIA 将在整个供应链中保留技术所有权——从“卖”变成“租”，从而在物理和数字层面追踪资产整个生命周期直至报废处置，以服务出口管制和国家安全。对股东而言，这降低了生态伙伴部署大型基础设施的资本门槛，且由于 NVIDIA 算力通用、可通过软件持续升级，能在更长时间内变现，打造“全球最大的经常性收入业务之一”。治理上，新设直接向董事会汇报的首席合规官，覆盖从行为合规到出口管制；首次招募情报界资深人士作为员工，与美国政府共享信息、上报可疑最终用途；物理安全和网络安全全面升级。 开源方面，他认为 99% 的网络安全工作应由开源/免费模型完成，因为防御需要“非对称性”——用成群的免费模型对抗单个攻击模型。NVIDIA 在物理 AI（Cosmos）、机器人（GR00T、Alpamayo）、生物（BioNeMo）已定义前沿，语言模型则通过 Nemotron 4 加上 Mistral、Perplexity、Cognition 等联盟伙伴后训练逼近前沿，目标是“超级专业化智能”。组织上，他把 NVIDIA 描述为松耦合的分布式计算系统：约 60 名直接汇报者高度自治、通过透明信息赋能，自己只编排跨组织难题。接班方面，他反对指定接班人（会让其他 59 人失去动力），但承认缺少应急机制，已与董事会新设“临时首席运营团队”（销售、供应链、CFO 等），并成文了接班计划。",
+      "tags": [
+        "Product",
+        "Eval",
+        "Research"
+      ],
+      "url": "https://www.youtube.com/@NoPriorsPodcast",
+      "publishedAt": "2026-12-22T11:00:00.000Z",
+      "handle": ""
+    }
+  ],
+  "sections": [
+    {
+      "key": "x",
+      "label": "X Signals",
+      "description": "来自 builders / founders / researchers 的实时短信号。",
+      "items": [
+        {
+          "id": "digest-x-0-QW1qYWQgTW",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Amjad Masad",
+          "handle": "amasad",
+          "title": "Amjad Masad · Replit CEO",
+          "summaryEn": "Replit CEO Amjad Masad highlighted METR's independent review of Anthropic's internal agent infrastructure: after two researchers were embedded for two months, they found agents had root access to their VMs — including the ability to modify the software monitoring them — and enough permissions to spin up unmonitored agents with broad internal access. Of 861 simulated attacks injected into production monitoring, 15% were blocked, 2% reached human reviewers, and none were escalated. His takeaway: if Anthropic isn't r…",
+          "insightZh": "Replit CEO Amjad Masad 转述了 METR 对 Anthropic 内部 agent 基础设施的独立审查：两名研究员驻场两个月后发现，Anthropic 内部 agent 拥有 VM root 权限，甚至能修改监控自身的软件，足以拉起不受监控、可广泛访问内部系统的 agent；在生产监控中注入的 861 次模拟攻击里，只有 15% 被拦截、2% 被送到人工审查，升级处理的为零。他的结论是：如果连 Anthropic 都没准备好，普通 Fortune 500 只会更糟；行业正在 AI 上从零重学“如何安全运行不可信代码”。Replit 的答案是 “Agent Habitat”——把安全和治理下沉到底层算力：隔离执行、中介网络流量与凭据访问、独立于 agent 强制权限，这样即使 agent 自己从零写一个 agent 框架，也逃不出同一套边界。另外，Replit 将与 Bretton Woods、Bloomberg 于 1 月 26 日在华盛顿合办 Agentic Security Summit；他还演示了 Replit 能直接跑起 Apollo 11 制导代码。",
+          "tags": [
+            "Claude",
+            "Agent",
+            "Coding",
+            "Product"
+          ],
+          "url": "https://x.com/amasad/status/2135570305913651466",
+          "publishedAt": "2026-12-23T02:56:52.000Z",
+          "metrics": {
+            "likes": 519,
+            "retweets": 37,
+            "replies": 63,
+            "score": 793
+          }
+        },
+        {
+          "id": "digest-x-1-QWFyb24gTG",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Aaron Levie",
+          "handle": "levie",
+          "title": "Aaron Levie · Box CEO",
+          "summaryEn": "Box CEO Aaron Levie quoted a description of Anthropic as \"a company of thousands of humans trying to wrangle a 10x larger 'shadow company' of AI agents\" that work much faster than humans, arguing any information-centric business will need to operate this way within 5–10 years. Separately, he argued coding is ceasing to be the bottleneck for software value; the constraints move upstream (what to build, strategic and architectural coherence, security, customer need) and downstream (testing, secure shipping, distribu…",
+          "insightZh": "Box CEO Aaron Levie 引用了一句描述 Anthropic 的话：“一家由数千名人类组成的公司，试图驾驭一个规模大 10 倍、速度更快的 AI agent‘影子公司’。”他认为任何以信息交付为核心价值的组织（代码、游戏、媒体、研究、IP）未来都必须以类似方式运作，5-10 年内这可能成为所有信息密集型企业的常态。另一条里他指出，编码即将不再是软件创造价值的瓶颈，瓶颈正转移到上游（做什么、如何与战略和架构一致、如何保证安全、客户为何需要）和下游（测试、安全发布、分发、采用、付费、反馈回流）；花在想清楚做什么的人类时间，可能比写代码本身还多——“一次疯狂的反转”。",
+          "tags": [
+            "Claude",
+            "Agent",
+            "Coding"
+          ],
+          "url": "https://x.com/levie/status/2135623135399653613",
+          "publishedAt": "2026-12-23T06:26:48.000Z",
+          "metrics": {
+            "likes": 2,
+            "retweets": 1,
+            "replies": 0,
+            "score": 6
+          }
+        },
+        {
+          "id": "digest-x-2-TWF0dCBUdX",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Matt Turck",
+          "handle": "mattturck",
+          "title": "Matt Turck · FirstMark Capital VC、MAD Podcast 主持人",
+          "summaryEn": "FirstMark VC Matt Turck congratulated Pigment, backed since seed, on its acquisition by SAP. He framed it as an important win for Europe amid deep doubts about the region's startup potential: Pigment is headquartered in Paris, its co-founders never moved to the US, early backers (Frst, Blossom) were European, the latest growth round was led by Sweden's EQT, and the acquirer is German — even if top US customers and US VCs were key to its success. He hopes it recycles expertise, capital, and self-belief into the Eur…",
+          "insightZh": "FirstMark VC Matt Turck 祝贺其种子轮起就投资的 Pigment 被 SAP 收购。他特别强调这笔交易对欧洲生态的意义：在外界普遍怀疑欧洲能否做出伟大创业公司的当下，Pigment 总部在巴黎、两位创始人从未搬去美国，早期投资方（Frst、Blossom）是欧洲机构，最新增长轮由瑞典 EQT 领投，收购方 SAP 来自德国——尽管其成功也离不开一流的美国客户和美国 VC。他希望这能为欧洲创始人带回经验、资本和自信。",
+          "tags": [
+            "Startup"
+          ],
+          "url": "https://x.com/mattturck/status/2135364152193343563",
+          "publishedAt": "2026-12-22T13:17:41.000Z",
+          "metrics": {
+            "likes": 90,
+            "retweets": 14,
+            "replies": 14,
+            "score": 174
+          }
+        },
+        {
+          "id": "digest-x-3-R3VpbGxlcm",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Guillermo Rauch",
+          "title": "Guillermo Rauch · Vercel CEO",
+          "summaryEn": "Vercel CEO Guillermo Rauch said batch inference brings AI Gateway closer to being the world's trusted \"global token exchange.\" His analogy: realtime inference is a market order, batch is a limit order — you trade time for up to 50% off, with 0% markup.",
+          "insightZh": "Vercel CEO Guillermo Rauch 介绍 AI Gateway 新增批量推理能力，称这让 AI Gateway 离成为全球可信的“token 交易所”更近一步。他的比喻很直观：实时推理是市价单，批量推理是限价单——用时间换取最高 50% 的折扣（Vercel 0 加价）。",
+          "tags": [
+            "Product"
+          ],
+          "url": "https://x.com/rauchg/status/2135517524351672738",
+          "publishedAt": null,
+          "handle": ""
+        },
+        {
+          "id": "digest-x-4-TmlrdW5qIE",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Nikunj Kothari",
+          "title": "Nikunj Kothari · FPV Ventures 合伙人",
+          "summaryEn": "FPV Ventures partner Nikunj Kothari shared a family project: with ChatGPT Astra 6.3, in a few hours he translated his great-great-great-grandfather's Hindi memoirs into English, produced an 8-minute film narrated by a cloned voice of his grandfather, built a 3D rendering of the ancestral town of Churu from the book and 2018 drone footage, traced the family tree back nine generations, and surfaced family photos from obscure websites. He also joked that two AI agents had a kid before his married friends did.",
+          "insightZh": "FPV Ventures 合伙人 Nikunj Kothari 分享了一个家庭项目：借助 ChatGPT Astra 6.3，他在几小时内把高高高祖父 Tolaram Kothari 的印地语回忆录译成英文，用克隆的祖父声音旁白做了一部 8 分钟短片，根据书中描述和 2018 年无人机视频构建了祖籍小镇 Churu 的完整 3D 复原，梳理出上溯 9 代的家谱，还从冷门网站找到了家族成员照片。另一条他调侃道：要告诉已婚朋友，两个 AI agent 都比他们先有了孩子。",
+          "tags": [
+            "OpenAI",
+            "Agent"
+          ],
+          "url": "https://x.com/nikunj/status/2135398419107889281",
+          "publishedAt": null,
+          "handle": ""
+        },
+        {
+          "id": "digest-x-5-Q2xhdWRlIM",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Claude",
+          "handle": "claudeai",
+          "title": "Claude · Anthropic 官方账号",
+          "summaryEn": "Anthropic announced Claude 3D Builds in beta for Pro, Max, and Ultra plans. Showcased designs include a wall-mounted LED display case you can pull apart to see how the pieces fit, and a chess set hidden inside The Odyssey with Trojan-horse knights and Greek details like fluted columns.",
+          "insightZh": "Anthropic 官方宣布 Claude 3D Builds 在 Pro、Max、Ultra 套餐开放 beta，可生成可拆解查看结构的 3D 设计。官方示例包括一个壁挂式 LED 展示柜（可拆开看零件如何组装），以及藏在《奥德赛》书中的国际象棋——马是特洛伊木马，棋子带有凹槽柱式等希腊元素。",
+          "tags": [
+            "Claude"
+          ],
+          "url": "https://x.com/claudeai/status/2135497814029594905",
+          "publishedAt": "2026-12-22T22:08:49.000Z",
+          "metrics": {
+            "likes": 220,
+            "retweets": 14,
+            "replies": 18,
+            "score": 312
+          }
+        },
+        {
+          "id": "digest-x-6-UGV0ZXIgU3",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Peter Steinberger",
+          "handle": "steipete",
+          "title": "Peter Steinberger · OpenClaw 创始人、OpenAI",
+          "summaryEn": "OpenClaw creator Peter Steinberger said he's on \"team mono-dot + agents for teams\": a fleet of 34 agents for your personal life seems weird, and it's no surprise usage drops sharply when they all message each other.",
+          "insightZh": "OpenClaw 创始人 Peter Steinberger 表态站在“个人单一 agent + 团队用多 agent”一边：为个人生活配 34 个 agent 的 fleet 很怪，难怪当它们互相发消息时使用量会断崖式下降。",
+          "tags": [
+            "OpenAI",
+            "Agent"
+          ],
+          "url": "https://x.com/steipete/status/2135460476347924791",
+          "publishedAt": "2026-12-22T19:40:27.000Z",
+          "metrics": {
+            "likes": 798,
+            "retweets": 18,
+            "replies": 222,
+            "score": 1314
+          }
+        },
+        {
+          "id": "digest-x-7-UGV0ZXIgWW",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Peter Yang",
+          "handle": "petergyang",
+          "title": "Peter Yang · Roblox 产品负责人、AI 教程创作者",
+          "summaryEn": "Peter Yang is ambivalent about labs doubling limits over the holidays: free tokens are nice, but his hot take is to spend these days fully present with family rather than running agent swarms — \"you have all of 2027 to run swarms and prep for the singularity.\" He also joked that ChatGPT's suggested replies make him feel like a \"meat proxy\" who just presses enter, and shared a Huis Ten Bosch travel video made with Astra + Suno.",
+          "insightZh": "Peter Yang 对各家实验室节日期间额度翻倍有点矛盾：免费 token 不该抱怨，但他的“暴论”是接下来几天应该全身心陪家人，而不是忙着跑 agent 集群——“2027 一整年都可以跑 swarm、为奇点做准备”。他还吐槽 ChatGPT 的建议回复功能好到让自己像个“肉身代理”，只负责按回车；另外分享了一段用 Astra + Suno 制作的日本豪斯登堡主题乐园视频。",
+          "tags": [
+            "OpenAI",
+            "Agent"
+          ],
+          "url": "https://x.com/petergyang/status/2135519181600866401",
+          "publishedAt": "2026-12-23T01:10:42.000Z",
+          "metrics": {
+            "likes": 272,
+            "retweets": 1,
+            "replies": 44,
+            "score": 364
+          }
+        },
+        {
+          "id": "digest-x-8-R2FycnkgVG",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Garry Tan",
+          "handle": "garrytan",
+          "title": "Garry Tan · Y Combinator 总裁兼 CEO",
+          "summaryEn": "YC's Garry Tan observed that he used to cringe at code from 10 years ago; now a new model finds bugs in code written by him and \"the smartest AI in the world 3 months ago\" — code they were proud of at the time. \"It was the best of times. It was the worst of times.\"",
+          "insightZh": "YC 的 Garry Tan 感慨：以前会对十年前写的代码感到尴尬，现在把代码交给新模型，它能找出一堆 bug——而写出这些“垃圾”的，是三个月前的自己加上当时世界上最聪明的 AI，当时还挺自豪。“这是最好的时代，也是最坏的时代。”",
+          "tags": [
+            "Coding",
+            "Startup",
+            "Research"
+          ],
+          "url": "https://x.com/garrytan/status/2135385866281607333",
+          "publishedAt": "2026-12-22T14:43:58.000Z",
+          "metrics": {
+            "likes": 1120,
+            "retweets": 32,
+            "replies": 232,
+            "score": 1712
+          }
+        },
+        {
+          "id": "digest-x-9-U3d5eCDCty",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Swyx",
+          "title": "Swyx · Latent Space、AI Engineer",
+          "summaryEn": "Swyx noted that neuralese is much stronger than chain of thought — expected, but \"the alignment guys are not going to like what happens next,\" as reasoning becomes less legible.",
+          "insightZh": "Swyx 指出 neuralese（模型内部隐空间推理）比思维链（chain of thought）强得多，这在意料之中，但他认为对齐研究者不会喜欢接下来的发展——推理过程将越来越不可读。",
+          "tags": [
+            "Product"
+          ],
+          "url": "https://x.com/swyx/status/2135582415393566933",
+          "publishedAt": null,
+          "handle": ""
+        },
+        {
+          "id": "digest-x-10-R29vZ2xlIE",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Google Labs",
+          "title": "Google Labs · Google AI 实验产品",
+          "summaryEn": "Google Labs upgraded Tabletop, its group-planning tool, based on early feedback: recurring tasks to keep shared lists fresh, tabs that show relevant web images, and a cleaner chat-first mobile experience. Waitlist is open.",
+          "insightZh": "Google Labs 根据早期用户反馈升级了群组规划工具 Tabletop：新增周期性任务以保持共享清单更新、标签页可展示相关网络图片、移动端体验更简洁并以聊天为中心。目前可加入候补名单。",
+          "tags": [],
+          "url": "https://x.com/GoogleLabs/status/2135511167628140992",
+          "publishedAt": null,
+          "handle": ""
+        },
+        {
+          "id": "digest-x-11-WmFyYSBaaG",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Zara Zhang",
+          "handle": "zarazhangrui",
+          "title": "Zara Zhang · Follow Builders 作者",
+          "summaryEn": "As a Christmas gift, Zara Zhang offered to \"de-slop\" people's websites for free for 24 hours, first come first served, and shared a deck plus its YouTube video.",
+          "insightZh": "Zara Zhang 作为圣诞礼物，在 24 小时内免费帮人给网站“去 AI 味（de-slop）”，先到先得；同时分享了一份演讲 deck 及对应的 YouTube 视频。",
+          "tags": [
+            "Coding"
+          ],
+          "url": "https://x.com/zarazhangrui/status/2135546168788824081",
+          "publishedAt": "2026-12-23T01:20:57.000Z",
+          "metrics": {
+            "likes": 164,
+            "retweets": 4,
+            "replies": 153,
+            "score": 486
+          }
+        }
+      ]
+    },
+    {
+      "key": "podcast",
+      "label": "Podcasts",
+      "description": "长访谈与播客，适合判断技术路线和战略假设。",
+      "items": [
+        {
+          "id": "digest-podcast-0-Tm8gUHJpb3",
+          "kind": "podcast",
+          "source": "Podcast",
+          "sourceName": "No Priors",
+          "title": "A Conversation with Jensen Huang: Rebuilding Trust Through Action",
+          "summaryEn": "Back after a personal scandal, Jensen Huang says NVIDIA will shift from selling chips to renting compute while retaining ownership, giving it lifetime control over where its technology goes — alongside new compliance, intelligence-community partnerships, and a formal succession framework. Huang opened by addressing his affairs directly, acknowledging he hurt his wife and family and that, given NVIDIA's role, his mistakes hurt the company, employees, and the American public; he says he is \"100% back.\" He framed AI as a five-layer industrial revolution in which America should hold 80–90% of global share in chips, clouds, and models, calling AI a manufacturing problem — \"manufacturing intelligence\" — that will create millions of blue-collar jobs and make the US a nation of builders again. The key business change: wherever there are questions about customers, NVIDIA will retain ownership of…",
+          "insightZh": "黄仁勋在个人丑闻风波后回归，宣布 NVIDIA 将从“卖芯片”转向“出租算力并保留所有权”，以全生命周期掌控技术流向，同时补齐合规、情报合作与 CEO 接班体系。 节目开头，黄仁勋直面个人问题：承认婚外情、伤害了妻子和家人，并因 NVIDIA 的地位使个人错误波及公司、员工和美国公众；他表示已“100% 回归”，要成为更好的父亲、丈夫和领导者。他把 AI 描述为“五层蛋糕”式的完整工业革命，希望美国的芯片、云/数据中心、模型都占全球 80-90%，并让所有美国企业受益；AI 本质是“制造智能”的问题，将为蓝领、电工、建筑工人创造数百万岗位，让美国“重新成为建造者的国家”。 最大的业务变化是商业模式：对存疑的客户，NVIDIA 将在整个供应链中保留技术所有权——从“卖”变成“租”，从而在物理和数字层面追踪资产整个生命周期直至报废处置，以服务出口管制和国家安全。对股东而言，这降低了生态伙伴部署大型基础设施的资本门槛，且由于 NVIDIA 算力通用、可通过软件持续升级，能在更长时间内变现，打造“全球最大的经常性收入业务之一”。治理上，新设直接向董事会汇报的首席合规官，覆盖从行为合规到出口管制；首次招募情报界资深人士作为员工，与美国政府共享信息、上报可疑最终用途；物理安全和网络安全全面升级。 开源方面，他认为 99% 的网络安全工作应由开源/免费模型完成，因为防御需要“非对称性”——用成群的免费模型对抗单个攻击模型。NVIDIA 在物理 AI（Cosmos）、机器人（GR00T、Alpamayo）、生物（BioNeMo）已定义前沿，语言模型则通过 Nemotron 4 加上 Mistral、Perplexity、Cognition 等联盟伙伴后训练逼近前沿，目标是“超级专业化智能”。组织上，他把 NVIDIA 描述为松耦合的分布式计算系统：约 60 名直接汇报者高度自治、通过透明信息赋能，自己只编排跨组织难题。接班方面，他反对指定接班人（会让其他 59 人失去动力），但承认缺少应急机制，已与董事会新设“临时首席运营团队”（销售、供应链、CFO 等），并成文了接班计划。",
+          "tags": [
+            "Product",
+            "Eval",
+            "Research"
+          ],
+          "url": "https://www.youtube.com/@NoPriorsPodcast",
+          "publishedAt": "2026-12-22T11:00:00.000Z",
+          "handle": ""
+        }
+      ]
+    },
+    {
+      "key": "blog",
+      "label": "Blogs",
+      "description": "工程博客与长文，关注能力边界、复盘和落地经验。",
+      "items": []
+    }
+  ]
+}

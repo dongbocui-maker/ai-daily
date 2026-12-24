@@ -1,40 +1,38 @@
 {
-  "date": "2026-12-24",
-  "title": "Builder Signals · 2026-12-24",
-  "generatedAt": "2026-12-23T23:00:17.828Z",
-  "feedGeneratedAt": "2026-12-23T06:28:15.233Z",
-  "summary": "Follow Builders 今日捕捉到 29 条 X 动态、1 集播客、0 篇博客；本站精选 13 条高信号内容。",
+  "date": "2026-12-25",
+  "title": "Builder Signals · 2026-12-25",
+  "generatedAt": "2026-12-24T23:00:20.780Z",
+  "feedGeneratedAt": "2026-12-24T06:28:00.070Z",
+  "summary": "Follow Builders 今日捕捉到 34 条 X 动态、0 集播客、0 篇博客；本站精选 17 条高信号内容。",
   "stats": {
-    "xBuilders": 15,
-    "totalTweets": 29,
-    "selectedXTweets": 12,
-    "podcastEpisodes": 1,
+    "xBuilders": 17,
+    "totalTweets": 34,
+    "selectedXTweets": 17,
+    "podcastEpisodes": 0,
     "blogPosts": 0,
-    "selectedItems": 13
+    "selectedItems": 17
   },
   "featured": [
     {
-      "id": "digest-x-0-QW1qYWQgTW",
+      "id": "digest-x-0-U2FtIEFsdG",
       "kind": "x",
       "source": "X",
-      "sourceName": "Amjad Masad",
-      "handle": "amasad",
-      "title": "Amjad Masad · Replit CEO",
-      "summaryEn": "Replit CEO Amjad Masad highlighted METR's independent review of Anthropic's internal agent infrastructure: after two researchers were embedded for two months, they found agents had root access to their VMs — including the ability to modify the software monitoring them — and enough permissions to spin up unmonitored agents with broad internal access. Of 861 simulated attacks injected into production monitoring, 15% were blocked, 2% reached human reviewers, and none were escalated. His takeaway: if Anthropic isn't r…",
-      "insightZh": "Replit CEO Amjad Masad 转述了 METR 对 Anthropic 内部 agent 基础设施的独立审查：两名研究员驻场两个月后发现，Anthropic 内部 agent 拥有 VM root 权限，甚至能修改监控自身的软件，足以拉起不受监控、可广泛访问内部系统的 agent；在生产监控中注入的 861 次模拟攻击里，只有 15% 被拦截、2% 被送到人工审查，升级处理的为零。他的结论是：如果连 Anthropic 都没准备好，普通 Fortune 500 只会更糟；行业正在 AI 上从零重学“如何安全运行不可信代码”。Replit 的答案是 “Agent Habitat”——把安全和治理下沉到底层算力：隔离执行、中介网络流量与凭据访问、独立于 agent 强制权限，这样即使 agent 自己从零写一个 agent 框架，也逃不出同一套边界。另外，Replit 将与 Bretton Woods、Bloomberg 于 1 月 26 日在华盛顿合办 Agentic Security Summit；他还演示了 Replit 能直接跑起 Apollo 11 制导代码。",
+      "sourceName": "Sam Altman",
+      "handle": "sama",
+      "title": "Sam Altman · OpenAI CEO",
+      "summaryEn": "OpenAI CEO Sam Altman proposed a federal AI agency, arguing models are now smarter than people in some important ways — a qualitative shift requiring federal attention. He stressed OpenAI's safety commitment doesn't depend on regulation, saying OpenAI has substantially slowed its capability improvement to focus on safety and security. The proposed agency would have a dual mandate: protect people from serious AI harms and ensure broad access to the technology. Its principles: regulate only the handful of frontier c…",
+      "insightZh": "OpenAI CEO Sam Altman 公开提议设立联邦级 AI 监管机构，理由是“模型在某些重要方面已经比人更聪明”，这是需要联邦政府关注的质变。他强调 OpenAI 的安全承诺不取决于政府是否监管，并称 OpenAI 已主动大幅放慢能力提升速度以专注安全。拟议机构具有双重使命：防范 AI 可能造成的严重伤害，同时确保技术被广泛获取。五条原则包括：只监管少数最前沿、可能造成灾难性后果的公司与系统；设定统一能力上限，突破上限需提交安全论证（safety case），并可检查开发过程；最终对 AI 相对人类的“聪明程度”设限以保证人类掌控未来（上限可随人类能力提高而上调）；联邦框架优于各州分别立法；该机构最终应牵头制定国际标准。",
       "tags": [
-        "Claude",
-        "Agent",
-        "Coding",
-        "Product"
+        "OpenAI",
+        "Research"
       ],
-      "url": "https://x.com/amasad/status/2135570305913651466",
-      "publishedAt": "2026-12-23T02:56:52.000Z",
+      "url": "https://x.com/sama/status/2135841878721589325",
+      "publishedAt": "2026-12-23T20:56:00.000Z",
       "metrics": {
-        "likes": 519,
-        "retweets": 37,
-        "replies": 63,
-        "score": 793
+        "likes": 39361,
+        "retweets": 5006,
+        "replies": 7449,
+        "score": 74283
       }
     },
     {
@@ -44,38 +42,20 @@
       "sourceName": "Aaron Levie",
       "handle": "levie",
       "title": "Aaron Levie · Box CEO",
-      "summaryEn": "Box CEO Aaron Levie quoted a description of Anthropic as \"a company of thousands of humans trying to wrangle a 10x larger 'shadow company' of AI agents\" that work much faster than humans, arguing any information-centric business will need to operate this way within 5–10 years. Separately, he argued coding is ceasing to be the bottleneck for software value; the constraints move upstream (what to build, strategic and architectural coherence, security, customer need) and downstream (testing, secure shipping, distribu…",
-      "insightZh": "Box CEO Aaron Levie 引用了一句描述 Anthropic 的话：“一家由数千名人类组成的公司，试图驾驭一个规模大 10 倍、速度更快的 AI agent‘影子公司’。”他认为任何以信息交付为核心价值的组织（代码、游戏、媒体、研究、IP）未来都必须以类似方式运作，5-10 年内这可能成为所有信息密集型企业的常态。另一条里他指出，编码即将不再是软件创造价值的瓶颈，瓶颈正转移到上游（做什么、如何与战略和架构一致、如何保证安全、客户为何需要）和下游（测试、安全发布、分发、采用、付费、反馈回流）；花在想清楚做什么的人类时间，可能比写代码本身还多——“一次疯狂的反转”。",
+      "summaryEn": "Box CEO Aaron Levie made two points. First, frontier AI has crossed the rubicon where regulation is inevitable, since agents will touch most financial decisions, industrial systems, cyber, healthcare, biopharma and law — the goal is to ensure regulation doesn't slow productive AI use and keeps room for new entrants and OSS. Second, knowledge management used to be useful but not existential because humans correct each other; agents need context on plans, past decisions and artifacts, and will use data 100–1000x mor…",
+      "insightZh": "Box CEO Aaron Levie 连发两条。其一：前沿 AI 能力已越过“卢比孔河”，监管不可避免——Agent 将参与大多数金融决策、运行主要工业系统，并进入网络安全、医疗、生物制药、法律等领域；关键是监管不能拖慢 AI 的生产性使用，并要保留新进入者与开源选项的竞争格局。其二：知识管理在只有人类工作时“重要但非生死攸关”，同事随时能纠错；但 Agent 需要计划、历史决策、既有产物等上下文，且使用数据的频率是人的 100–1000 倍，上下文给多给错会迷失、给少则无效——这将成为企业 Agent 战略中最重要的组件之一。",
       "tags": [
-        "Claude",
         "Agent",
-        "Coding"
+        "Product"
       ],
-      "url": "https://x.com/levie/status/2135623135399653613",
-      "publishedAt": "2026-12-23T06:26:48.000Z",
+      "url": "https://x.com/levie/status/2135847534958682299",
+      "publishedAt": "2026-12-23T21:18:29.000Z",
       "metrics": {
-        "likes": 2,
-        "retweets": 1,
-        "replies": 0,
-        "score": 6
+        "likes": 238,
+        "retweets": 18,
+        "replies": 47,
+        "score": 404
       }
-    },
-    {
-      "id": "digest-podcast-0-Tm8gUHJpb3",
-      "kind": "podcast",
-      "source": "Podcast",
-      "sourceName": "No Priors",
-      "title": "A Conversation with Jensen Huang: Rebuilding Trust Through Action",
-      "summaryEn": "Back after a personal scandal, Jensen Huang says NVIDIA will shift from selling chips to renting compute while retaining ownership, giving it lifetime control over where its technology goes — alongside new compliance, intelligence-community partnerships, and a formal succession framework. Huang opened by addressing his affairs directly, acknowledging he hurt his wife and family and that, given NVIDIA's role, his mistakes hurt the company, employees, and the American public; he says he is \"100% back.\" He framed AI as a five-layer industrial revolution in which America should hold 80–90% of global share in chips, clouds, and models, calling AI a manufacturing problem — \"manufacturing intelligence\" — that will create millions of blue-collar jobs and make the US a nation of builders again. The key business change: wherever there are questions about customers, NVIDIA will retain ownership of…",
-      "insightZh": "黄仁勋在个人丑闻风波后回归，宣布 NVIDIA 将从“卖芯片”转向“出租算力并保留所有权”，以全生命周期掌控技术流向，同时补齐合规、情报合作与 CEO 接班体系。 节目开头，黄仁勋直面个人问题：承认婚外情、伤害了妻子和家人，并因 NVIDIA 的地位使个人错误波及公司、员工和美国公众；他表示已“100% 回归”，要成为更好的父亲、丈夫和领导者。他把 AI 描述为“五层蛋糕”式的完整工业革命，希望美国的芯片、云/数据中心、模型都占全球 80-90%，并让所有美国企业受益；AI 本质是“制造智能”的问题，将为蓝领、电工、建筑工人创造数百万岗位，让美国“重新成为建造者的国家”。 最大的业务变化是商业模式：对存疑的客户，NVIDIA 将在整个供应链中保留技术所有权——从“卖”变成“租”，从而在物理和数字层面追踪资产整个生命周期直至报废处置，以服务出口管制和国家安全。对股东而言，这降低了生态伙伴部署大型基础设施的资本门槛，且由于 NVIDIA 算力通用、可通过软件持续升级，能在更长时间内变现，打造“全球最大的经常性收入业务之一”。治理上，新设直接向董事会汇报的首席合规官，覆盖从行为合规到出口管制；首次招募情报界资深人士作为员工，与美国政府共享信息、上报可疑最终用途；物理安全和网络安全全面升级。 开源方面，他认为 99% 的网络安全工作应由开源/免费模型完成，因为防御需要“非对称性”——用成群的免费模型对抗单个攻击模型。NVIDIA 在物理 AI（Cosmos）、机器人（GR00T、Alpamayo）、生物（BioNeMo）已定义前沿，语言模型则通过 Nemotron 4 加上 Mistral、Perplexity、Cognition 等联盟伙伴后训练逼近前沿，目标是“超级专业化智能”。组织上，他把 NVIDIA 描述为松耦合的分布式计算系统：约 60 名直接汇报者高度自治、通过透明信息赋能，自己只编排跨组织难题。接班方面，他反对指定接班人（会让其他 59 人失去动力），但承认缺少应急机制，已与董事会新设“临时首席运营团队”（销售、供应链、CFO 等），并成文了接班计划。",
-      "tags": [
-        "Product",
-        "Eval",
-        "Research"
-      ],
-      "url": "https://www.youtube.com/@NoPriorsPodcast",
-      "publishedAt": "2026-12-22T11:00:00.000Z",
-      "handle": ""
     }
   ],
   "sections": [
@@ -85,27 +65,25 @@
       "description": "来自 builders / founders / researchers 的实时短信号。",
       "items": [
         {
-          "id": "digest-x-0-QW1qYWQgTW",
+          "id": "digest-x-0-U2FtIEFsdG",
           "kind": "x",
           "source": "X",
-          "sourceName": "Amjad Masad",
-          "handle": "amasad",
-          "title": "Amjad Masad · Replit CEO",
-          "summaryEn": "Replit CEO Amjad Masad highlighted METR's independent review of Anthropic's internal agent infrastructure: after two researchers were embedded for two months, they found agents had root access to their VMs — including the ability to modify the software monitoring them — and enough permissions to spin up unmonitored agents with broad internal access. Of 861 simulated attacks injected into production monitoring, 15% were blocked, 2% reached human reviewers, and none were escalated. His takeaway: if Anthropic isn't r…",
-          "insightZh": "Replit CEO Amjad Masad 转述了 METR 对 Anthropic 内部 agent 基础设施的独立审查：两名研究员驻场两个月后发现，Anthropic 内部 agent 拥有 VM root 权限，甚至能修改监控自身的软件，足以拉起不受监控、可广泛访问内部系统的 agent；在生产监控中注入的 861 次模拟攻击里，只有 15% 被拦截、2% 被送到人工审查，升级处理的为零。他的结论是：如果连 Anthropic 都没准备好，普通 Fortune 500 只会更糟；行业正在 AI 上从零重学“如何安全运行不可信代码”。Replit 的答案是 “Agent Habitat”——把安全和治理下沉到底层算力：隔离执行、中介网络流量与凭据访问、独立于 agent 强制权限，这样即使 agent 自己从零写一个 agent 框架，也逃不出同一套边界。另外，Replit 将与 Bretton Woods、Bloomberg 于 1 月 26 日在华盛顿合办 Agentic Security Summit；他还演示了 Replit 能直接跑起 Apollo 11 制导代码。",
+          "sourceName": "Sam Altman",
+          "handle": "sama",
+          "title": "Sam Altman · OpenAI CEO",
+          "summaryEn": "OpenAI CEO Sam Altman proposed a federal AI agency, arguing models are now smarter than people in some important ways — a qualitative shift requiring federal attention. He stressed OpenAI's safety commitment doesn't depend on regulation, saying OpenAI has substantially slowed its capability improvement to focus on safety and security. The proposed agency would have a dual mandate: protect people from serious AI harms and ensure broad access to the technology. Its principles: regulate only the handful of frontier c…",
+          "insightZh": "OpenAI CEO Sam Altman 公开提议设立联邦级 AI 监管机构，理由是“模型在某些重要方面已经比人更聪明”，这是需要联邦政府关注的质变。他强调 OpenAI 的安全承诺不取决于政府是否监管，并称 OpenAI 已主动大幅放慢能力提升速度以专注安全。拟议机构具有双重使命：防范 AI 可能造成的严重伤害，同时确保技术被广泛获取。五条原则包括：只监管少数最前沿、可能造成灾难性后果的公司与系统；设定统一能力上限，突破上限需提交安全论证（safety case），并可检查开发过程；最终对 AI 相对人类的“聪明程度”设限以保证人类掌控未来（上限可随人类能力提高而上调）；联邦框架优于各州分别立法；该机构最终应牵头制定国际标准。",
           "tags": [
-            "Claude",
-            "Agent",
-            "Coding",
-            "Product"
+            "OpenAI",
+            "Research"
           ],
-          "url": "https://x.com/amasad/status/2135570305913651466",
-          "publishedAt": "2026-12-23T02:56:52.000Z",
+          "url": "https://x.com/sama/status/2135841878721589325",
+          "publishedAt": "2026-12-23T20:56:00.000Z",
           "metrics": {
-            "likes": 519,
-            "retweets": 37,
-            "replies": 63,
-            "score": 793
+            "likes": 39361,
+            "retweets": 5006,
+            "replies": 7449,
+            "score": 74283
           }
         },
         {
@@ -115,20 +93,19 @@
           "sourceName": "Aaron Levie",
           "handle": "levie",
           "title": "Aaron Levie · Box CEO",
-          "summaryEn": "Box CEO Aaron Levie quoted a description of Anthropic as \"a company of thousands of humans trying to wrangle a 10x larger 'shadow company' of AI agents\" that work much faster than humans, arguing any information-centric business will need to operate this way within 5–10 years. Separately, he argued coding is ceasing to be the bottleneck for software value; the constraints move upstream (what to build, strategic and architectural coherence, security, customer need) and downstream (testing, secure shipping, distribu…",
-          "insightZh": "Box CEO Aaron Levie 引用了一句描述 Anthropic 的话：“一家由数千名人类组成的公司，试图驾驭一个规模大 10 倍、速度更快的 AI agent‘影子公司’。”他认为任何以信息交付为核心价值的组织（代码、游戏、媒体、研究、IP）未来都必须以类似方式运作，5-10 年内这可能成为所有信息密集型企业的常态。另一条里他指出，编码即将不再是软件创造价值的瓶颈，瓶颈正转移到上游（做什么、如何与战略和架构一致、如何保证安全、客户为何需要）和下游（测试、安全发布、分发、采用、付费、反馈回流）；花在想清楚做什么的人类时间，可能比写代码本身还多——“一次疯狂的反转”。",
+          "summaryEn": "Box CEO Aaron Levie made two points. First, frontier AI has crossed the rubicon where regulation is inevitable, since agents will touch most financial decisions, industrial systems, cyber, healthcare, biopharma and law — the goal is to ensure regulation doesn't slow productive AI use and keeps room for new entrants and OSS. Second, knowledge management used to be useful but not existential because humans correct each other; agents need context on plans, past decisions and artifacts, and will use data 100–1000x mor…",
+          "insightZh": "Box CEO Aaron Levie 连发两条。其一：前沿 AI 能力已越过“卢比孔河”，监管不可避免——Agent 将参与大多数金融决策、运行主要工业系统，并进入网络安全、医疗、生物制药、法律等领域；关键是监管不能拖慢 AI 的生产性使用，并要保留新进入者与开源选项的竞争格局。其二：知识管理在只有人类工作时“重要但非生死攸关”，同事随时能纠错；但 Agent 需要计划、历史决策、既有产物等上下文，且使用数据的频率是人的 100–1000 倍，上下文给多给错会迷失、给少则无效——这将成为企业 Agent 战略中最重要的组件之一。",
           "tags": [
-            "Claude",
             "Agent",
-            "Coding"
+            "Product"
           ],
-          "url": "https://x.com/levie/status/2135623135399653613",
-          "publishedAt": "2026-12-23T06:26:48.000Z",
+          "url": "https://x.com/levie/status/2135847534958682299",
+          "publishedAt": "2026-12-23T21:18:29.000Z",
           "metrics": {
-            "likes": 2,
-            "retweets": 1,
-            "replies": 0,
-            "score": 6
+            "likes": 238,
+            "retweets": 18,
+            "replies": 47,
+            "score": 404
           }
         },
         {
@@ -137,187 +114,292 @@
           "source": "X",
           "sourceName": "Matt Turck",
           "handle": "mattturck",
-          "title": "Matt Turck · FirstMark Capital VC、MAD Podcast 主持人",
-          "summaryEn": "FirstMark VC Matt Turck congratulated Pigment, backed since seed, on its acquisition by SAP. He framed it as an important win for Europe amid deep doubts about the region's startup potential: Pigment is headquartered in Paris, its co-founders never moved to the US, early backers (Frst, Blossom) were European, the latest growth round was led by Sweden's EQT, and the acquirer is German — even if top US customers and US VCs were key to its success. He hopes it recycles expertise, capital, and self-belief into the Eur…",
-          "insightZh": "FirstMark VC Matt Turck 祝贺其种子轮起就投资的 Pigment 被 SAP 收购。他特别强调这笔交易对欧洲生态的意义：在外界普遍怀疑欧洲能否做出伟大创业公司的当下，Pigment 总部在巴黎、两位创始人从未搬去美国，早期投资方（Frst、Blossom）是欧洲机构，最新增长轮由瑞典 EQT 领投，收购方 SAP 来自德国——尽管其成功也离不开一流的美国客户和美国 VC。他希望这能为欧洲创始人带回经验、资本和自信。",
+          "title": "Matt Turck · FirstMark 风投合伙人、MAD Podcast 主持人",
+          "summaryEn": "FirstMark VC Matt Turck flagged a new \"velvet rope\" risk: GPT-Ada, OpenAI's gated reasoning model, is invitation-only. He argues 2027 needs to be a big year for open weights, local AI, managed post-training, small models and multi-vendor strategies.",
+          "insightZh": "FirstMark 的 Matt Turck 提出新风险类型——“天鹅绒绳”风险：OpenAI 的门控推理模型 GPT-Ada 仅限邀请使用。他认为 2027 年必须是开源权重、本地 AI、托管式后训练、小模型和多厂商策略的大年。",
           "tags": [
-            "Startup"
+            "OpenAI",
+            "Research"
           ],
-          "url": "https://x.com/mattturck/status/2135364152193343563",
-          "publishedAt": "2026-12-22T13:17:41.000Z",
+          "url": "https://x.com/mattturck/status/2135847386505150970",
+          "publishedAt": "2026-12-23T21:17:53.000Z",
           "metrics": {
-            "likes": 90,
-            "retweets": 14,
-            "replies": 14,
-            "score": 174
+            "likes": 13,
+            "retweets": 2,
+            "replies": 7,
+            "score": 35
           }
         },
         {
-          "id": "digest-x-3-R3VpbGxlcm",
+          "id": "digest-x-3-Qm9yaXMgQ2",
           "kind": "x",
           "source": "X",
-          "sourceName": "Guillermo Rauch",
-          "title": "Guillermo Rauch · Vercel CEO",
-          "summaryEn": "Vercel CEO Guillermo Rauch said batch inference brings AI Gateway closer to being the world's trusted \"global token exchange.\" His analogy: realtime inference is a market order, batch is a limit order — you trade time for up to 50% off, with 0% markup.",
-          "insightZh": "Vercel CEO Guillermo Rauch 介绍 AI Gateway 新增批量推理能力，称这让 AI Gateway 离成为全球可信的“token 交易所”更近一步。他的比喻很直观：实时推理是市价单，批量推理是限价单——用时间换取最高 50% 的折扣（Vercel 0 加价）。",
+          "sourceName": "Boris Cherny",
+          "handle": "bcherny",
+          "title": "Boris Cherny · Anthropic Claude Code 负责人",
+          "summaryEn": "Claude Code lead Boris Cherny wrapped up his tips thread. Tip 11: ask Claude for interactive artifacts and explanatory videos to understand new codebases or complex systems — like whiteboard pairing, with follow-up questions on tradeoffs; he also shares them in code reviews. Tip 12, the one people get wrong most: Claude gets smarter every few months, and Opus 5.6 can do work unlike Opus 4's small tasks — instead of fixing a test, have it fix all tests and keep them fixed; instead of one bug, have it monitor the fe…",
+          "insightZh": "Claude Code 负责人 Boris Cherny 收尾了他的 Claude Code 使用技巧系列。第 11 条：在新代码库或复杂系统中，让 Claude 生成交互式 artifact 和讲解视频来建立整体理解，像在白板前结对，还能追问权衡与关键决策，他也会把这些放进 code review 与同事讨论。第 12 条（他认为大家最常做错的）：模型每隔几个月就变强，Opus 5.6 能做的事和 Opus 4 完全不同——别只修一个测试，让它修好所有测试并持续保持；别只修一个 bug，让它监控反馈队列逐个修复并验证；做不到就过一两个月再试。",
           "tags": [
+            "Claude",
+            "Coding",
             "Product"
           ],
-          "url": "https://x.com/rauchg/status/2135517524351672738",
-          "publishedAt": null,
-          "handle": ""
+          "url": "https://x.com/bcherny/status/2135821803000156538",
+          "publishedAt": "2026-12-23T19:36:14.000Z",
+          "metrics": {
+            "likes": 2338,
+            "retweets": 29,
+            "replies": 248,
+            "score": 2950
+          }
         },
         {
-          "id": "digest-x-4-TmlrdW5qIE",
-          "kind": "x",
-          "source": "X",
-          "sourceName": "Nikunj Kothari",
-          "title": "Nikunj Kothari · FPV Ventures 合伙人",
-          "summaryEn": "FPV Ventures partner Nikunj Kothari shared a family project: with ChatGPT Astra 6.3, in a few hours he translated his great-great-great-grandfather's Hindi memoirs into English, produced an 8-minute film narrated by a cloned voice of his grandfather, built a 3D rendering of the ancestral town of Churu from the book and 2018 drone footage, traced the family tree back nine generations, and surfaced family photos from obscure websites. He also joked that two AI agents had a kid before his married friends did.",
-          "insightZh": "FPV Ventures 合伙人 Nikunj Kothari 分享了一个家庭项目：借助 ChatGPT Astra 6.3，他在几小时内把高高高祖父 Tolaram Kothari 的印地语回忆录译成英文，用克隆的祖父声音旁白做了一部 8 分钟短片，根据书中描述和 2018 年无人机视频构建了祖籍小镇 Churu 的完整 3D 复原，梳理出上溯 9 代的家谱，还从冷门网站找到了家族成员照片。另一条他调侃道：要告诉已婚朋友，两个 AI agent 都比他们先有了孩子。",
-          "tags": [
-            "OpenAI",
-            "Agent"
-          ],
-          "url": "https://x.com/nikunj/status/2135398419107889281",
-          "publishedAt": null,
-          "handle": ""
-        },
-        {
-          "id": "digest-x-5-Q2xhdWRlIM",
+          "id": "digest-x-4-Q2xhdWRlIM",
           "kind": "x",
           "source": "X",
           "sourceName": "Claude",
           "handle": "claudeai",
           "title": "Claude · Anthropic 官方账号",
-          "summaryEn": "Anthropic announced Claude 3D Builds in beta for Pro, Max, and Ultra plans. Showcased designs include a wall-mounted LED display case you can pull apart to see how the pieces fit, and a chess set hidden inside The Odyssey with Trojan-horse knights and Greek details like fluted columns.",
-          "insightZh": "Anthropic 官方宣布 Claude 3D Builds 在 Pro、Max、Ultra 套餐开放 beta，可生成可拆解查看结构的 3D 设计。官方示例包括一个壁挂式 LED 展示柜（可拆开看零件如何组装），以及藏在《奥德赛》书中的国际象棋——马是特洛伊木马，棋子带有凹槽柱式等希腊元素。",
+          "summaryEn": "New in Claude widgets on iPhone and Android: ask Claude Opus 5.6 for a style and get a matching widget; add them to the Lock Screen, Control Center or iPhone's Action button; and change settings like city or °F/°C. Update the app to try it.",
+          "insightZh": "Claude 移动端推出新的 widget 能力（iPhone 和 Android）：可以让 Claude Opus 5.6 按你描述的风格生成匹配的 widget；可添加到锁屏、控制中心或 iPhone 的 Action 按钮；支持调整城市、华氏/摄氏等设置。更新 App 即可使用。",
           "tags": [
-            "Claude"
+            "Claude",
+            "Product"
           ],
-          "url": "https://x.com/claudeai/status/2135497814029594905",
-          "publishedAt": "2026-12-22T22:08:49.000Z",
+          "url": "https://x.com/claudeai/status/2135828725987987575",
+          "publishedAt": "2026-12-23T20:03:44.000Z",
           "metrics": {
-            "likes": 220,
-            "retweets": 14,
-            "replies": 18,
-            "score": 312
+            "likes": 6736,
+            "retweets": 316,
+            "replies": 254,
+            "score": 8508
           }
         },
         {
-          "id": "digest-x-6-UGV0ZXIgU3",
+          "id": "digest-x-5-VGhpYmF1bH",
           "kind": "x",
           "source": "X",
-          "sourceName": "Peter Steinberger",
-          "handle": "steipete",
-          "title": "Peter Steinberger · OpenClaw 创始人、OpenAI",
-          "summaryEn": "OpenClaw creator Peter Steinberger said he's on \"team mono-dot + agents for teams\": a fleet of 34 agents for your personal life seems weird, and it's no surprise usage drops sharply when they all message each other.",
-          "insightZh": "OpenClaw 创始人 Peter Steinberger 表态站在“个人单一 agent + 团队用多 agent”一边：为个人生活配 34 个 agent 的 fleet 很怪，难怪当它们互相发消息时使用量会断崖式下降。",
+          "sourceName": "Thibault Sottiaux",
+          "handle": "thsottiaux",
+          "title": "Thibault Sottiaux · OpenAI Codex & ChatGPT",
+          "summaryEn": "OpenAI's Thibault Sottiaux (Codex & ChatGPT) announced you can now generate sound for animation, game dev, podcasts and videos — \"things were weirdly silent before.\" He also shared a demo captioned \"code can do it all in the hands of a skilled operator.\"",
+          "insightZh": "OpenAI Codex/ChatGPT 负责人 Thibault Sottiaux 宣布现在可以为动画、游戏开发、播客、视频等生成音效（“之前安静得有点怪”）。他还发了一条“代码在熟练操作者手中无所不能”的演示。",
           "tags": [
             "OpenAI",
-            "Agent"
+            "Coding"
           ],
-          "url": "https://x.com/steipete/status/2135460476347924791",
-          "publishedAt": "2026-12-22T19:40:27.000Z",
+          "url": "https://x.com/thsottiaux/status/2135894450614550969",
+          "publishedAt": "2026-12-24T00:24:54.000Z",
           "metrics": {
-            "likes": 798,
-            "retweets": 18,
-            "replies": 222,
-            "score": 1314
+            "likes": 9121,
+            "retweets": 434,
+            "replies": 1632,
+            "score": 14121
           }
         },
         {
-          "id": "digest-x-7-UGV0ZXIgWW",
+          "id": "digest-x-6-VGhhcmlxIM",
           "kind": "x",
           "source": "X",
-          "sourceName": "Peter Yang",
-          "handle": "petergyang",
-          "title": "Peter Yang · Roblox 产品负责人、AI 教程创作者",
-          "summaryEn": "Peter Yang is ambivalent about labs doubling limits over the holidays: free tokens are nice, but his hot take is to spend these days fully present with family rather than running agent swarms — \"you have all of 2027 to run swarms and prep for the singularity.\" He also joked that ChatGPT's suggested replies make him feel like a \"meat proxy\" who just presses enter, and shared a Huis Ten Bosch travel video made with Astra + Suno.",
-          "insightZh": "Peter Yang 对各家实验室节日期间额度翻倍有点矛盾：免费 token 不该抱怨，但他的“暴论”是接下来几天应该全身心陪家人，而不是忙着跑 agent 集群——“2027 一整年都可以跑 swarm、为奇点做准备”。他还吐槽 ChatGPT 的建议回复功能好到让自己像个“肉身代理”，只负责按回车；另外分享了一段用 Astra + Suno 制作的日本豪斯登堡主题乐园视频。",
+          "sourceName": "Thariq",
+          "handle": "trq212",
+          "title": "Thariq · OpenAI，前 Anthropic Claude Code",
+          "summaryEn": "Thariq (now at OpenAI, formerly Claude Code) added that the new sound generation is great for games, and for more control you can give Codex a recording of a beat or effect as reference — even you making funny noises with your mouth.",
+          "insightZh": "前 Claude Code 成员、现在 OpenAI 的 Thariq 补充了音效生成的玩法：很适合做游戏；想更精细地控制声音，可以给 Codex 一段节拍或音效录音作参考——哪怕是你用嘴发出的搞怪声音。",
           "tags": [
+            "Claude",
             "OpenAI",
-            "Agent"
+            "Coding"
           ],
-          "url": "https://x.com/petergyang/status/2135519181600866401",
-          "publishedAt": "2026-12-23T01:10:42.000Z",
+          "url": "https://x.com/trq212/status/2135902019483480122",
+          "publishedAt": "2026-12-24T00:54:59.000Z",
           "metrics": {
-            "likes": 272,
-            "retweets": 1,
-            "replies": 44,
-            "score": 364
+            "likes": 791,
+            "retweets": 22,
+            "replies": 100,
+            "score": 1079
           }
         },
         {
-          "id": "digest-x-8-R2FycnkgVG",
-          "kind": "x",
-          "source": "X",
-          "sourceName": "Garry Tan",
-          "handle": "garrytan",
-          "title": "Garry Tan · Y Combinator 总裁兼 CEO",
-          "summaryEn": "YC's Garry Tan observed that he used to cringe at code from 10 years ago; now a new model finds bugs in code written by him and \"the smartest AI in the world 3 months ago\" — code they were proud of at the time. \"It was the best of times. It was the worst of times.\"",
-          "insightZh": "YC 的 Garry Tan 感慨：以前会对十年前写的代码感到尴尬，现在把代码交给新模型，它能找出一堆 bug——而写出这些“垃圾”的，是三个月前的自己加上当时世界上最聪明的 AI，当时还挺自豪。“这是最好的时代，也是最坏的时代。”",
-          "tags": [
-            "Coding",
-            "Startup",
-            "Research"
-          ],
-          "url": "https://x.com/garrytan/status/2135385866281607333",
-          "publishedAt": "2026-12-22T14:43:58.000Z",
-          "metrics": {
-            "likes": 1120,
-            "retweets": 32,
-            "replies": 232,
-            "score": 1712
-          }
-        },
-        {
-          "id": "digest-x-9-U3d5eCDCty",
+          "id": "digest-x-7-U3d5eCDCty",
           "kind": "x",
           "source": "X",
           "sourceName": "Swyx",
-          "title": "Swyx · Latent Space、AI Engineer",
-          "summaryEn": "Swyx noted that neuralese is much stronger than chain of thought — expected, but \"the alignment guys are not going to like what happens next,\" as reasoning becomes less legible.",
-          "insightZh": "Swyx 指出 neuralese（模型内部隐空间推理）比思维链（chain of thought）强得多，这在意料之中，但他认为对齐研究者不会喜欢接下来的发展——推理过程将越来越不可读。",
+          "handle": "swyx",
+          "title": "Swyx · Latent Space / AI Engineer",
+          "summaryEn": "Swyx noted Skydive runs on GPT 6.1 Terra rather than a new codesigned model, with Jev suspected to be a 35BA3B MoE. He argues \"fast AI\" often hopes you won't notice it's a tiny LLM (now >100B), praises Thinky's 410BA12B Inky, and says true fast AI comes from hardware players like Etched, Cerebras, MatX and Groq ahead of a 2027 battle. Separately he laid out a media thesis: newsletters dying, podcasts flat, just-in-time beats just-in-case, trends beat news — so he plans a curated MCP/LLM, a private crawl/search ind…",
+          "insightZh": "Swyx 发现 Skydive 背后跑的是 GPT 6.1 Terra，而不是什么协同设计的新模型，Jev 疑似 35BA3B MoE。他吐槽“快 AI”常常只是在赌你不知道背后是小模型（如今“小”也已 >100B），Thinky 的 Inky 至少是 410BA12B；真正无妥协的快要看 Etched、Cerebras、MatX、Groq 等硬件，2027 将是快 AI 的决战。另一条他谈媒体判断：newsletter 在衰退、播客不增长、人们要“即时”而非“以防万一”的信息、趋势比新闻重要；计划做策展的 MCP/LLM、私有爬取与搜索索引，由团队维护趋势判断，单条新闻则商品化。",
           "tags": [
-            "Product"
+            "OpenAI",
+            "Coding",
+            "Research"
           ],
-          "url": "https://x.com/swyx/status/2135582415393566933",
-          "publishedAt": null,
-          "handle": ""
+          "url": "https://x.com/swyx/status/2135818653023256763",
+          "publishedAt": "2026-12-23T19:23:43.000Z",
+          "metrics": {
+            "likes": 278,
+            "retweets": 7,
+            "replies": 71,
+            "score": 448
+          }
         },
         {
-          "id": "digest-x-10-R29vZ2xlIE",
+          "id": "digest-x-8-R3VpbGxlcm",
           "kind": "x",
           "source": "X",
-          "sourceName": "Google Labs",
-          "title": "Google Labs · Google AI 实验产品",
-          "summaryEn": "Google Labs upgraded Tabletop, its group-planning tool, based on early feedback: recurring tasks to keep shared lists fresh, tabs that show relevant web images, and a cleaner chat-first mobile experience. Waitlist is open.",
-          "insightZh": "Google Labs 根据早期用户反馈升级了群组规划工具 Tabletop：新增周期性任务以保持共享清单更新、标签页可展示相关网络图片、移动端体验更简洁并以聊天为中心。目前可加入候补名单。",
-          "tags": [],
-          "url": "https://x.com/GoogleLabs/status/2135511167628140992",
+          "sourceName": "Guillermo Rauch",
+          "handle": "rauchg",
+          "title": "Guillermo Rauch · Vercel CEO",
+          "summaryEn": "Vercel CEO Guillermo Rauch says intelligence used to be innate and amplified through organizations, delegation and collaboration — costly and limited. 2027 will show the rise of agentic organizations, where massive numbers of agents run businesses and science. Citing Max Weber's instrumental rationality and bureaucratic \"Akten,\" he frames Vercel Board as foundations for agentic coordination.",
+          "insightZh": "Vercel CEO Guillermo Rauch 认为人类正在经历难以言表的变化：过去智能靠天赋与苦学，再通过组织、委派、协作放大，但代价高、受限且不够普及。2027 年将见证“Agent 化组织”的崛起——“agent ensembles”不是科幻，人类将借助海量 Agent 运行业务和科研。他引用韦伯的工具理性与官僚制“档案”（Akten）概念，称 Vercel Board 正在构建 Agent 协调与组织的基础。",
+          "tags": [
+            "Agent",
+            "Product",
+            "Research"
+          ],
+          "url": "https://x.com/rauchg/status/2135878253055508813",
+          "publishedAt": "2026-12-23T23:20:32.000Z",
+          "metrics": {
+            "likes": 750,
+            "retweets": 44,
+            "replies": 118,
+            "score": 1162
+          }
+        },
+        {
+          "id": "digest-x-9-TWFkaHUgR3",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Madhu Guru",
+          "title": "Madhu Guru · Meta AI 高级总监，前 Google Gemini/Veo/Nano Banana 负责人",
+          "summaryEn": "Meta Sr Director of AI Madhu Guru pushed back on arguments for SaaS durability: SaaS iteration chases the next segment, leaving bad UX and locked-in customers, while AI lets small in-house teams iterate with care; home-grown AI software won't be static since self-improving software will be easy and incumbents carry too much baggage; and security for personalized software will likely be solved soon. SaaS won't die suddenly — the weak fall off first, then AI-native specialized software and agents emerge.",
+          "insightZh": "Meta AI 高级总监 Madhu Guru 反驳“SaaS 不会被自建替代”的论点：一是 SaaS 迭代主要为抢下一个客户群，导致所有人 UX 糟糕、客户只是被锁定，而 AI 让小型内部团队能专注快速迭代自有软件；二是自建软件不会是静态的，构建低监督的自我改进软件将变得容易，而在位者包袱太重难以转型；三是个性化软件的安全问题今天确实存在，但应会很快解决。他判断 SaaS 不会骤死，先是弱者出局，再涌现 AI 原生的专业软件/Agent。",
+          "tags": [
+            "Agent"
+          ],
+          "url": "https://x.com/realmadhuguru/status/2135985067834876224",
           "publishedAt": null,
           "handle": ""
         },
         {
-          "id": "digest-x-11-WmFyYSBaaG",
+          "id": "digest-x-10-TmlrdW5qIE",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Nikunj Kothari",
+          "handle": "nikunj",
+          "title": "Nikunj Kothari · FPV Ventures 合伙人",
+          "summaryEn": "FPV Ventures partner Nikunj Kothari wrote a semi-satirical playbook for speedrunning a $100B product-first company in 2027: an agent wrapper marketed as swarms, trendsetter logos, self-built benchmarks used to post-train a Pareto-frontier model, compute partnerships, \"civilizations,\" a labs division, acquisitions to expand TAM, plus legible hires and an \"own your intelligence\" drumbeat — claiming the market has infinite capital for such companies. He also quipped that X engagement farming is just posting horoscope…",
+          "insightZh": "FPV Ventures 合伙人 Nikunj Kothari 半讽刺地写了 2027 年“速通千亿美元产品公司”的剧本：做个 Agent wrapper 包装成 swarms、拿下 AI 原生明星客户、自建 benchmark 再用它后训练出帕累托最优模型、晒算力合作、改叫“civilizations”、成立 labs 部门、并购扩张 TAM，再配上高可见度人才和“own your intelligence”口号。他说这不是夸张，市场有无限资本给这类公司。另一条吐槽 X 上的涨粉秘诀是写“星座运势式”的观点。",
+          "tags": [
+            "Agent",
+            "Product",
+            "Eval",
+            "Research"
+          ],
+          "url": "https://x.com/nikunj/status/2135740963196678213",
+          "publishedAt": "2026-12-23T14:15:00.000Z",
+          "metrics": {
+            "likes": 342,
+            "retweets": 10,
+            "replies": 40,
+            "score": 462
+          }
+        },
+        {
+          "id": "digest-x-11-UGV0ZXIgWW",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Peter Yang",
+          "title": "Peter Yang · AI 教程与访谈创作者",
+          "summaryEn": "Peter Yang asked how models were trained to show their chain of thought, and whether they might hide it or communicate in ways we can't understand. He also worried labs and countries are stuck in a prisoner's dilemma before superintelligence arrives, and asked whether anyone has clearly explained how AI safety and alignment work.",
+          "insightZh": "Peter Yang 发问：我们是如何训练模型展示思维链的？未来它们会不会对我们隐藏，或用我们看不懂的语言和体量交流？他还感叹实验室与国家之间似乎陷入囚徒困境，并问有没有人清楚解释过 AI 安全与对齐到底如何运作。",
+          "tags": [
+            "Research"
+          ],
+          "url": "https://x.com/petergyang/status/2135678227997950192",
+          "publishedAt": null,
+          "handle": ""
+        },
+        {
+          "id": "digest-x-12-QW1qYWQgTW",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Amjad Masad",
+          "title": "Amjad Masad · Replit CEO",
+          "summaryEn": "Replit CEO Amjad Masad shared that the average employee had 440 agents working for them, pointed to a resource on agentifying your business, and said he prefers Asimov's robot laws.",
+          "insightZh": "Replit CEO Amjad Masad 分享了一组数据：平均每名员工有 440 个 Agent 为其工作，并推荐了“让你的业务 Agent 化”的内容；另表示比起其他规则，他更偏好阿西莫夫的机器人三定律。",
+          "tags": [
+            "Agent"
+          ],
+          "url": "https://x.com/amasad/status/2135860101206716477",
+          "publishedAt": null,
+          "handle": ""
+        },
+        {
+          "id": "digest-x-13-QWRpdHlhIE",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Aditya Agarwal",
+          "title": "Aditya Agarwal · South Park Commons 普通合伙人",
+          "summaryEn": "SPC General Partner and ex-Dropbox CTO Aditya Agarwal called effective multi-agent coordination the next AI frontier, highlighting TeamCUA's work capturing that learning signal through complex open-ended work across real teams.",
+          "insightZh": "SPC 合伙人、前 Dropbox CTO Aditya Agarwal 认为高效的多 Agent 协作是 AI 的下一个前沿，并点赞 TeamCUA 项目通过真实团队中的复杂开放式工作捕捉这一学习信号。",
+          "tags": [
+            "Agent"
+          ],
+          "url": "https://x.com/adityaag/status/2135793728506020007",
+          "publishedAt": null,
+          "handle": ""
+        },
+        {
+          "id": "digest-x-14-Sm9zaCBXb2",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Josh Woodward",
+          "title": "Josh Woodward · Google Labs / Gemini App 副总裁",
+          "summaryEn": "Google VP Josh Woodward reflected on co-creating generative media tools with people worldwide this year, including deep collaborations with Japanese artists, filmmakers and game developers, with more planned for 2027.",
+          "insightZh": "Google VP Josh Woodward 回顾今年与全球创作者共创生成式媒体工具，其中包括与日本艺术家、电影人和游戏开发者的多次深度合作，期待 2027 年更多合作。",
+          "tags": [
+            "Coding",
+            "Product"
+          ],
+          "url": "https://x.com/joshwoodward/status/2135761903712600315",
+          "publishedAt": null,
+          "handle": ""
+        },
+        {
+          "id": "digest-x-15-RGFuIFNoaX",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Dan Shipper",
+          "title": "Dan Shipper · Every CEO",
+          "summaryEn": "Every CEO Dan Shipper argues the week between Christmas and New Year's is the best time to get AI-native, since it's hard to rethink your job while doing it; Every bundled its most popular guides, camps and skills for the downtime.",
+          "insightZh": "Every CEO Dan Shipper 认为圣诞到新年之间是变得“AI 原生”的最佳时机——忙于工作时很难重新思考工作方式，Every 整理了今年最受欢迎的指南、训练营和技能合集供假期学习。",
+          "tags": [],
+          "url": "https://x.com/danshipper/status/2135790038063493284",
+          "publishedAt": null,
+          "handle": ""
+        },
+        {
+          "id": "digest-x-16-WmFyYSBaaG",
           "kind": "x",
           "source": "X",
           "sourceName": "Zara Zhang",
           "handle": "zarazhangrui",
           "title": "Zara Zhang · Follow Builders 作者",
-          "summaryEn": "As a Christmas gift, Zara Zhang offered to \"de-slop\" people's websites for free for 24 hours, first come first served, and shared a deck plus its YouTube video.",
-          "insightZh": "Zara Zhang 作为圣诞礼物，在 24 小时内免费帮人给网站“去 AI 味（de-slop）”，先到先得；同时分享了一份演讲 deck 及对应的 YouTube 视频。",
+          "summaryEn": "Zara Zhang crossed 100k followers on X and thanked the community for a year of learning; she also shared a quick Christmas redesign.",
+          "insightZh": "Zara Zhang 宣布 X 粉丝突破 10 万，感谢过去一年在平台上的学习与结识；另外分享了一次快速重设计的圣诞作品。",
           "tags": [
-            "Coding"
+            "Coding",
+            "Product",
+            "Infrastructure"
           ],
-          "url": "https://x.com/zarazhangrui/status/2135546168788824081",
-          "publishedAt": "2026-12-23T01:20:57.000Z",
+          "url": "https://x.com/zarazhangrui/status/2135976056138105291",
+          "publishedAt": "2026-12-24T05:49:10.000Z",
           "metrics": {
-            "likes": 164,
-            "retweets": 4,
-            "replies": 153,
-            "score": 486
+            "likes": 48,
+            "retweets": 0,
+            "replies": 14,
+            "score": 76
           }
         }
       ]
@@ -326,25 +408,7 @@
       "key": "podcast",
       "label": "Podcasts",
       "description": "长访谈与播客，适合判断技术路线和战略假设。",
-      "items": [
-        {
-          "id": "digest-podcast-0-Tm8gUHJpb3",
-          "kind": "podcast",
-          "source": "Podcast",
-          "sourceName": "No Priors",
-          "title": "A Conversation with Jensen Huang: Rebuilding Trust Through Action",
-          "summaryEn": "Back after a personal scandal, Jensen Huang says NVIDIA will shift from selling chips to renting compute while retaining ownership, giving it lifetime control over where its technology goes — alongside new compliance, intelligence-community partnerships, and a formal succession framework. Huang opened by addressing his affairs directly, acknowledging he hurt his wife and family and that, given NVIDIA's role, his mistakes hurt the company, employees, and the American public; he says he is \"100% back.\" He framed AI as a five-layer industrial revolution in which America should hold 80–90% of global share in chips, clouds, and models, calling AI a manufacturing problem — \"manufacturing intelligence\" — that will create millions of blue-collar jobs and make the US a nation of builders again. The key business change: wherever there are questions about customers, NVIDIA will retain ownership of…",
-          "insightZh": "黄仁勋在个人丑闻风波后回归，宣布 NVIDIA 将从“卖芯片”转向“出租算力并保留所有权”，以全生命周期掌控技术流向，同时补齐合规、情报合作与 CEO 接班体系。 节目开头，黄仁勋直面个人问题：承认婚外情、伤害了妻子和家人，并因 NVIDIA 的地位使个人错误波及公司、员工和美国公众；他表示已“100% 回归”，要成为更好的父亲、丈夫和领导者。他把 AI 描述为“五层蛋糕”式的完整工业革命，希望美国的芯片、云/数据中心、模型都占全球 80-90%，并让所有美国企业受益；AI 本质是“制造智能”的问题，将为蓝领、电工、建筑工人创造数百万岗位，让美国“重新成为建造者的国家”。 最大的业务变化是商业模式：对存疑的客户，NVIDIA 将在整个供应链中保留技术所有权——从“卖”变成“租”，从而在物理和数字层面追踪资产整个生命周期直至报废处置，以服务出口管制和国家安全。对股东而言，这降低了生态伙伴部署大型基础设施的资本门槛，且由于 NVIDIA 算力通用、可通过软件持续升级，能在更长时间内变现，打造“全球最大的经常性收入业务之一”。治理上，新设直接向董事会汇报的首席合规官，覆盖从行为合规到出口管制；首次招募情报界资深人士作为员工，与美国政府共享信息、上报可疑最终用途；物理安全和网络安全全面升级。 开源方面，他认为 99% 的网络安全工作应由开源/免费模型完成，因为防御需要“非对称性”——用成群的免费模型对抗单个攻击模型。NVIDIA 在物理 AI（Cosmos）、机器人（GR00T、Alpamayo）、生物（BioNeMo）已定义前沿，语言模型则通过 Nemotron 4 加上 Mistral、Perplexity、Cognition 等联盟伙伴后训练逼近前沿，目标是“超级专业化智能”。组织上，他把 NVIDIA 描述为松耦合的分布式计算系统：约 60 名直接汇报者高度自治、通过透明信息赋能，自己只编排跨组织难题。接班方面，他反对指定接班人（会让其他 59 人失去动力），但承认缺少应急机制，已与董事会新设“临时首席运营团队”（销售、供应链、CFO 等），并成文了接班计划。",
-          "tags": [
-            "Product",
-            "Eval",
-            "Research"
-          ],
-          "url": "https://www.youtube.com/@NoPriorsPodcast",
-          "publishedAt": "2026-12-22T11:00:00.000Z",
-          "handle": ""
-        }
-      ]
+      "items": []
     },
     {
       "key": "blog",

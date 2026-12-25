@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-26",
+  "title": "AI 日报 · 2026-12-26",
+  "sections": [
+    {
+      "key": "news",
+      "title": "🔥 AI 热点新闻",
+      "items": [
+        {
+          "title": "📜 监管政策 | 荷兰法院下令立即禁售 Meta 智能眼镜：认定可致“大规模、结构性”隐私侵害",
+          "body": "阿姆斯特丹法院 12 月 24 日应荷兰隐私与消费者组织起诉，下令在荷兰立即停止销售 Meta 智能眼镜。法院书面摘要称，眼镜“足够可能”被用于在他人不知情的情况下录像，从而导致大规模、结构性的非法隐私侵害；由于部分人佩戴，其他人不得不怀疑“任何一副普通眼镜都可能是 Meta 眼镜”。Meta 表示根本不同意该判决并将上诉。Meta Ray-Ban 自 2021 年推出以来增长迅速，去年销量超过 700 万副，此前挪威也已出现类似禁令。该话题在 Hacker News 获近千分讨论。",
+          "insight": "AI 可穿戴设备的合规焦点正从“用户数据”转向“旁观者权利”，欧洲司法可能先于立法给端侧多模态硬件划出红线，企业做 AI 眼镜等终端出海需提前做旁观者隐私设计。",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/"
+        },
+        {
+          "title": "🌍 行业动向 | Semafor 独家：开源 AI 支持者结盟赴华盛顿，抗衡前沿实验室的监管主张",
+          "body": "Semafor 12 月 23 日报道，一批开源 AI 支持者正在组织起来，准备在华盛顿与前沿实验室展开政策博弈，参与方包括 Hugging Face CEO Clément Delangue、DeFi Education Fund 以及 Open Intelligence Foundation 等。背景是本月 OpenAI CEO Altman 提议设立联邦 AI 机构、Anthropic 收紧前沿模型“AI 研究”类请求的防护，开源阵营担心监管设计会被少数闭源实验室主导，抬高开放权重模型的合规门槛。该报道在 Hacker News 拿到近 1900 分，是本周热度最高的政策话题之一。",
+          "insight": "2027 年美国 AI 监管将是“闭源安全派 vs 开源开放派”的正面游说战，企业的开放权重模型采购与自托管路线需要把政策不确定性纳入风险评估。",
+          "source": "Semafor",
+          "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight"
+        },
+        {
+          "title": "👔 高层动态 | 黄仁勋：Nvidia 将成为前沿模型公司，从“卖铲人”下场做模型",
+          "body": "Nvidia CEO 黄仁勋在 12 月 22 日上线的 No Priors 播客中表示：“Nvidia 将成为一家前沿 AI 模型公司”，不再只是提供 GPU 与系统的基础设施供应商。多家媒体援引称，Nvidia 将继续扩大 Nemotron-4 等自有模型系列，并探讨保留芯片所有权、向受审查买家出租算力等模式。这意味着 Nvidia 与其最大客户 OpenAI、Anthropic、Google 将形成更直接的竞合关系。该表态在 Hacker News 获得超过 1200 分，讨论集中在 Nvidia 是否会因此影响客户的算力分配与定价，以及开放权重阵营是否迎来最有资源的新玩家。",
+          "insight": "算力供应商与模型厂商的边界正在消失，企业在多模型战略中应把 Nvidia 系模型纳入评估，同时警惕上游一体化带来的供应与定价话语权集中。",
+          "source": "vectorwire（No Priors 播客）",
+          "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
+        },
+        {
+          "title": "📜 监管政策 | 未删节诉讼文件曝光：Meta 员工承认 AI 回答会“把流量从出版商那里引走”",
+          "body": "The Verge 报道，Entrepreneur 杂志诉 Meta 版权案的一份未删节文件，直接引用了多名 Meta 员工的内部讨论。有员工承认“我们在从他们的内容中获益，却没有分享收益”，另有人表示“我们正在去中介化网站”“我们把流量从出版商的链接中引走”，还有人直言“对用户的价值与对出版商的价值是对立的”。Entrepreneur 指控 Meta 使用其网站约 71.5 万个页面以及出版图书内容训练 Llama 4。这些内部证据可能成为 AI 训练合理使用抗辩中的关键不利材料。",
+          "insight": "AI 训练版权诉讼正从“是否合理使用”的法理争论进入“内部认知证据”阶段，企业使用第三方内容训练或做 RAG 时，内部沟通与数据来源记录本身就是法律风险。",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+        },
+        {
+          "title": "🤝 收并购 | 特斯拉获准收购德国百年机床企业埃马克部分资产，为 Optimus 人形机器人量产补“工业母机”",
+          "body": "德国联邦卡特尔局在不到一个月内批准特斯拉收购精密机床制造商 EMAG（埃马克）的部分资产，范围涵盖金属工件制造与电化学加工所需的高精度机床、生产系统和激光加工设备，相关知识产权与人员一并转入特斯拉。埃马克历史可追溯至 1867 年，是汽车精密制造上游的重要设备商，近年将工艺延伸到谐波减速器等机器人精密传动部件，此前 Optimus 部分零部件即出自其设备。马斯克在社交平台回应称“制造制造机器的机器，需要许多机器”。",
+          "insight": "人形机器人竞争已从算法与本体延伸到上游精密制造能力，垂直整合关键工艺设备将成为头部玩家锁定量产成本与节奏的新手段。",
+          "source": "虎嗅",
+          "url": "https://m.huxiu.com/article/4916910.html"
+        }
+      ]
+    },
+    {
+      "key": "enterprise",
+      "title": "🏢 企业级 AI 实践",
+      "items": [
+        {
+          "title": "🇨🇳 中国落地 | 中国联通“元景数字员工”实测：自研基座 + 多维安全管控，22 分钟完成脏数据清洗到汇报 PPT",
+          "body": "量子位对中国联通“元景数字员工”做了三项办公实战测试，调用其内置 DeepSeek V4.1 Flash 模型。在含重名、漏填工号、跨部门代签的报名表与签到表清洗任务中，它自动编写并执行 Python 校验脚本，按工号交叉去重，22 分 30 秒交付可溯源的规范表格和单页汇报 PPT；在会议室与设备排期任务中，6 分 31 秒生成可直接双击打开、能标红冲突的甘特图网页。该产品于 2026 年 9 月发布，是联通“Agent+Token+AI 云”运营体系的核心，主打自研底层基座与企业数据安全管控。",
+          "insight": "运营商凭借数据不出域与安全合规能力切入企业 Agent 市场，国企与强监管行业的“数字员工”采购将更看重可溯源与安全边界而非单纯模型能力。",
+          "source": "量子位（网易转载）",
+          "url": "https://www.163.com/dy/article/LF0LITDE0511DSSR.html"
+        },
+        {
+          "title": "📊 落地盘点 | Deployed 复盘 100 篇报道：仅 24 家公司真正在自有业务跑 AI Agent，14 家公布了结果",
+          "body": "AIM Media House 旗下 Deployed 追踪栏目 12 月 22 日发布盘点：回看 7 月至 12 月初的 100 篇 AI Agent 报道，确认在自有业务中实际运行 Agent 的公司只有 24 家，其中 14 家公开了可量化结果。成果最清晰的集中在窄任务场景，如货运报价、理赔处理、机器人故障排查和一次云迁移项目；例如 C.H. Robinson 的报价 Agent 已上线，累计交付约 8 万份货运报价。大量“Agent 落地”报道停留在试点或供应商宣传层面，缺乏可核验数据。",
+          "insight": "Agent 规模化的真实分水岭是“窄任务 + 可量化指标”，企业立项时应优先选择边界清晰、产出可计量的流程，而不是追求通用数字员工叙事。",
+          "source": "AIM Media House · Deployed",
+          "url": "https://aimmediahouse.com/retail/ai-agents-in-production-in-2026-the-honest-count"
+        },
+        {
+          "title": "🧭 治理实践 | Infor CTO：Agent 进入运营流程后，问责链与完整决策轨迹成为落地成败关键",
+          "body": "SiliconANGLE 12 月 22 日整理 theCUBE 对 Infor Velocity Week 的报道指出，企业在部署 AI Agent 时正迅速意识到“问责”是成败关键：Agent 是否被授权执行某项任务、为何被允许采取行动、授权在多 Agent 与多系统间传递时是否仍然完整。Infor 总裁兼 CTO Soma Somasundaram 表示，自动化本质上是把工作委托给 Agent，“当工作完成时，你需要一条关于决策如何做出、工作如何完成的完整轨迹”。Infor 围绕此推出了一系列面向行业 ERP 场景的 Agent 控制与可观测方案。",
+          "insight": "ERP 厂商把“授权—执行—审计”的全链路追踪做成 Agent 平台标配，企业在选型时应把 Agent 身份、权限委托与决策日志列为硬性评估项。",
+          "source": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/22/ai-deployment-infor-thecube-insights-inforvelocity/"
+        },
+        {
+          "title": "🤝 咨询动向 | 德勤将向客户团队嵌入 AWS 认证工程师，协助重建核心系统以承载 AI",
+          "body": "据 The Consulting Report 12 月下旬报道，德勤宣布深化与 AWS 的合作，将把经过 AWS 培训认证的工程师直接嵌入客户团队，帮助企业重建核心系统和数据底座，以支撑 AI 应用所需的数据；同时将其 Industry Solution Studios 的 AI 与行业解决方案能力带入项目。这一做法与当前咨询业流行的“前置部署工程师”（FDE）模式一致：由工程师驻场、对从问题定义到上线结果负责，而不是只交付方案文档。",
+          "insight": "咨询公司在 AI 时代的竞争正转向“驻场工程交付 + 云厂商深度绑定”，核心系统现代化将是 2027 年企业 AI 预算的主要承载项目。",
+          "source": "The Consulting Report",
+          "url": "https://www.theconsultingreport.com/deloitte-to-embed-aws-trained-engineers-in-client-teams-rebuilding-core-systems-for-ai/"
+        }
+      ]
+    },
+    {
+      "key": "coding",
+      "title": "💻 AI Coding 动态",
+      "items": [
+        {
+          "title": "🔬 实测对比 | Cognition 用真实 Devin 会话对比 Gemini 4 Neon 与 Opus 5.5：基准分相近，“同事体验”差异明显",
+          "body": "Cognition 在官方博客发布“Neon vs. Opus”实验：在随机分配的非企业 Devin 会话中，把 Claude Opus 5.5 换成 Gemini 4 Neon，结果两者 PR 开出后的合并率相同、彻底失败率相当，但 Neon 会话的“越界改动”投诉减少 22.1%、完成会话多 4.8%，在遵守请求范围、汇报进度、处理问题等四个维度上更优，token 成本也更低。Cognition 认为基准测试无法衡量“何时该动手、何时该提问”这类协作特质。该文在 Hacker News 获 561 分。",
+          "insight": "编程 Agent 选型不能只看榜单分数，企业应在真实工作流中 A/B 测量用户纠正次数、越界改动和单任务成本，模型的“协作性格”正在成为关键差异点。",
+          "source": "Cognition 官方博客",
+          "url": "https://devin.ai/blog/neon-vs-opus"
+        },
+        {
+          "title": "⚠️ 护栏争议 | OpenAI Codex 开始拒绝通过 MIDI、乐谱或代码创作原创音乐，第三方 DAW 工具链受冲击",
+          "body": "GitHub 上的 Codex issue #70477 显示，Codex 模型在未启用官方“sound”插件时拒绝生成 MIDI、乐谱或任何形式的原创音乐。开源项目 Ascolta 的开发者在该 issue 中说明，其工具链让 Codex 和 Antigravity 直接操控专业数字音频工作站 REAPER，实现多轨 MIDI 编辑、调用本地虚拟乐器与商业插件、从零设计合成器音色，这一变更直接打断了整套专业音乐制作流程。该 issue 在 Hacker News 获 515 分，开发者普遍质疑以代码形式输出的创作内容被一刀切拦截。",
+          "insight": "模型厂商把能力“收归官方插件”的趋势正在侵蚀第三方生态，基于通用编码 Agent 构建垂直工具的团队必须为策略突变准备多模型备援。",
+          "source": "GitHub（openai/codex）",
+          "url": "https://github.com/openai/codex/issues/70477"
+        },
+        {
+          "title": "🔌 MCP 生态 | 苹果年度 Mac 应用 Things 公测 MCP 服务器，Claude、ChatGPT 可直接读写待办与项目",
+          "body": "TechCrunch 12 月 24 日报道，热门待办应用 Things（苹果 2026 年度 Mac App）宣布以公测形式支持 Model Context Protocol（MCP）。用户可将 Claude、ChatGPT 等 AI 应用接入 Things，让 AI 直接创建待办和清单、用标题与备注整理项目，并跟踪计划与完成情况；AI 也可以查询 Things 中现有的笔记与列表内容。此前 Things 的 AI 集成仅限苹果 Siri，此次通过 MCP 把能力开放给所有主流助手。",
+          "insight": "MCP 正从开发者工具扩散到精品消费级应用，“为 Agent 提供接口”将像当年“提供 API”一样成为软件产品的默认能力，企业内部系统也应尽早规划 MCP 暴露面与权限模型。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+        },
+        {
+          "title": "🇨🇳 语音编程 | 豆包输入法升级“语音 Coding”：免跳转直接口述写代码，支持中英混打与工位“气声”识别",
+          "body": "量子位报道，字节跳动豆包输入法完成新一轮升级，主打“语音 Coding”体验：开发者无需跳转到其他应用，即可在当前输入框中直接口述需求或代码相关内容；新版本支持中英文混打，适配编程场景中中文描述夹杂英文术语的说法习惯，并能识别开放办公工位上压低音量的“气声”说话。这一升级把语音输入与 Vibe Coding 结合，降低了向编码 Agent 下达长指令的门槛。该文位列量子位当日头条第 7。",
+          "insight": "当编码主要变成“给 Agent 下指令”，输入效率本身成为生产力瓶颈，语音与输入法正成为 AI Coding 工具链中被低估的新入口。",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/519374.html"
+        }
+      ]
+    },
+    {
+      "key": "report",
+      "title": "📊 深度报告与论文",
+      "items": [
+        {
+          "title": "📄 论文 | RSIBench：AI Agent 能否改进自己的 Harness？首个检验“递归自我改进”近端路径的基准",
+          "body": "由 Kelsey Allen、Wenhu Chen 等数十位研究者联合发布的 arXiv 论文提出 RSIBench，用以检验 Agent 能否改进自身的 Harness。设定中模型权重保持不变，Agent 每一轮基于任务轨迹修改开源 Pi Harness，若修订在训练任务上提升表现即替换当前版本，再用新 Harness 解题并提出下一轮修订。与多数既有工作不同，论文在留出任务上评估最终 Harness，以检验收益是否泛化，并分析哪些 Harness 改动真正有效。作者认为演化 Harness 是近期实现递归自我改进循环的现实路径。",
+          "insight": "“不改权重、只改脚手架”的自我改进已可被量化评测，企业 Agent 平台的 Harness 版本管理与回归测试将变得和模型选型同等重要。",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.41450"
+        },
+        {
+          "title": "📄 论文 | 网约车里的个人 AI Agent：对司机越“忠诚”、越自主，整体福利反而可能下降",
+          "body": "arXiv 新论文研究个人 AI Agent 替司机接单或拒单的网约车市场：每个订单只派给一名空闲司机，被拒即流失，因此一位司机的拒单会减少其他司机获得的订单。Agent 在司机与平台效用间加权（对齐度），并自主决定一部分订单无需确认（自主度）。结论显示：按比例抽成时，社会福利随对齐度呈单峰分布，最大化司机收入的 Agent 并非完全忠诚，但每个司机都更偏好忠诚的 Agent；当 Agent 比人更挑剔时，更高自主度会降低福利与乘客剩余，单个司机采用 Agent 有利、整个车队收入却下降。",
+          "insight": "当市场两端都由 Agent 代理决策，局部最优会演变成系统性“无政府代价”，平台企业需要从机制设计层面为 Agent 经济设定规则。",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.41029"
+        },
+        {
+          "title": "🇨🇳 行业报告 | 中国互联网协会《数据智能体研究报告（2026）》：产业从“模型竞赛”转向“智能体落地竞赛”",
+          "body": "中国互联网协会人工智能工作委员会联合中国信通院工业互联网与物联网研究所、鹏城实验室等四十余家单位发布《数据智能体研究报告（2026）》。报告将数据智能体定义为“能使用工具、持续完成数据任务的数字员工”，与 BI、RPA、NL2SQL、通用大模型区分的关键在于能否形成“感知—规划—执行—验证—反馈”闭环；提出 L0 固定指令工具到 L5 首席数据官的六级成熟度，以及包含业务语义对齐、长时记忆进化、独立安全控制等七模块参考架构，强调决定智能体能否进核心业务的是对业务本体、口径与规则的理解。",
+          "insight": "六级成熟度为企业评估数据 Agent 项目提供了可对标的标尺，多数企业现实目标应是稳到 L2–L3 局部到端到端闭环，而非一步追求全自主。",
+          "source": "中国互联网协会（搜狐转载）",
+          "url": "https://www.sohu.com/a/1118103991_121124366"
+        },
+        {
+          "title": "🇨🇳 研究报告 | 中国信通院发布《智能物联网技术与应用研究报告（2026年）》：AI 进入物理世界的关键载体",
+          "body": "中国信通院工业互联网与物联网研究所 12 月 25 日正式发布《智能物联网技术与应用研究报告（2026年）》。报告梳理物联网从物品识别、感知互联到泛在连接的演进脉络，从智能嵌入、能力协同、反馈闭环三方面阐释智能物联网内涵，并分析关键技术、典型应用与产业链布局。报告指出，随着端侧算力、基础模型与智能体技术加快发展，智能能力正融入感知、联网与服务各环节，推动设备从采集数据走向理解现场、系统从传递信息走向协同完成任务。",
+          "insight": "端侧模型与智能体正把物联网从“连接网络”改造成“行动网络”，制造、能源等重资产行业的 AI 落地将越来越多以 AIoT 形态出现。",
+          "source": "新浪财经（财联社）",
+          "url": "https://finance.sina.cn/2026-12-25/detail-inkfikuw0911122.d.html"
+        }
+      ]
+    }
+  ],
+  "closing": [
+    "本期最强信号来自监管与司法：荷兰法院以旁观者隐私为由禁售 Meta 智能眼镜，Meta 版权诉讼中员工“把流量从出版商引走”的内部讨论被公开，开源阵营也开始在华盛顿组织游说。AI 的规则正在由法庭和政策博弈同步书写，企业需要把合规从事后应对前移到产品设计阶段。",
+    "产业格局方面，黄仁勋宣布 Nvidia 将成为前沿模型公司，特斯拉则通过收购埃马克部分资产向人形机器人上游精密制造延伸。算力供应商与模型厂商、软件公司与制造设备商之间的边界都在被打破，垂直整合成为头部玩家锁定优势的共同选择。",
+    "企业落地层面，Deployed 的复盘提醒行业：真正在自有业务跑 Agent 并公布结果的公司仍是少数，成果集中在窄任务。Cognition 的真实会话实验、Infor 的问责链实践与中国互联网协会的六级成熟度模型指向同一结论——Agent 的价值取决于可度量的流程、可追溯的授权和对业务规则的理解，而不只是模型分数。"
+  ],
+  "audit": {
+    "tieluFourScan": "铁律 4 全球 M&A/战略合作/大厂动向扫描（2026-12-26 执行）：检索 OpenAI partnership/JV/acquisition、Anthropic Accenture/Deloitte/consulting、AI consulting services launch enterprise、site:reuters.com / bloomberg.com AI acquisition、OpenAI Anthropic 进军咨询 收购。结果：(1) OpenAI/Anthropic 向合作方出售未发布模型访问权（Axios/Reuters 12-21）与 Voyager 条目同事件，已于前期发布，跳过；(2) Anthropic 无新收购/合资公告；Accenture 今日无新合作或收并购公告（仅榜单类文章）；(3) 德勤 × AWS 驻场工程师合作纳入企业级板块；(4) 大厂动向：Nvidia 宣布转型前沿模型公司、特斯拉获批收购 EMAG 部分资产、荷兰法院禁售 Meta 眼镜，均纳入热点板块；(5) Bloomberg OpenAI 暂停/恢复 EIM-1、Palo Alto 收购 Terra 已发布过，跳过。备注：热点板块国际一手源按严格名单计 Reuters、The Verge 2 条，另计 Semafor 独家原创报道为国际一手源；Nvidia 条目一手源为 No Priors 播客，引用 vectorwire 转述。Antinuous 弃用 Anthropic、Claude Defense Access 等与已发布 #deClaude/Opus 5.6 护栏事件同源，未入选。"
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-29",
+  "title": "AI 日报 · 2026-12-29",
+  "sections": [
+    {
+      "key": "news",
+      "title": "🔥 AI 热点新闻",
+      "items": [
+        {
+          "title": "📜 监管政策 | 特朗普拒签但放行《出口管制现代化法案》，AI 芯片对华新管制 1 月 1 日成法",
+          "body": "国会一致通过的《2026 出口管制现代化法案》（从国防授权法案中拆分出来单独表决）进一步收紧中国获取先进 AI 芯片的渠道。特朗普 12 月 27-28 日在社交媒体上表示不会签署，称该法案将“损害”美中关系，并曾警告共和党人此举会让台海冲突“不可避免”，但他同时表示将让法案在不签字的情况下自动生效。据 AP 报道，新的芯片出口管制将于 1 月 1 日正式成为法律，Nvidia 等厂商对华供货空间将被进一步压缩。",
+          "insight": "出口管制从行政命令走向成文法，跨国企业的 AI 算力供应链规划需按“长期刚性约束”重新评估，而非等待政策摇摆。",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+        },
+        {
+          "title": "📜 监管政策 | 中国《人工智能法（草案）》提请全国人大常委会初审，81 条确立分级监管",
+          "body": "据 Reuters 援引新华社报道，中国《人工智能法（草案）》于 12 月 28 日提请十四届全国人大常委会会议进行第一次审议。草案共 81 条，将产业发展促进与全生命周期安全责任并列，提出分级分类监管框架，并对关键领域与重点场景设置专门规则。这是中国首部综合性 AI 立法进入正式立法程序，与美国的“去监管”取向和欧盟 AI Act 形成三方路径分化。",
+          "insight": "在华运营的跨国企业需提前梳理 AI 系统的分级归属与安全责任链，合规将从“备案制”走向“法定义务”。",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/technology/china-submits-draft-ai-bill-top-legislature-first-review-xinhua-reports-2026-12-28/"
+        },
+        {
+          "title": "🌍 行业动向 | Claude Desktop 隐藏设备检测被扒出，Anthropic 承认用于打击账号转售并已关闭",
+          "body": "一名账号被封的开发者拆解 Claude 桌面端（Windows / Mac）后发现内置一段隐藏的设备检测模块，相关帖子以“Anthropic engineer confirms putting a trojan in Claude Desktop”为题登上 Hacker News 当日第一（2700+ 分），社区还出现了自查工具。Anthropic Claude Code 团队成员 Addy Osmani 确认，该功能仅在部分桌面账号上测试，目的是识别虚假账号与转售行为，“不会读取你的聊天内容，测试已经关闭”。",
+          "insight": "AI 客户端正在成为企业终端上的高权限软件，采购方需把厂商端侧遥测与反滥用机制纳入安全评审清单。",
+          "source": "MadRobot",
+          "url": "https://madrobot.blog/2026/12/28/claude-desktop-hidden-device-check-test/"
+        },
+        {
+          "title": "💰 融资 | FT：AI 基建举债狂潮下违约保险成本创纪录，Oracle、Meta、Nvidia CDS 齐创新高",
+          "body": "《金融时报》12 月 27 日报道，主要 AI 基础设施公司的信用违约互换（CDS）价格升至历史高位：为 Oracle 债务投保的年化成本 12 月一度超过 4.2%，Meta 与 Nvidia 的五年期 CDS 分别升至 108 和 101 个基点，SpaceX 同创纪录，软银则达到 2009 年以来最高。投资者对数据中心资本开支大量依赖举债融资的担忧正在加剧，针对 AI 敞口的对冲需求大幅上升。",
+          "insight": "信用市场已开始为 AI 资本开支定价风险，2027 年企业 AI 预算审批会更看重可量化回报而非规模叙事。",
+          "source": "Financial Times",
+          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de"
+        },
+        {
+          "title": "🔬 技术突破 | 【进展】OpenAI 连发 8 篇论文宣称完整证明 BSD 猜想，解题范围超出千禧年原题",
+          "body": "OpenAI 于 12 月 27 日在 GitHub 公开 8 篇共约 2478 页的稿件及可机器检验的代码，宣称证明了数域上阿贝尔簇的 Birch–Swinnerton-Dyer（BSD）猜想，覆盖范围超过克雷研究所千禧年难题的原始表述。此前 OpenAI 已发布 BSD 秩情形的模型生成证明，MIT 数学家已托管弱 BSD 的 Lean 证明验证文件；但对最新这批稿件，目前尚无外部独立的完整形式化核验，数学界此前也公开要求相关成果“出示证据”。",
+          "insight": "AI 在顶级数学问题上的产出已从“辅助”走向“主张原创”，同行验证机制将成为 AI 科研可信度的关键瓶颈。",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/519877.html"
+        }
+      ]
+    },
+    {
+      "key": "enterprise",
+      "title": "🏢 企业级 AI 实践",
+      "items": [
+        {
+          "title": "🌍 行业动向 | 麦肯锡：2027 年 AI 生产力差距或进一步拉大，仅部署工具远远不够",
+          "body": "麦肯锡最新报告指出，单纯部署 AI 工具已难以带来实质性的生产力提升，企业之间的“AI 生产力鸿沟”可能在 2027 年继续扩大。调研显示，约 25% 的企业领导者观察到生产力加速提升，但也有约 30% 反映生产力不升反降。报告认为，差距的根源在于流程重构、组织协同与数据基础，而非模型或工具本身的采购，落后者可能在竞争中持续失分。",
+          "insight": "AI 项目的价值衡量应从“采用率”转向“流程级产出”，咨询与集成服务的重心将进一步转到运营模式改造。",
+          "source": "The Economic Times",
+          "url": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/ai-tools-alone-are-failing-companies-as-productivity-gains-widen-sharply/137095518"
+        },
+        {
+          "title": "🌍 行业动向 | 韩国政府“全民 AI”免费服务错误频出，官方宣布“全力”修复",
+          "body": "Reuters 12 月 28 日报道，韩国政府支持推出的免费人工智能服务“AI for All”上线后用户频繁报告错误，一位高级官员表示政府正在“全力以赴”修复问题。该服务是韩国推动本土 AI 能力与全民普及的重要举措，上线初期即暴露出的质量问题引发舆论关注，也让外界重新审视由政府主导、快速推向大规模公众用户的 AI 服务在测试、评估与运维保障上的准备是否充分。",
+          "insight": "面向海量用户的 AI 服务上线前的评测与灰度体系不可省略，公共部门与大型企业在规模化交付上面临同样的工程挑战。",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/business/media-telecom/south-korea-mounts-all-out-efforts-fix-errors-homegrown-ai-service-2026-12-28/"
+        },
+        {
+          "title": "🛡️ 金融风控 | Reuters 解读：AI 放大金融机构网络风险，消费者将受到哪些影响",
+          "body": "Reuters 12 月 28 日发布解读文章指出，人工智能的快速发展让黑客获得了识别和利用软件及计算机系统漏洞的新工具，金融机构首当其冲。文章梳理了 AI 驱动的攻击如何提高银行、支付等机构的防御压力，以及监管机构和行业正在采取的应对措施，并讨论这些风险最终可能如何传导到普通消费者的账户安全与服务连续性上，是年末金融业 AI 安全议题的集中复盘。",
+          "insight": "金融业在推进 AI 落地的同时，必须把 AI 驱动的攻防能力纳入同一张风险预算，安全投入将成为 AI 项目的标配成本。",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/legal/government/ai-raises-cyber-risks-financial-firms-what-does-it-mean-consumers-2026-12-28/"
+        },
+        {
+          "title": "🇨🇳 中国落地 | 联想擎天发布敦煌城市超级智能体，以统一多模态入口承载城市服务",
+          "body": "据 36 氪报道，联想擎天发布面向敦煌的城市超级智能体，以统一的多模态交互入口整合城市服务。其整体架构分为三层：底层为算力基础设施；中间层负责算力的加工、治理与分发，把算力转化为可高效输出的词元；上层为 AI 应用体系，包括面向政企的擎天智能体解决方案，以及面向商业客户的百应“智能体即服务”和“词元即服务”。这是国内厂商将城市级政企场景打包为智能体平台交付的又一案例。",
+          "insight": "“算力—词元—智能体”一体化交付正成为国内政企 AI 项目的主流形态，竞争焦点从模型转向端到端运营能力。",
+          "source": "36氪",
+          "url": "https://m.36kr.com/p/4083749704116616"
+        }
+      ]
+    },
+    {
+      "key": "coding",
+      "title": "💻 AI Coding 动态",
+      "items": [
+        {
+          "title": "🔐 安全事件 | Mistral 披露 Vibe 沙盒遭入侵，客户代码与密钥或已暴露，要求用户轮换凭据",
+          "body": "法国 AI 公司 Mistral 通知客户，攻击者访问了其 AI 编程产品 Vibe 的部分沙盒环境，受影响的是 2026 年 11 月 3 日至 4 日创建的沙盒，其中可能存有客户源代码、上传文件、会话历史以及存储的密钥。Mistral 表示目前“无法准确确认当时存在哪些数据”，已要求相关用户立即轮换凭据。这是今年针对 AI 编程云端执行环境的又一起重大安全事件。",
+          "insight": "云端 Coding Agent 沙盒正成为攻击者的高价值目标，企业应坚持最小权限与短期凭据，避免把长期密钥交给托管 Agent 环境。",
+          "source": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+        },
+        {
+          "title": "📊 市场格局 | AI 编程助手份额五维测量：Claude Code 调研领跑、Codex 三倍增长、Copilot 下滑",
+          "body": "Memeburn 用五种口径测算了 2026 年 AI 编程助手的市场份额，结论是 Claude Code 在开发者调研中领跑，OpenAI Codex 用量增长约三倍，GitHub Copilot 份额出现下滑。同时行业格局全年剧烈重组：Cursor 已更名为 Grok Build，Windsurf 变为 Devin Desktop，Gemini CLI 的免费额度并入 Antigravity CLI，各家工具几乎都上线了后台/云端 Agent 能力。",
+          "insight": "编程工具已进入“Agent 平台”整合期，企业选型应关注可替换性与多模型支持，避免被单一工具链锁定。",
+          "source": "Memeburn",
+          "url": "https://memeburn.com/ai-coding-assistant-market-share/"
+        },
+        {
+          "title": "⭐ GitHub 趋势 | 红队自主黑客 Agent Decepticon 单日新增 1500+ Star，Agent 工具链霸榜 Trending",
+          "body": "GitHub 今日 Trending 中，定位为“红队自主黑客 Agent”的开源项目 Decepticon 累计约 2.8 万 Star，单日新增 1547 个。同榜还有把需求变成 2D 游戏美术乃至可玩游戏的 agent-sprite-forge（单日 +1490）、将 PDF/Office 文档转为 LLM 可用 Markdown/JSON 的 MinerU（单日 +1076），以及在云端部署真机供 Agent 使用的 lusor 等，面向 Claude Code、Codex 的技能包和 Agent 基础设施占据了榜单大半。",
+          "insight": "攻击型 Agent 开源化门槛持续降低，安全团队需要用同等级别的自动化红队工具来验证自身防线。",
+          "source": "GitHub Trending",
+          "url": "https://github.com/BitterSecurity/Decepticon"
+        },
+        {
+          "title": "🔬 论文 | Agent 越多代码越差？UT Austin 提出 CoCoder：按依赖图决定是否拆分子 Agent",
+          "body": "UT Austin 等团队的新研究重提“布鲁克斯定律”：在 CodeProjectEval 上，使用 Claude Sonnet 4.6 的 Claude Code Agent Teams 模式虽然比单 Agent 快 2.26 倍，测试通过率却只有 29.6%，低于单个 Agent，原因是主 Agent 凭隐式推理拆分任务，紧耦合文件被拆散后接口对不上。CoCoder 改为显式构建代码依赖图，按图的层级递归分配子 Agent，让“该拆什么、该留什么”变得可见、可复现。",
+          "insight": "多 Agent 编程的瓶颈在于任务拆分质量而非并行数量，工程团队应把架构依赖显式化后再交给 Agent 并行。",
+          "source": "网易订阅",
+          "url": "https://www.163.com/dy/article/LF82VQ340511AQHO.html"
+        }
+      ]
+    },
+    {
+      "key": "report",
+      "title": "📊 深度报告与论文",
+      "items": [
+        {
+          "title": "🔬 安全研究 | 用“猜词能力”给 AI 研发限速？OpenAI 力推困惑度指标，METR 发现明显盲点",
+          "body": "OpenAI 首席科学家 Jakub Pachocki 在 11 月提出用困惑度（perplexity，即模型预测下一段文本的能力）来为前沿 AI 研发“限速”，此后该指标迅速成为 AI 安全领域最热也最易被误解的概念。TechCrunch 梳理指出，METR 的初步分析发现 GPT-4o 与 o1 背后的基础模型在第一阶段训练结束时困惑度完全相同，但两者推理能力差异显著，说明单一困惑度难以刻画真实能力跃迁。",
+          "insight": "前沿模型治理需要多维能力指标组合，企业在采纳厂商安全承诺时也应关注其度量方法本身的有效性。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+        },
+        {
+          "title": "📈 数据洞察 | Epoch AI：Nvidia AI 芯片已占全球 EUV 光刻产能 6–9%，2023 年仅约 1%",
+          "body": "Epoch AI 最新数据洞察估算了生产 Nvidia 旗舰 AI 芯片所需的 EUV 光刻曝光量占全球 EUV 产能的比例，时间覆盖 2023 年至 2027 年中，并拆分为逻辑裸片与高带宽内存（HBM）两部分。结果显示，这一比例已从 2023 年的约 1% 升至 6%–9%，并给出了 5%–95% 分位的不确定区间。该研究在 Hacker News 获得 400+ 分热议，被视为 AI 算力扩张开始实质性挤占先进制程产能的量化证据。",
+          "insight": "AI 芯片对先进制程与 HBM 的挤占将传导至整个半导体供应链，2027 年算力与终端芯片的成本与交期都需提前锁定。",
+          "source": "Epoch AI",
+          "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+        },
+        {
+          "title": "📊 行业报告 | 麦肯锡《2027 电商五大趋势》：在部分平台上，AI 智能体购物量将超过人类",
+          "body": "麦肯锡 12 月 27 日发布《Five ecommerce trends in 2027: How agentic AI will reshape the way we shop》，认为代理式 AI 将重塑购物方式：AI 智能体会代替消费者完成搜索、比价与下单，在部分平台上由智能体发起的购物行为将超过人类买家。报告提示品牌与零售商需要为“面向智能体的商品信息、定价与支付接口”做准备，否则将在智能体决策链路中失去曝光。",
+          "insight": "零售快消企业需尽快把商品数据、营销与交易接口改造为“Agent 可读可调用”，这将是 2027 年数字化投入的新重点。",
+          "source": "EconoTimes",
+          "url": "https://econotimes.com/McKinsey-sees-AI-agents-overtaking-shoppers-on-some-platforms-1790116"
+        },
+        {
+          "title": "📄 论文 | 南京大学 × 华为诺亚：AI 智能体从零开发 EDA 工具，14 组测试 PPA 全面超越商业流程",
+          "body": "南京大学与华为诺亚方舟实验室 12 月 21 日在 arXiv 提交论文，让 GPT-6.3-Astra 在没有现成物理设计引擎、参考实现和人工技能手册的环境中，独立编写 C++ 布局布线工具。在 7 种 RISC-V 设计、45nm 与 7nm 两种工艺共 14 组组合中，AI 工具在全部 5 项 PPA 指标上均优于开源 OpenROAD 与一套领先商业 EDA 流程；14 组布局全部通过等价性检查，12 组满足建立时间约束，商业流程为 10 组，OpenROAD 仅 1 组。",
+          "insight": "Agent 自主开发专业工业软件已出现可量化的超越案例，芯片设计等高门槛工程软件领域的竞争格局可能被改写。",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/047/142.htm"
+        }
+      ]
+    }
+  ],
+  "closing": [
+    "年末最后一周，监管成为全球 AI 的主线：美国芯片出口管制以成文法形式在 1 月 1 日落地，中国《人工智能法（草案）》进入全国人大常委会初审，两国路径的分化将直接影响跨国企业 2027 年的算力采购与合规架构设计。",
+    "资本与信任同时承压。FT 披露 AI 基建企业违约保险成本创下纪录，Epoch AI 量化出 Nvidia 已吃掉全球 6–9% 的 EUV 产能；而 Claude Desktop 隐藏检测风波与 Mistral Vibe 沙盒入侵，则提醒企业 AI 客户端与云端 Agent 环境已是新的安全暴露面。",
+    "落地层面，麦肯锡警告 AI 生产力鸿沟可能继续扩大，多 Agent 编程研究也显示并行不等于高效。下一阶段的胜负手在流程重构、依赖显式化与面向 Agent 的数据接口，而不是工具数量本身。"
+  ],
+  "audit": {
+    "tieluFourScan": "铁律 4 全球 M&A/战略合作/大厂动向扫描（2026-12-29 执行）：已检索 OpenAI/Anthropic 企业服务、咨询合资与收购（含 Anthropic S-1/A、Ode/Blackstone 合资、PE 收购 AI 咨询公司等），过去 24-48 小时内无新增重大合作或收并购公告；相关历史事件（SAP-Pigment、Cohere-Aleph Alpha、Nvidia-Hugging Face 欧盟审查等）已于 12-28 前发布，按铁律 6 不重复。今日大厂动向以监管（美出口管制法、中国 AI 法草案）与安全事件（Claude Desktop、Mistral Vibe）为主。Reuters 搜索可用，Bloomberg site 搜索 fetch failed。"
+  }
+}

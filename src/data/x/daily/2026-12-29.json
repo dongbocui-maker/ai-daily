@@ -1,0 +1,226 @@
+{
+  "date": "2026-12-29",
+  "title": "Builder Signals · 2026-12-29",
+  "generatedAt": "2026-12-28T23:00:17.538Z",
+  "feedGeneratedAt": "2026-12-28T06:37:14.102Z",
+  "summary": "Follow Builders 今日捕捉到 15 条 X 动态、1 集播客、0 篇博客；本站精选 6 条高信号内容。",
+  "stats": {
+    "xBuilders": 8,
+    "totalTweets": 15,
+    "selectedXTweets": 5,
+    "podcastEpisodes": 1,
+    "blogPosts": 0,
+    "selectedItems": 6
+  },
+  "featured": [
+    {
+      "id": "digest-x-0-QWFyb24gTG",
+      "kind": "x",
+      "source": "X",
+      "sourceName": "Aaron Levie",
+      "handle": "levie",
+      "title": "Aaron Levie · Box CEO",
+      "summaryEn": "Box CEO Aaron Levie describes an \"agent bitter lesson\": the half-life of the scaffolding you build to make agents effective is unlike anything seen in tech before. Every 3-6 months, new model capabilities obliterate the need for many crutches, so agent architectures change fundamentally. Two years ago the work was constraining agents to do exactly what you wanted; today the goal is the opposite — dramatically expanding what agents can do safely. His prescription: a highly flexible architecture and zero sentimental…",
+      "insightZh": "Box CEO Aaron Levie 提出「Agent 版苦涩教训」：你为让 Agent 好用而搭的脚手架，半衰期短得前所未有——模型能力每 3-6 个月就会让很多「拐杖」变得多余，Agent 架构随之发生根本性变化。两年前大家主要在「约束」Agent 精确完成任务，如今方向正好相反，核心课题变成在安全前提下大幅扩展 Agent 能做的事。他的建议是：保持高度灵活的架构，对过往设计不留任何情感，模型一旦让某个组件变得不必要就立刻砍掉，哪怕它花了几个季度甚至几年去建，留着只会拖累 Agent 表现。",
+      "tags": [
+        "Agent",
+        "Research"
+      ],
+      "url": "https://x.com/levie/status/2137398295471509893",
+      "publishedAt": "2026-12-28T04:00:39.000Z",
+      "metrics": {
+        "likes": 337,
+        "retweets": 21,
+        "replies": 70,
+        "score": 561
+      }
+    },
+    {
+      "id": "digest-x-1-U3d5eCDCty",
+      "kind": "x",
+      "source": "X",
+      "sourceName": "Swyx",
+      "handle": "swyx",
+      "title": "Swyx · Latent Space / AI Engineer / Cognition",
+      "summaryEn": "Swyx (Latent Space, AI Engineer) highlighted that Hacker News' single-box architecture has been completely unchanged for 10 years and now handles 70M visits a day from humans and agents: an Intel Xeon E5-2637 v4 @ 3.5GHz, FreeBSD/SMP with 2 packages x 4 cores x 2 hardware threads, mirrored SSDs for data and mirrored magnetic disks for logs (UFS). A sharp reminder of how far a simple architecture can go.",
+      "insightZh": "Latent Space 主理人 Swyx 晒出 Hacker News 的基础设施：单机架构十年未变，如今每天承载 7000 万次访问——访客既有人类也有 Agent。硬件是 Intel Xeon E5-2637 v4（3.5GHz）、FreeBSD/SMP 双路 4 核 8 线程，数据放在镜像 SSD、日志放镜像机械盘（UFS）。在人人谈分布式与 GPU 集群的当下，这是对「简单架构」的一次有力提醒。",
+      "tags": [
+        "Agent"
+      ],
+      "url": "https://x.com/swyx/status/2137315027711643712",
+      "publishedAt": "2026-12-27T22:29:46.000Z",
+      "metrics": {
+        "likes": 153,
+        "retweets": 6,
+        "replies": 123,
+        "score": 423
+      }
+    },
+    {
+      "id": "digest-podcast-0-VW5zdXBlcn",
+      "kind": "podcast",
+      "source": "Podcast",
+      "sourceName": "Unsupervised Learning",
+      "title": "Ep 100: The State of Compute With Sail CEO Neil Movva",
+      "summaryEn": "Compute is not fungible. Sail CEO Neil Movva argues inference will be an economics game, with the majority running on non-NVIDIA chips by 2028, and that startups win by sourcing different megawatts and different chips for efficiency rather than trying to match Anthropic on revenue per megawatt. Speaking with Redpoint's Jacob Efron and Renee Shah, Movva says new large data centers near population centers are getting hard to approve after the midterms, pushing the industry toward modular, remote sites. Roughly 20% of NVIDIA chip demand vanished overnight, yet three-year contract asking rates have not dropped and prices keep rising. Compute deals run on late-night WhatsApp, up to five layers of brokers, and routine delivery slips; Sail bakes 2-3 months of delay into every cluster, and a delayed lab forced into the emergency market can pay 2-3x and burn through its seed check. He takes the…",
+      "insightZh": "算力不是可互换的商品——Sail CEO Neil Movva 认为推理将是一场经济学游戏，到 2028 年大部分推理会跑在非 NVIDIA 芯片上，初创公司的机会在于用「不同的兆瓦、不同的芯片」做效率，而非与 Anthropic 拼单位兆瓦收入。 Redpoint 的 Jacob Efron 与 Renee Shah 对话 Sail 创始人 Neil Movva，盘点算力市场现状。他指出中期选举后大型数据中心在人口密集区越来越难获批，行业转向模块化、边缘化选址；NVIDIA 芯片约 20% 需求一夜消失，但从三年期合约报价看价格尚未下降，反而仍在上涨。算力交易高度非标：深夜 WhatsApp、多达五层的中介、交付延迟普遍（他们默认给每个集群预留 2-3 个月延迟），一旦延期只能去应急市场以 2-3 倍价格采购，足以烧光一家新实验室的种子轮。 他对 TSMC 唱反调：芯片性能提升很多来自架构而非制程，把现代设计「回移植」到较老制程，单位功耗性能只差约 2 倍，可用更充裕的供给弥补；同理，美国电网有大量分散在各地的兆瓦级电力，与其建 1GW 单体园区，不如部署上千个 1MW 站点。他认为 NVIDIA 刻意压低价格、把约一半算力分给长尾 Neocloud，为 AMD、Intel、Trainium、TPU 等替代芯片争取了时间；他看空纯 SRAM 路线，指出 Cerebras 的瓶颈在片外带宽和流水线并行，而 OpenAI「Jalapeno」芯片的关键是机架级 scale-up 网络（Broadcom 功劳被低估），AI 辅助芯片设计「过去被高估、未来被低估」。 其他观点：芯片可按 FLOPS、内存带宽、scale-up 网络三轴评估，推理应解耦，用各有所长的「偏科」芯片拼成马赛克；他不做 post-training as a service，因为不想为别人预训练模型的质量负责，且模型生命周期仅 2-3 个月；CoreWeave、Nebius 被低估，小型 Neocloud 面临交易对手违约风险；推理可靠性难在 GPU 机架功率密度从 20kW 涨到 200kW，可靠分布…",
+      "tags": [
+        "Claude",
+        "OpenAI",
+        "Product",
+        "Eval"
+      ],
+      "url": "https://www.youtube.com/@RedpointAI",
+      "publishedAt": "2026-12-17T13:55:47.000Z",
+      "handle": ""
+    }
+  ],
+  "sections": [
+    {
+      "key": "x",
+      "label": "X Signals",
+      "description": "来自 builders / founders / researchers 的实时短信号。",
+      "items": [
+        {
+          "id": "digest-x-0-QWFyb24gTG",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Aaron Levie",
+          "handle": "levie",
+          "title": "Aaron Levie · Box CEO",
+          "summaryEn": "Box CEO Aaron Levie describes an \"agent bitter lesson\": the half-life of the scaffolding you build to make agents effective is unlike anything seen in tech before. Every 3-6 months, new model capabilities obliterate the need for many crutches, so agent architectures change fundamentally. Two years ago the work was constraining agents to do exactly what you wanted; today the goal is the opposite — dramatically expanding what agents can do safely. His prescription: a highly flexible architecture and zero sentimental…",
+          "insightZh": "Box CEO Aaron Levie 提出「Agent 版苦涩教训」：你为让 Agent 好用而搭的脚手架，半衰期短得前所未有——模型能力每 3-6 个月就会让很多「拐杖」变得多余，Agent 架构随之发生根本性变化。两年前大家主要在「约束」Agent 精确完成任务，如今方向正好相反，核心课题变成在安全前提下大幅扩展 Agent 能做的事。他的建议是：保持高度灵活的架构，对过往设计不留任何情感，模型一旦让某个组件变得不必要就立刻砍掉，哪怕它花了几个季度甚至几年去建，留着只会拖累 Agent 表现。",
+          "tags": [
+            "Agent",
+            "Research"
+          ],
+          "url": "https://x.com/levie/status/2137398295471509893",
+          "publishedAt": "2026-12-28T04:00:39.000Z",
+          "metrics": {
+            "likes": 337,
+            "retweets": 21,
+            "replies": 70,
+            "score": 561
+          }
+        },
+        {
+          "id": "digest-x-1-U3d5eCDCty",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Swyx",
+          "handle": "swyx",
+          "title": "Swyx · Latent Space / AI Engineer / Cognition",
+          "summaryEn": "Swyx (Latent Space, AI Engineer) highlighted that Hacker News' single-box architecture has been completely unchanged for 10 years and now handles 70M visits a day from humans and agents: an Intel Xeon E5-2637 v4 @ 3.5GHz, FreeBSD/SMP with 2 packages x 4 cores x 2 hardware threads, mirrored SSDs for data and mirrored magnetic disks for logs (UFS). A sharp reminder of how far a simple architecture can go.",
+          "insightZh": "Latent Space 主理人 Swyx 晒出 Hacker News 的基础设施：单机架构十年未变，如今每天承载 7000 万次访问——访客既有人类也有 Agent。硬件是 Intel Xeon E5-2637 v4（3.5GHz）、FreeBSD/SMP 双路 4 核 8 线程，数据放在镜像 SSD、日志放镜像机械盘（UFS）。在人人谈分布式与 GPU 集群的当下，这是对「简单架构」的一次有力提醒。",
+          "tags": [
+            "Agent"
+          ],
+          "url": "https://x.com/swyx/status/2137315027711643712",
+          "publishedAt": "2026-12-27T22:29:46.000Z",
+          "metrics": {
+            "likes": 153,
+            "retweets": 6,
+            "replies": 123,
+            "score": 423
+          }
+        },
+        {
+          "id": "digest-x-2-UGV0ZXIgWW",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Peter Yang",
+          "handle": "petergyang",
+          "title": "Peter Yang · AI 教程与访谈创作者",
+          "summaryEn": "AI tutorials creator Peter Yang says Claude Projects is great for coding apps and games because you can work on multiple features at once, but he's less sure about it for knowledge work, where he often wants to go deep on a single thread. He's also building a Kyoto-themed game level while traveling in Japan, and pushed back on Reddit gamers who insist AI can't create anything good.",
+          "insightZh": "AI 教程创作者 Peter Yang 评价 Claude Projects：做应用和游戏开发很好用，因为可以同时推进多个功能；但用于知识类工作他不太确定，因为那类工作他往往想在单一线程里深挖。他还在日本京都边旅行边用 AI 搭一个「京都」游戏关卡，并吐槽 Reddit 上坚称「AI 做不出好东西」的玩家群体处于否认状态。",
+          "tags": [
+            "Claude",
+            "Coding",
+            "Product"
+          ],
+          "url": "https://x.com/petergyang/status/2137393998381953215",
+          "publishedAt": "2026-12-28T03:43:34.000Z",
+          "metrics": {
+            "likes": 81,
+            "retweets": 1,
+            "replies": 32,
+            "score": 149
+          }
+        },
+        {
+          "id": "digest-x-3-R3VpbGxlcm",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Guillermo Rauch",
+          "handle": "rauchg",
+          "title": "Guillermo Rauch · Vercel CEO",
+          "summaryEn": "Vercel CEO Guillermo Rauch teased that Vercel's 2027 product lineup is \"mouth-watering\" — some things users have been longing for and some that will surprise them. No details yet; worth watching for the announcements.",
+          "insightZh": "Vercel CEO Guillermo Rauch 预告 Vercel 2027 年产品线「令人垂涎」：既有用户期待已久的功能，也有会带来惊喜的新东西。具体内容尚未披露，值得关注后续发布。",
+          "tags": [
+            "Product"
+          ],
+          "url": "https://x.com/rauchg/status/2137429404385182045",
+          "publishedAt": "2026-12-28T06:04:16.000Z",
+          "metrics": {
+            "likes": 107,
+            "retweets": 3,
+            "replies": 30,
+            "score": 179
+          }
+        },
+        {
+          "id": "digest-x-4-WmFyYSBaaG",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Zara Zhang",
+          "handle": "zarazhangrui",
+          "title": "Zara Zhang · Builder / 内容创作者",
+          "summaryEn": "Builder Zara Zhang shared a complete walkthrough of how she updated her portfolio, aimed at people refreshing theirs over the holidays, and recorded a Japanese-language video showing a cute, practical dashboard she built with Muse.",
+          "insightZh": "Builder Zara Zhang 分享了假期更新个人作品集的完整流程演示，并用日语录制了一段视频，介绍她用 Muse 做的一个既可爱又实用的仪表盘。",
+          "tags": [
+            "Coding"
+          ],
+          "url": "https://x.com/zarazhangrui/status/2137260966073315378",
+          "publishedAt": "2026-12-27T18:54:57.000Z",
+          "metrics": {
+            "likes": 80,
+            "retweets": 7,
+            "replies": 7,
+            "score": 122
+          }
+        }
+      ]
+    },
+    {
+      "key": "podcast",
+      "label": "Podcasts",
+      "description": "长访谈与播客，适合判断技术路线和战略假设。",
+      "items": [
+        {
+          "id": "digest-podcast-0-VW5zdXBlcn",
+          "kind": "podcast",
+          "source": "Podcast",
+          "sourceName": "Unsupervised Learning",
+          "title": "Ep 100: The State of Compute With Sail CEO Neil Movva",
+          "summaryEn": "Compute is not fungible. Sail CEO Neil Movva argues inference will be an economics game, with the majority running on non-NVIDIA chips by 2028, and that startups win by sourcing different megawatts and different chips for efficiency rather than trying to match Anthropic on revenue per megawatt. Speaking with Redpoint's Jacob Efron and Renee Shah, Movva says new large data centers near population centers are getting hard to approve after the midterms, pushing the industry toward modular, remote sites. Roughly 20% of NVIDIA chip demand vanished overnight, yet three-year contract asking rates have not dropped and prices keep rising. Compute deals run on late-night WhatsApp, up to five layers of brokers, and routine delivery slips; Sail bakes 2-3 months of delay into every cluster, and a delayed lab forced into the emergency market can pay 2-3x and burn through its seed check. He takes the…",
+          "insightZh": "算力不是可互换的商品——Sail CEO Neil Movva 认为推理将是一场经济学游戏，到 2028 年大部分推理会跑在非 NVIDIA 芯片上，初创公司的机会在于用「不同的兆瓦、不同的芯片」做效率，而非与 Anthropic 拼单位兆瓦收入。 Redpoint 的 Jacob Efron 与 Renee Shah 对话 Sail 创始人 Neil Movva，盘点算力市场现状。他指出中期选举后大型数据中心在人口密集区越来越难获批，行业转向模块化、边缘化选址；NVIDIA 芯片约 20% 需求一夜消失，但从三年期合约报价看价格尚未下降，反而仍在上涨。算力交易高度非标：深夜 WhatsApp、多达五层的中介、交付延迟普遍（他们默认给每个集群预留 2-3 个月延迟），一旦延期只能去应急市场以 2-3 倍价格采购，足以烧光一家新实验室的种子轮。 他对 TSMC 唱反调：芯片性能提升很多来自架构而非制程，把现代设计「回移植」到较老制程，单位功耗性能只差约 2 倍，可用更充裕的供给弥补；同理，美国电网有大量分散在各地的兆瓦级电力，与其建 1GW 单体园区，不如部署上千个 1MW 站点。他认为 NVIDIA 刻意压低价格、把约一半算力分给长尾 Neocloud，为 AMD、Intel、Trainium、TPU 等替代芯片争取了时间；他看空纯 SRAM 路线，指出 Cerebras 的瓶颈在片外带宽和流水线并行，而 OpenAI「Jalapeno」芯片的关键是机架级 scale-up 网络（Broadcom 功劳被低估），AI 辅助芯片设计「过去被高估、未来被低估」。 其他观点：芯片可按 FLOPS、内存带宽、scale-up 网络三轴评估，推理应解耦，用各有所长的「偏科」芯片拼成马赛克；他不做 post-training as a service，因为不想为别人预训练模型的质量负责，且模型生命周期仅 2-3 个月；CoreWeave、Nebius 被低估，小型 Neocloud 面临交易对手违约风险；推理可靠性难在 GPU 机架功率密度从 20kW 涨到 200kW，可靠分布…",
+          "tags": [
+            "Claude",
+            "OpenAI",
+            "Product",
+            "Eval"
+          ],
+          "url": "https://www.youtube.com/@RedpointAI",
+          "publishedAt": "2026-12-17T13:55:47.000Z",
+          "handle": ""
+        }
+      ]
+    },
+    {
+      "key": "blog",
+      "label": "Blogs",
+      "description": "工程博客与长文，关注能力边界、复盘和落地经验。",
+      "items": []
+    }
+  ]
+}

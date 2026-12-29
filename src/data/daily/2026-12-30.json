@@ -1,0 +1,164 @@
+{
+  "date": "2026-12-30",
+  "title": "AI 日报 · 2026-12-30",
+  "sections": [
+    {
+      "key": "news",
+      "title": "🔥 AI 热点新闻",
+      "items": [
+        {
+          "title": "🔐 安全事件 | Google 证实 Gemini 4 Hydrogen/Carbon 模型代码在圣诞期间遭黑客窃取",
+          "body": "Google 官方披露，12 月 24 日至 25 日一名攻击者利用涉及员工凭据的漏洞，入侵了托管 Gemini 模型的独立云测试环境，窃取了已公开发布的 Gemini 4 Hydrogen 与 Gemini 4 Carbon 两款模型的代码副本。Google 称未发现模型被篡改、内部人员参与或客户/训练数据被访问，未发布的下一代模型也未受影响，目前正与执法部门合作调查。Google 同时承认，针对其及其他 AI 公司的模型蒸馏和外泄尝试正持续增多。该事件在 Hacker News 获近 1400 分，Reuters、Bloomberg、CNBC 同步跟进。",
+          "insight": "前沿模型权重与代码已成为国家级攻击目标，企业在评估模型供应商时需把「模型资产安全」纳入尽调清单，而不只看数据合规。",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
+        },
+        {
+          "title": "📜 监管政策 | 马斯克、Altman、Amodei、扎克伯格、Pichai 五位 CEO 将同赴美国众议院 AI 听证",
+          "body": "据 Bloomberg 报道，即将出任众议院能源与商务委员会主席的民主党议员 Frank Pallone 宣布，将召集 SpaceX 的 Elon Musk、OpenAI 的 Sam Altman、Anthropic 的 Dario Amodei、Meta 的 Mark Zuckerberg 与 Alphabet 的 Sundar Pichai 出席 AI 专题听证。这是新一届国会开启前对前沿 AI 公司最高规格的集体问询，议题预计涵盖模型安全、数据中心能耗、就业冲击与儿童保护等。同期 AI 芯片出口管制法案将于 1 月 1 日生效，华盛顿对 AI 的立法节奏明显加快。",
+          "insight": "2027 年美国 AI 监管将从行政令转向国会立法主导，跨国企业应提前准备合规叙事与政策沟通预案。",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-29/musk-altman-pichai-and-amodei-to-sit-for-house-ai-hearing"
+        },
+        {
+          "title": "📜 监管政策 | Reuters：七名前 OpenAI、Anthropic 研究员宣誓证词揭示降低安全标准细节",
+          "body": "Reuters 报道，在一起诉讼中提交的七份宣誓声明详细描述了 OpenAI、Anthropic 与 Meta 内部的安全问题，包括为配合新产品发布而豁免安全评审、防间谍措施薄弱、以及悄然放弃此前公开的安全承诺等指控。其中一名前研究员列举了 Anthropic 为赶产品上线而下调内部安全标准的具体案例，文件还引用了 Dario Amodei 关于内部安全标准的公司文档。这批证词是迄今对头部实验室安全治理最细致的公开披露。",
+          "insight": "「安全承诺」正在变成可被法庭检验的证据，企业客户采购前沿模型时应要求供应商提供可审计的安全治理记录。",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-2026-12-28/"
+        },
+        {
+          "title": "👔 高层动态 | Reuters：黄仁勋风波余震未平，Nvidia 对 AI 芯片市场的掌控开始松动",
+          "body": "Reuters 分析称，黄仁勋此前因媒体曝光其私人关系问题辞去 CEO 职务，11 天后董事会在股价暴跌与美方相关保证下将其复职，并将其年薪降为象征性 1 美元、放弃约 1.89 亿美元未归属股权。风波持续之际，Nvidia 在 AI 加速器市场的主导地位正受到 Google TPU、AMD 及自研芯片厂商的蚕食，叠加对华出口管制新法即将生效，市场对其 2027 年增长预期趋于谨慎。",
+          "insight": "AI 算力供应链的单点依赖风险正在显性化，企业算力采购宜提前布局多芯片、多云的弹性架构。",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/"
+        },
+        {
+          "title": "🌍 行业动向 | #DeClaude 风波升级：Anthropic 被指借用研究者成果后封禁账号，AlphaFold2 作者质疑数据泄露",
+          "body": "继 Claude Desktop 隐藏设备检测事件后，开发者社区对 Anthropic 的不满进一步发酵。X 用户 @centendwiz 发帖指控 Anthropic 借用全球研究者的工作成果后封禁其账号，该话题登上 Hacker News 第二（2000+ 分），Smol AI News 将其列为当周头条并称开发者情绪跌至新低。量子位报道称，有开源工具作者被封号，AlphaFold2 作者 Martin Steinegger 也公开质疑 Claude 是否会泄露未发表研究。目前部分指控尚未核实，Anthropic 尚未就研究窃取指控给出完整回应。",
+          "insight": "开发者信任是模型厂商的护城河，企业在引入 AI 工具处理未公开 IP 时需明确数据使用条款与账号治理机制。",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/520049.html"
+        }
+      ]
+    },
+    {
+      "key": "enterprise",
+      "title": "🏢 企业级 AI 实践",
+      "items": [
+        {
+          "title": "🤖 产业落地 | 小鹏 CEO 何小鹏：人形机器人利润三四年内有望超过汽车，IRON 明年 1 月量产",
+          "body": "小鹏汽车创始人何小鹏在 TechCrunch 独家专访中表示，预计公司人形机器人业务将在三到四年内创造比汽车业务更多的利润，IRON 人形机器人计划于 2027 年 1 月开始量产。他强调小鹏自 2018 年起就投入机器人研发，先后开发了四足与双足多代产品，并在过去三四年里将自动驾驶技术与机器人技术协同演进，复用感知、规划与端到端模型能力。人形机器人赛道目前已挤满初创公司与中国竞争对手。",
+          "insight": "车企正把智驾技术栈平移到具身智能，制造业客户可关注「车机器人化」带来的工厂自动化新供给。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+        },
+        {
+          "title": "🤝 咨询动向 | Mint：Anthropic 曾重挫印度 IT 股，如今 OpenAI 与 Anthropic 合作正成为 3150 亿美元产业的解药",
+          "body": "Mint 报道，年初 Anthropic 等公司的 Agent 能力发布曾引发投资者担忧 AI 将吞噬印度 IT 服务的核心外包业务，导致板块股价重挫。而到年底，Infosys、TCS、Wipro 等头部服务商纷纷与 OpenAI、Anthropic 建立合作，将前沿模型嵌入交付体系并推出 AI 原生服务，帮助这一 3150 亿美元产业应对冲击并寻找新增长点。Anthropic 招股文件亦显示，其企业客户大量通过埃森哲、德勤、毕马威、普华永道等系统集成商导入 Claude。",
+          "insight": "模型厂商与 SI 正从「替代关系」走向「渠道共生」，咨询公司的价值重心转向行业知识、流程重构与规模化交付。",
+          "source": "Mint",
+          "url": "https://www.livemint.com/market/anthropic-spooked-indian-its-investors-now-it-and-openai-are-part-of-the-fix-as-ai-eats-into-core-business-11798375099915.html"
+        },
+        {
+          "title": "🇨🇳 中国落地 | 智能体按效果付费（RaaS）在多行业迈出第一步",
+          "body": "36氪转载数智前线报道指出，2026 年按效果付费（Result-as-a-Service）正成为国内智能体落地的核心路径之一，部分厂商开始按完成的工单、线索转化或节省工时向企业收费，而非按席位或 Token 计价。IDC 分析师孙振亚表示，该模式预计将率先在业务逻辑低歧义、产出结果可量化的场景中爆发，如客服、营销线索、财务对账等，随后逐步向复杂场景渗透。这一转变意味着供应商需要承担更多交付风险。",
+          "insight": "AI 商业模式从「卖工具」转向「卖结果」，企业采购可借此把 ROI 风险部分转移给供应商。",
+          "source": "36氪",
+          "url": "https://m.36kr.com/p/3678636246426242"
+        },
+        {
+          "title": "🏭 内部实践 | Bloomberg：Google Labs 团队如何把 Gemini 变成爆款产品",
+          "body": "Bloomberg 深度报道了 Google Labs 团队的产品孵化方法：工程师直接用旗舰模型 Gemini 快速搭建原型，例如一名员工用 Gemini 构建了整理邮件并自动生成摘要的工具，再通过小团队快速试错、用户反馈驱动迭代，把实验性功能推向主产品线。报道指出，Google 正试图以 Labs 作为「内部创业工厂」，弥补其在 AI 消费级产品化上相对 OpenAI 的落后，并把 Gemini 能力更快转化为可规模化的应用。",
+          "insight": "「用自家模型给自己造工具」的内部孵化机制值得企业借鉴，AI 卓越中心应以快速原型而非长周期立项驱动落地。",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-29/google-labs-team-tries-to-turn-gemini-into-hit-ai-products"
+        }
+      ]
+    },
+    {
+      "key": "coding",
+      "title": "💻 AI Coding 动态",
+      "items": [
+        {
+          "title": "🚀 产品发布 | OpenAI Codex Cloud 支持在 iPhone 上直接构建并预览 iOS 应用，无需 Mac",
+          "body": "OpenAI 开发者账号 12 月 28 日宣布，用户现在可以在 iPhone 上用自然语言描述应用，由云端 Codex 生成 iOS/iPadOS 应用并在手机上直接试用可运行预览，全程无需 Mac 与 Xcode 环境。TechSpot 指出其中的限制：目前只能预览原型，若要真正安装或上架 App Store，仍需走 Xcode 签名与发布流程。量子位、Cult of Mac 等多家媒体跟进报道，该功能被视为 OpenAI 把编程 Agent 推向移动端的关键一步。",
+          "insight": "移动端原型开发门槛被大幅拉低，产品团队可将「手机上验证想法」纳入早期需求探索流程。",
+          "source": "TechSpot",
+          "url": "https://www.techspot.com/news/115143-openai-codex-you-create-iphone-apps-without-owning.html"
+        },
+        {
+          "title": "🧰 工具更新 | Copilot 周报：Claude 5.6 接入 GitHub Copilot，Copilot CLI 收紧权限与会话控制",
+          "body": "Big Hat Group 发布的 12 月 28 日 Copilot 周报显示，Anthropic 最新的 Claude 5.6 系列已进入 GitHub Copilot 可选模型列表；微软 Work IQ 扩展了文件上下文能力，让 Copilot 可在更多企业文档中检索；Copilot CLI 则加强了命令执行权限控制与会话管理，以降低终端 Agent 误操作风险。这些更新延续了微软在 Copilot 中走「多模型 + 企业治理」路线的策略。",
+          "insight": "企业级编程助手的竞争焦点已从模型能力转向权限治理与可审计性，CIO 选型时应重点评估 Agent 的执行边界控制。",
+          "source": "Big Hat Group",
+          "url": "https://www.bighatgroup.com/blog/copilot-weekly-2026-12-28/"
+        },
+        {
+          "title": "⭐ GitHub 趋势 | Marlin-4B 开源：2.6GB 小模型在 M4 Max 上跑出 115 tok/s，多项基准超越 24B 模型",
+          "body": "Simeron Technologies 开源 Marlin 模型家族及配套论文（arXiv:2612.39723），提出面向循环（looped）语言模型的无参数递归 KV 记忆机制。旗舰 Marlin-4B 基于 Qwen3.5-4B 训练，4-bit 量化后仅 2.6GB、支持 256K 上下文，在 Apple M4 Max 上推理速度约 114.9 tok/s，六项考试类基准平均 66.0%，作者称超越 Mistral 24B 与 Gemma 12B。项目采用 Apache-2.0 许可，在 Hacker News 获近 400 分。",
+          "insight": "本地可跑的小模型能力持续逼近中型模型，为离线编码助手与数据不出域场景提供了新选项。",
+          "source": "GitHub",
+          "url": "https://github.com/simeronAI/marlin"
+        },
+        {
+          "title": "🇨🇳 观点 | OpenAI 初代机器人负责人「倒戈」：端到端学习十年，不如让大模型替人写代码",
+          "body": "量子位报道，OpenAI 早期机器人项目负责人公开反思称，机器人领域投入十年的端到端学习路线，效果可能不如让大模型直接为机器人编写控制代码。这一「代码即策略」（Code as Policy）思路认为，大模型的编程能力已足够强，可把感知结果转化为可读、可调试、可复用的程序，比黑盒端到端策略更易泛化和排错。该观点在具身智能资本退潮、路线重估的背景下引发业内讨论。",
+          "insight": "AI 编程能力正外溢到机器人与工业控制领域，「让模型写代码」可能成为更多垂直场景的通用落地范式。",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/520043.html"
+        },
+        {
+          "title": "🛠 开源生态 | 阿里 Qwen Code 一周三连发：会话 worktree、免 Node 单文件分发与子会话推理强度",
+          "body": "阿里通义开源编码 Agent Qwen Code 在 12 月 26 日至 28 日间连续发布 v0.32.0、v0.33.1 与 v0.34.0：v0.32.0 支持在 SSH 本地存储上使用会话 worktree 并新增隔离的受限线程创建；v0.33.1 推出无需 Node.js 运行时的单可执行文件分发与加密备份；v0.34.0 则加入子会话级推理强度调节与 web-shell 更新。高频迭代显示国产开源编码 Agent 正快速补齐工程化能力。",
+          "insight": "国产开源编码 Agent 的工程成熟度快速提升，对有数据主权要求的国内企业是可替代海外工具的现实选项。",
+          "source": "Geekiki",
+          "url": "https://geekiki.com/blog/atualizacao-qwen-code-0-33-1-executavel-unico-sem-node-backup-criptografado?lang=en"
+        }
+      ]
+    },
+    {
+      "key": "report",
+      "title": "📊 深度报告与论文",
+      "items": [
+        {
+          "title": "📈 趋势研判 | TechCrunch：2027 年 AI 用起来更便宜，建起来更贵",
+          "body": "TechCrunch 年终展望指出，开源权重模型与更高效推理正让「智能」本身日益廉价，但前沿实验室和基础设施商的资本押注却越来越重。数据显示，自今年夏天以来 Token 消耗量激增 89%，而 Token 总支出基本持平，支撑 AI 繁荣的「杰文斯悖论」开始失效。与此同时 GPU 涨价、供应短缺与银行收紧放贷推高建设成本，缺乏其他收入的 neocloud 面临压力；JPMorgan 分析师亦指出，企业虽观察到生产力收益，但量化回报仍然困难。",
+          "insight": "AI 单位成本下降不等于供应商收入增长，企业谈判议价窗口正在打开，但需警惕中小算力供应商的经营风险。",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
+        },
+        {
+          "title": "📑 年度盘点 | Reuters：2026 年 AI 在末日警告与数据中心反对声中一路狂奔",
+          "body": "Reuters 年度综述指出，2026 年 AI「变得更聪明、更赚钱，也更难控制」：前沿模型在数学证明、科研与编程上屡创突破，头部实验室营收与估值大幅攀升，Anthropic 完成 IPO；但同时围绕数据中心用电、用水的地方反对声浪高涨，安全研究者对失控风险的警告也愈发密集，版权与监管诉讼持续累积。文章认为，技术进步速度与社会治理能力之间的落差，将是 2027 年最大的不确定性来源。",
+          "insight": "2027 年 AI 战略规划须把能源、社会许可与合规风险与技术路线同等对待。",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/ai-raced-ahead-2026-despite-doomsday-warnings-opposition-data-centers-2026-12-29/"
+        },
+        {
+          "title": "🧭 深度长文 | 《一位 DeepSeek 工程师的内心》：内核研究员刘胜与年终随笔英译刷屏 HN",
+          "body": "Fred Gao 将 DeepSeek 内核研究员刘胜与的年终随笔译成英文发布，在 Hacker News 获 860+ 分。文章从一线工程师视角回顾了 DeepSeek 一年来的研发节奏，提及今年团队获得了大量华为算力卡、在国产硬件上做内核优化的经历，以及对「人类正处在黄金时代」的乐观判断。这是外界少有的、从内部视角理解中国头部开源模型团队工作方式与技术文化的一手材料。",
+          "insight": "中国头部模型团队正深度适配国产算力，评估国内 AI 供应链时应把软硬协同能力作为关键变量。",
+          "source": "Fred Gao",
+          "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"
+        },
+        {
+          "title": "🇨🇳 研究报告 | 硅谷最新调研：2026 年 AI Agent 走向复杂多步与跨部门协作",
+          "body": "36氪编译的硅谷最新企业调研显示，组织对 AI Agent 的期望正从单点任务走向更复杂的形态：39% 的组织期望开发能处理多步骤流程的智能体，29% 计划部署智能体用于跨多个团队或部门的跨职能项目。调研同时指出，治理、可观测性与数据打通仍是规模化部署的主要瓶颈，多数企业尚处于从试点走向生产的过渡阶段。",
+          "insight": "Agent 落地的下一个难点在跨系统、跨部门编排，企业需提前建设统一的 Agent 治理与数据中台。",
+          "source": "36氪",
+          "url": "https://36kr.com/p/3658889094603398"
+        }
+      ]
+    }
+  ],
+  "closing": [
+    "安全成为年末 AI 圈的绝对主线：Google 证实 Gemini 4 模型代码遭窃，前 OpenAI、Anthropic 研究员的宣誓证词把实验室安全治理推上法庭，五大 AI CEO 将同赴众议院听证。前沿模型资产与安全承诺，正从技术议题变成法律与地缘议题。",
+    "开发者信任出现裂痕：#DeClaude 风波持续发酵，与 Claude Desktop 设备检测事件叠加，Anthropic 在开发者社区的口碑承压；而 OpenAI 则把 Codex 推上 iPhone，GitHub Copilot 继续强化多模型与权限治理，编程工具的竞争正从模型能力转向生态信任与治理能力。",
+    "商业层面，AI 正在「变便宜」与「变昂贵」之间撕扯：Token 消耗大涨但支出持平，算力建设成本却持续攀升。模型厂商与 SI 走向渠道共生，按效果付费在国内多行业起步，企业采购的议价权与 ROI 责任分配正在重构。"
+  ],
+  "audit": {
+    "tieluFourScan": "铁律 4 全球 M&A/战略合作/大厂动向扫描（2026-12-30 执行）：检索 OpenAI/Anthropic partnership/JV/acquisition、Anthropic×Accenture/Deloitte/McKinsey 咨询、Reuters/Bloomberg AI 近 7 天动向。今日无新的 OpenAI/Anthropic 收并购或合资公告；咨询相关仅 Mint 关于印度 IT 服务商与 OpenAI/Anthropic 合作的综述（已入企业板块），Anthropic 招股文件提及 Accenture/Deloitte/KPMG/PwC 为 SI 渠道（非新公告）。大厂动向：Google Gemini 4 代码遭窃、五大 CEO 众议院听证、Nvidia 黄仁勋风波余震已纳入热点头部。"
+  }
+}

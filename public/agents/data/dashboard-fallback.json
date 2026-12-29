@@ -1,39 +1,18 @@
 {
-  "generated_at": "2026-12-29 21:05:01 +08",
-  "today": "2026-12-29",
+  "generated_at": "2026-12-30 07:05:01 +08",
+  "today": "2026-12-30",
   "grand": {
-    "tok": 4148275526,
-    "cost": 8518.35,
-    "calls": 8451,
-    "save": 19258.54,
-    "today_tok": 20636425,
-    "today_cost": 49.91,
-    "today_save": 101.07,
-    "last7d_tok": 129018543,
-    "last7d_cost": 370.48
+    "tok": 4156527492,
+    "cost": 8539.46,
+    "calls": 8474,
+    "save": 19303.49,
+    "today_tok": 5802762,
+    "today_cost": 14.1,
+    "today_save": 30.71,
+    "last7d_tok": 119524324,
+    "last7d_cost": 338.04
   },
   "trend": [
-    {
-      "date": "2026-12-23",
-      "tok": 17746185,
-      "cost": 53.55,
-      "by_agent": {
-        "main": {
-          "name": "钢铁虾",
-          "mark": "MARK I",
-          "emoji": "🦐",
-          "tok": 17694838,
-          "cost": 53.31
-        },
-        "aima": {
-          "name": "银月",
-          "mark": "P.E.P.P.E.R.",
-          "emoji": "🌶️",
-          "tok": 51347,
-          "cost": 0.25
-        }
-      }
-    },
     {
       "date": "2026-12-24",
       "tok": 17579346,
@@ -204,22 +183,22 @@
     },
     {
       "date": "2026-12-29",
-      "tok": 20636425,
-      "cost": 49.91,
+      "tok": 23085629,
+      "cost": 56.92,
       "by_agent": {
         "main": {
           "name": "钢铁虾",
           "mark": "MARK I",
           "emoji": "🦐",
-          "tok": 13352861,
-          "cost": 42.02
+          "tok": 15776448,
+          "cost": 48.9
         },
         "aima": {
           "name": "银月",
           "mark": "P.E.P.P.E.R.",
           "emoji": "🌶️",
-          "tok": 5523818,
-          "cost": 5.69
+          "tok": 5549435,
+          "cost": 5.82
         },
         "mk2": {
           "name": "MK2",
@@ -236,6 +215,27 @@
           "cost": 1.35
         }
       }
+    },
+    {
+      "date": "2026-12-30",
+      "tok": 5802762,
+      "cost": 14.1,
+      "by_agent": {
+        "main": {
+          "name": "钢铁虾",
+          "mark": "MARK I",
+          "emoji": "🦐",
+          "tok": 4610607,
+          "cost": 13.2
+        },
+        "mk2": {
+          "name": "MK2",
+          "mark": "MARK II",
+          "emoji": "🦐",
+          "tok": 1192155,
+          "cost": 0.9
+        }
+      }
     }
   ],
   "agents": {
@@ -247,31 +247,31 @@
       "ac": "#e8b923",
       "lit": "#7fdfff",
       "status": "ONLINE",
-      "idle_min": 4,
-      "last_ts": "2026-12-29T13:01:13.620Z",
-      "total_tok": 2759879468,
-      "today_tok": 13352861,
-      "today_cost": 42.02,
-      "last7d_tok": 110115299,
-      "last7d_cost": 344.53,
-      "cost": 6726.74,
-      "save": 13949.35,
-      "calls": 6269,
+      "idle_min": 30,
+      "last_ts": "2026-12-29T22:35:26.491Z",
+      "total_tok": 2766913662,
+      "today_tok": 4610607,
+      "today_cost": 13.2,
+      "last7d_tok": 99454655,
+      "last7d_cost": 311.31,
+      "cost": 6746.82,
+      "save": 13990.16,
+      "calls": 6290,
       "active_model": "aigw-claude-48-main/claude-fable-5-2",
-      "cache_eff": 79.2,
-      "today_cache_eff": 71.6,
+      "cache_eff": 79.1,
+      "today_cache_eff": 74.2,
       "models": [
+        {
+          "name": "aigw-claude-48-main/claude-fable-5-2",
+          "tok": 757628272,
+          "cost": 2238.22,
+          "calls": 2273
+        },
         {
           "name": "aigw-claude-48-main/claude-fable-5",
           "tok": 754629585,
           "cost": 2632.15,
           "calls": 1471
-        },
-        {
-          "name": "aigw-claude-48-main/claude-fable-5-2",
-          "tok": 750594078,
-          "cost": 2218.13,
-          "calls": 2252
         },
         {
           "name": "azure-claude/claude-opus-4-7",
@@ -349,19 +349,19 @@
       "ac": "#e89bb8",
       "lit": "#ffd0e6",
       "status": "IDLE",
-      "idle_min": 286,
-      "last_ts": "2026-12-29T08:19:50.251Z",
-      "total_tok": 675609140,
-      "today_tok": 5523818,
-      "today_cost": 5.69,
-      "last7d_tok": 8878488,
-      "last7d_cost": 13.05,
-      "cost": 1080.23,
-      "save": 2487.91,
-      "calls": 1561,
+      "idle_min": 545,
+      "last_ts": "2026-12-29T14:00:13.576Z",
+      "total_tok": 675634757,
+      "today_tok": 0,
+      "today_cost": 0.0,
+      "last7d_tok": 8852758,
+      "last7d_cost": 12.93,
+      "cost": 1080.35,
+      "save": 2487.92,
+      "calls": 1562,
       "active_model": "aigw-claude-48-main/claude-opus-5-5",
       "cache_eff": 82.1,
-      "today_cache_eff": 84.8,
+      "today_cache_eff": 0,
       "models": [
         {
           "name": "aigw-claude-48-main/claude-opus-4-8",
@@ -383,9 +383,9 @@
         },
         {
           "name": "aigw-claude-48-main/claude-opus-5-5",
-          "tok": 110489192,
-          "cost": 164.77,
-          "calls": 443
+          "tok": 110514809,
+          "cost": 164.89,
+          "calls": 444
         },
         {
           "name": "aigw-claude-48-main/claude-fable-5",
@@ -438,20 +438,20 @@
       "emoji": "🦐",
       "ac": "#cfdbe6",
       "lit": "#9fe8ff",
-      "status": "IDLE",
-      "idle_min": 844,
-      "last_ts": "2026-12-28T23:01:47.128Z",
-      "total_tok": 651662453,
-      "today_tok": 1097632,
-      "today_cost": 0.85,
-      "last7d_tok": 5504779,
-      "last7d_cost": 4.84,
-      "cost": 573.64,
-      "save": 2479.39,
-      "calls": 427,
+      "status": "ONLINE",
+      "idle_min": 3,
+      "last_ts": "2026-12-29T23:02:10.135Z",
+      "total_tok": 652854608,
+      "today_tok": 1192155,
+      "today_cost": 0.9,
+      "last7d_tok": 6696934,
+      "last7d_cost": 5.74,
+      "cost": 574.55,
+      "save": 2483.51,
+      "calls": 428,
       "active_model": "aigw-claude-48-main/claude-opus-5-5",
       "cache_eff": 93.2,
-      "today_cache_eff": 91.2,
+      "today_cache_eff": 91.8,
       "models": [
         {
           "name": "aigw-claude-48-main/claude-opus-4-8",
@@ -461,9 +461,9 @@
         },
         {
           "name": "aigw-claude-48-main/claude-opus-5-5",
-          "tok": 167300627,
-          "cost": 128.93,
-          "calls": 119
+          "tok": 168492782,
+          "cost": 129.83,
+          "calls": 120
         },
         {
           "name": "aigw-claude-48-main/claude-opus-5",
@@ -523,7 +523,7 @@
       "ac": "#caa6ff",
       "lit": "#e0c4ff",
       "status": "OFFLINE",
-      "idle_min": 138036,
+      "idle_min": 138635,
       "last_ts": "2026-09-24T16:30:07.697Z",
       "total_tok": 1409026,
       "today_tok": 0,
@@ -559,11 +559,11 @@
       "ac": "#4fd4ff",
       "lit": "#b8f3ff",
       "status": "IDLE",
-      "idle_min": 784,
+      "idle_min": 1384,
       "last_ts": "2026-12-29T00:01:49.540Z",
       "total_tok": 59715439,
-      "today_tok": 662114,
-      "today_cost": 1.35,
+      "today_tok": 0,
+      "today_cost": 0.0,
       "last7d_tok": 4519977,
       "last7d_cost": 8.07,
       "cost": 135.46,
@@ -571,7 +571,7 @@
       "calls": 191,
       "active_model": "azure-openai-responses/gpt-6-astra-2026-09-03",
       "cache_eff": 80.2,
-      "today_cache_eff": 90.7,
+      "today_cache_eff": 0,
       "models": [
         {
           "name": "azure-openai-responses/gpt-6-astra-2026-09-03",
@@ -1411,8 +1411,8 @@
         "files": 73
       },
       "t1": {
-        "kb": 2676,
-        "files": 413
+        "kb": 2688,
+        "files": 414
       },
       "daily_files": 173
     },
@@ -1443,8 +1443,8 @@
       "human": "每天 06:18",
       "human_en": "Daily 06:18",
       "kind": "cron",
-      "next_run_ms": 1798582680000,
-      "last_run_ms": 1798496280010,
+      "next_run_ms": 1798669080000,
+      "last_run_ms": 1798582680009,
       "last_status": "ok",
       "core": true
     },
@@ -1457,24 +1457,10 @@
       "human": "每天 07:00",
       "human_en": "Daily 07:00",
       "kind": "cron",
-      "next_run_ms": 1798585200000,
-      "last_run_ms": 1798498800009,
+      "next_run_ms": 1798671600000,
+      "last_run_ms": 1798585200010,
       "last_status": "ok",
       "core": true
-    },
-    {
-      "id": "a4823e6a-42e0-447a-83bb-b647273dc8aa",
-      "name": "jason-knowledge-daily",
-      "agent": "main",
-      "enabled": true,
-      "expr": "30 23 * * *",
-      "human": "每天 23:30",
-      "human_en": "Daily 23:30",
-      "kind": "cron",
-      "next_run_ms": 1798558200000,
-      "last_run_ms": 1798471800009,
-      "last_status": "ok",
-      "core": false
     },
     {
       "id": "4450901e-d8fb-4feb-b75f-0bcb1ad548b0",
@@ -1501,6 +1487,20 @@
       "kind": "cron",
       "next_run_ms": 1798635600000,
       "last_run_ms": 1798549200014,
+      "last_status": "ok",
+      "core": false
+    },
+    {
+      "id": "a4823e6a-42e0-447a-83bb-b647273dc8aa",
+      "name": "jason-knowledge-daily",
+      "agent": "main",
+      "enabled": true,
+      "expr": "30 23 * * *",
+      "human": "每天 23:30",
+      "human_en": "Daily 23:30",
+      "kind": "cron",
+      "next_run_ms": 1798644600000,
+      "last_run_ms": 1798558200010,
       "last_status": "ok",
       "core": false
     },
@@ -1583,16 +1583,16 @@
       "calls": 1503
     },
     {
+      "name": "aigw-claude-48-main/claude-fable-5-2",
+      "tok": 757628272,
+      "cost": 2238.22,
+      "calls": 2273
+    },
+    {
       "name": "aigw-claude-48-main/claude-opus-4-8",
       "tok": 754994810,
       "cost": 1147.2,
       "calls": 1276
-    },
-    {
-      "name": "aigw-claude-48-main/claude-fable-5-2",
-      "tok": 750594078,
-      "cost": 2218.13,
-      "calls": 2252
     },
     {
       "name": "azure-claude/claude-opus-4-7",
@@ -1602,9 +1602,9 @@
     },
     {
       "name": "aigw-claude-48-main/claude-opus-5-5",
-      "tok": 404868666,
-      "cost": 434.33,
-      "calls": 739
+      "tok": 406086438,
+      "cost": 435.36,
+      "calls": 741
     },
     {
       "name": "aigw-claude-48-main/claude-opus-5",

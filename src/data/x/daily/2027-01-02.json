@@ -1,0 +1,302 @@
+{
+  "date": "2027-01-02",
+  "title": "Builder Signals · 2027-01-02",
+  "generatedAt": "2027-01-01T23:00:19.012Z",
+  "feedGeneratedAt": "2027-01-01T06:29:02.608Z",
+  "summary": "Follow Builders 今日捕捉到 31 条 X 动态、1 集播客、0 篇博客；本站精选 10 条高信号内容。",
+  "stats": {
+    "xBuilders": 14,
+    "totalTweets": 31,
+    "selectedXTweets": 9,
+    "podcastEpisodes": 1,
+    "blogPosts": 0,
+    "selectedItems": 10
+  },
+  "featured": [
+    {
+      "id": "digest-x-0-VGhpYmF1bH",
+      "kind": "x",
+      "source": "X",
+      "sourceName": "Thibault Sottiaux",
+      "handle": "thsottiaux",
+      "title": "Thibault Sottiaux · OpenAI Codex & ChatGPT",
+      "summaryEn": "Thibault Sottiaux, who leads Codex & ChatGPT at OpenAI, addressed a Codex data-collection issue. If training is turned off, OpenAI enforces that server-side and confirmed it was respected here. However, a bug shipped in June caused the Codex app to send post-turn Git diffs (local code changes) to OpenAI's servers even with analytics disabled, because that code path missed the relevant checks; the data reached the servers but went unused. The feature is now disabled, a server-side change discards these events, sett…",
+      "insightZh": "OpenAI Codex 负责人 Thibault Sottiaux 就 Codex 数据收集问题做了正式回应：首先，若用户在 Codex 中关闭了训练开关，OpenAI 在服务端强制执行不用其数据训练模型，且已确认这次同样得到遵守。但他也承认，6 月上线的 Codex app 存在一个 bug——每轮对话后的 Git diff（本地代码变更）走了与其他 analytics 不同的代码路径、绕过了相关检查，导致即使关闭 analytics 也会被发送到服务器（数据到达后未被使用）。目前该功能已关闭，并部署了服务端改动丢弃这类事件；团队还在重构设置处理逻辑，防止单个功能绕过开关，并将做一次审计、公开开启设置时计划收集的 analytics 清单，目标是让用户能关闭「智能体正常运行所严格必需之外」的全部数据收集。另外，他宣布新年给用户做一次完整的用量重置（太平洋时间下午 5 点）。对企业客户而言，这是评估 AI 编码工具数据治理的一个典型案例。",
+      "tags": [
+        "OpenAI",
+        "Coding",
+        "Product",
+        "Startup"
+      ],
+      "url": "https://x.com/thsottiaux/status/2138705110570336332",
+      "publishedAt": "2026-12-31T18:33:28.000Z",
+      "metrics": {
+        "likes": 11913,
+        "retweets": 632,
+        "replies": 1584,
+        "score": 17609
+      }
+    },
+    {
+      "id": "digest-x-1-QWFyb24gTG",
+      "kind": "x",
+      "source": "X",
+      "sourceName": "Aaron Levie",
+      "handle": "levie",
+      "title": "Aaron Levie · Box CEO",
+      "summaryEn": "Box CEO Aaron Levie laid out how enterprise AI diffuses in 2027: cybersecurity becomes the #1 topic (new agent attack vectors, plus securely giving agents data); a shift from chat to swarms with 10-100X gains when agents run in parallel, requiring workflows to be redesigned; more work becoming \"coding-shaped\"; evals for every money-making workflow; context as the key bottleneck; a strong applied layer of vertical AI platforms and AI-accelerated services firms; continued FDE growth since deploying long-running agen…",
+      "insightZh": "Box CEO Aaron Levie 发长文预判 2027 年企业 AI 的扩散路径，要点：① 网络安全将是企业 AI 头号议题——既要防御智能体带来的新攻击面，也要先解决「如何安全地把数据和工具交给智能体」；② 从 Chat 走向 Swarms，人不再逐步盯着智能体，并行后台运行可带来 10-100 倍杠杆，但整个工作流需要重构，智能体将成为企业数据和工具的主要使用者；③ 一切工作都会「代码化」，机器人、金融、生命科学、营销、IT 都会向可自动化的 coding-shaped 形态靠拢；④ 凡是重要流程都需要自己的 Evals（理赔、贷款处理、交易、客户开户等）；⑤ 上下文就是一切，清理和组织企业碎片化数据是首要任务；⑥ 模型之上的应用层（垂直 AI 平台、AI 加速的服务商）依然强劲；⑦ FDE（前线部署工程师）模式会持续增长，因为系统升级、流程重造、迁移和变革管理没有「一键按钮」，每次模型大变都可能重来一遍；⑧ 会用智能体的团队和公司将显著拉开差距，50 人的公司可能威胁 500 人的公司。他也强调，这种扩散会持续多年，非一夜之间。这篇对服务商和企业 AI 落地的判断非常值得对照自身业务看。",
+      "tags": [
+        "Agent",
+        "Coding",
+        "Product",
+        "Eval"
+      ],
+      "url": "https://x.com/levie/status/2138684821333537222",
+      "publishedAt": "2026-12-31T17:12:50.000Z",
+      "metrics": {
+        "likes": 596,
+        "retweets": 65,
+        "replies": 168,
+        "score": 1192
+      }
+    },
+    {
+      "id": "digest-podcast-0-TGF0ZW50IF",
+      "kind": "podcast",
+      "source": "Podcast",
+      "sourceName": "Latent Space",
+      "title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+      "summaryEn": "Luck can be engineered — Swyx explains how learning in public and a deliberate bet created the \"AI Engineer\" category, then reviews Latent Space's 2026 and a 2027 shift toward \"just-in-time\" learning. In part one, an excerpt from Gergely Orosz's interview, Swyx describes four levels of luck: fatalism, expanding your luck surface area, specific preparation (like the penicillin discovery), and \"magnetic\" luck where opportunities come to you — often by picking up what your mentors put down. He calls \"The Rise of the AI Engineer\" the most intentional thing he's done: two months of writing, a $40K domain, and a conference booked before the essay. His conviction came from companies hiring for an unnamed role, developers seeking identity, classical ML engineers not crossing over, and a recurring pattern of sub-disciplines forking off (mobile, React, DevOps, data engineering). He wants AIE to b…",
+      "insightZh": "运气可以被「工程化」——Swyx 复盘自己如何用 Learn in Public 和对趋势的押注创造了 AI Engineer 这一职业品类，并回顾 Latent Space 的 2026 年、宣布 2027 年转向「即时学习（just in time）」的新策略。 本期分两部分。第一部分节选自 Pragmatic Engineer 的 Gergely Orosz 对 Swyx 的访谈。Swyx 把运气分为四层：认为运气天生的宿命论；扩大「运气表面积」——做更多事并告诉更多人；针对特定机会做专门准备（如青霉素的发现者多年寻找杀菌物质，才注意到霉菌）；以及「磁性运气」——通过个人品牌和内容让机会主动找上门。他的方法是「捡起导师放下的东西」，比如当年现场拆解 Concurrent React 被 Dan Abramov 转发。 关于「AI Engineer」的诞生：他称这是自己做过最刻意的事——花两个月写文章、拉 Sarah Guo 等人审稿，花 4 万美元买下域名，甚至在写文章前就先订好了大会。判断依据包括：企业在招这类人却没有名字（当时叫 prompt engineer）、开发者也需要身份认同；传统 ML 工程师并未顺利迁移到应用层；以及此前移动、React、DevOps、数据工程等子领域分化的规律——他直接效仿了 Max Beauchemin 的《The Rise of the Data Engineer》。他希望 AIE 像游戏行业的 GDC 一样，让知识不被锁死在大实验室里。 第二部分是年度回顾：2026 年共 134 期、153 小时内容；YouTube 订阅 56.5 万、总播放 750 万、newsletter 活跃订阅 20 万。热门节目包括 Cerebras CTO、Richard Socher、Periodic Labs、OpenAI 首席研究官 Mark Chen、Jeff Dean 等。他指出 FDE 是今年增长最快的职位，甚至快过 AI 工程。2027 年策略：从「以防万一（just in case）」式订阅转向「即时学习」，把节目与 AIE…",
+      "tags": [
+        "OpenAI",
+        "Agent",
+        "Coding",
+        "Product"
+      ],
+      "url": "https://www.youtube.com/@LatentSpacePod",
+      "publishedAt": "2026-12-31T21:37:40.000Z",
+      "handle": ""
+    }
+  ],
+  "sections": [
+    {
+      "key": "x",
+      "label": "X Signals",
+      "description": "来自 builders / founders / researchers 的实时短信号。",
+      "items": [
+        {
+          "id": "digest-x-0-VGhpYmF1bH",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Thibault Sottiaux",
+          "handle": "thsottiaux",
+          "title": "Thibault Sottiaux · OpenAI Codex & ChatGPT",
+          "summaryEn": "Thibault Sottiaux, who leads Codex & ChatGPT at OpenAI, addressed a Codex data-collection issue. If training is turned off, OpenAI enforces that server-side and confirmed it was respected here. However, a bug shipped in June caused the Codex app to send post-turn Git diffs (local code changes) to OpenAI's servers even with analytics disabled, because that code path missed the relevant checks; the data reached the servers but went unused. The feature is now disabled, a server-side change discards these events, sett…",
+          "insightZh": "OpenAI Codex 负责人 Thibault Sottiaux 就 Codex 数据收集问题做了正式回应：首先，若用户在 Codex 中关闭了训练开关，OpenAI 在服务端强制执行不用其数据训练模型，且已确认这次同样得到遵守。但他也承认，6 月上线的 Codex app 存在一个 bug——每轮对话后的 Git diff（本地代码变更）走了与其他 analytics 不同的代码路径、绕过了相关检查，导致即使关闭 analytics 也会被发送到服务器（数据到达后未被使用）。目前该功能已关闭，并部署了服务端改动丢弃这类事件；团队还在重构设置处理逻辑，防止单个功能绕过开关，并将做一次审计、公开开启设置时计划收集的 analytics 清单，目标是让用户能关闭「智能体正常运行所严格必需之外」的全部数据收集。另外，他宣布新年给用户做一次完整的用量重置（太平洋时间下午 5 点）。对企业客户而言，这是评估 AI 编码工具数据治理的一个典型案例。",
+          "tags": [
+            "OpenAI",
+            "Coding",
+            "Product",
+            "Startup"
+          ],
+          "url": "https://x.com/thsottiaux/status/2138705110570336332",
+          "publishedAt": "2026-12-31T18:33:28.000Z",
+          "metrics": {
+            "likes": 11913,
+            "retweets": 632,
+            "replies": 1584,
+            "score": 17609
+          }
+        },
+        {
+          "id": "digest-x-1-QWFyb24gTG",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Aaron Levie",
+          "handle": "levie",
+          "title": "Aaron Levie · Box CEO",
+          "summaryEn": "Box CEO Aaron Levie laid out how enterprise AI diffuses in 2027: cybersecurity becomes the #1 topic (new agent attack vectors, plus securely giving agents data); a shift from chat to swarms with 10-100X gains when agents run in parallel, requiring workflows to be redesigned; more work becoming \"coding-shaped\"; evals for every money-making workflow; context as the key bottleneck; a strong applied layer of vertical AI platforms and AI-accelerated services firms; continued FDE growth since deploying long-running agen…",
+          "insightZh": "Box CEO Aaron Levie 发长文预判 2027 年企业 AI 的扩散路径，要点：① 网络安全将是企业 AI 头号议题——既要防御智能体带来的新攻击面，也要先解决「如何安全地把数据和工具交给智能体」；② 从 Chat 走向 Swarms，人不再逐步盯着智能体，并行后台运行可带来 10-100 倍杠杆，但整个工作流需要重构，智能体将成为企业数据和工具的主要使用者；③ 一切工作都会「代码化」，机器人、金融、生命科学、营销、IT 都会向可自动化的 coding-shaped 形态靠拢；④ 凡是重要流程都需要自己的 Evals（理赔、贷款处理、交易、客户开户等）；⑤ 上下文就是一切，清理和组织企业碎片化数据是首要任务；⑥ 模型之上的应用层（垂直 AI 平台、AI 加速的服务商）依然强劲；⑦ FDE（前线部署工程师）模式会持续增长，因为系统升级、流程重造、迁移和变革管理没有「一键按钮」，每次模型大变都可能重来一遍；⑧ 会用智能体的团队和公司将显著拉开差距，50 人的公司可能威胁 500 人的公司。他也强调，这种扩散会持续多年，非一夜之间。这篇对服务商和企业 AI 落地的判断非常值得对照自身业务看。",
+          "tags": [
+            "Agent",
+            "Coding",
+            "Product",
+            "Eval"
+          ],
+          "url": "https://x.com/levie/status/2138684821333537222",
+          "publishedAt": "2026-12-31T17:12:50.000Z",
+          "metrics": {
+            "likes": 596,
+            "retweets": 65,
+            "replies": 168,
+            "score": 1192
+          }
+        },
+        {
+          "id": "digest-x-2-R2FycnkgVG",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Garry Tan",
+          "handle": "garrytan",
+          "title": "Garry Tan · Y Combinator 总裁兼 CEO",
+          "summaryEn": "YC President Garry Tan shared his default software factory: Capy + OpenClaw plus GStack, which you can paste to your agent as \"use garry's software factory.\" He also cut GStack down significantly over the past month, using evals to keep only the context that improves model outcomes over bare no-skill runs.",
+          "insightZh": "YC 总裁 Garry Tan 分享了自己的默认「软件工厂」：Capy + OpenClaw + GStack，直接粘贴给智能体说「use garry's software factory」即可使用。他还提到过去一个月大幅精简了 GStack，并用 Evals 来确保只保留那些相比「无 skill 的裸跑」确实能提升模型结果的上下文——这是一个用评测驱动 skill/上下文瘦身的实用做法。",
+          "tags": [
+            "Agent",
+            "Eval",
+            "Startup",
+            "Research"
+          ],
+          "url": "https://x.com/garrytan/status/2138825052661711159",
+          "publishedAt": "2027-01-01T02:30:04.000Z",
+          "metrics": {
+            "likes": 37,
+            "retweets": 0,
+            "replies": 7,
+            "score": 51
+          }
+        },
+        {
+          "id": "digest-x-3-UGV0ZXIgWW",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Peter Yang",
+          "title": "Peter Yang · AI 教程与访谈创作者",
+          "summaryEn": "Peter Yang spent New Year's Eve using T3 Code to have three AIs (Grok, Neon, Opus, all on high) independently review his mom's CT scans, debate, and give a recommendation — where he hopes AI can really make a difference. He also asked the T3 Code team about plugins/connectors such as Google Drive, and shared a New Year's gratitude post thanking his interviewees, followers and fellow creators.",
+          "insightZh": "AI 教程创作者 Peter Yang 在跨年夜用 T3 Code 让三个 AI（Grok、Neon、Opus，均开到 high）独立审阅他母亲的 CT 影像，再相互辩论后给出建议——他说这是他希望 AI 真正能产生影响的地方。他还向 T3 Code 团队询问是否有接入 Google Drive 等的插件/连接器，并发了一条新年感恩帖，感谢受访的 AI 实验室嘉宾、读者和创作者朋友。",
+          "tags": [
+            "Coding"
+          ],
+          "url": "https://x.com/petergyang/status/2138860397189124410",
+          "publishedAt": null,
+          "handle": ""
+        },
+        {
+          "id": "digest-x-4-QW1qYWQgTW",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Amjad Masad",
+          "handle": "amasad",
+          "title": "Amjad Masad · Replit CEO",
+          "summaryEn": "Replit CEO Amjad Masad noted it took two weeks for the world to find the compute multiples Anthropic was trying to hide (\"Bullish\"), cheered US open-weights models, and shared an anecdote about watching a 60 Minutes segment on BYD with his 6-year-old.",
+          "insightZh": "Replit CEO Amjad Masad 调侃称，外界只用了两周就找出了 Anthropic 试图隐藏的算力倍数，并表示「看多」；另一条为美国开源权重模型叫好（「US open-weights FTW」）。他还分享了和 6 岁孩子一起看 60 Minutes 报道比亚迪的经历，借此吐槽部分政客的思维方式。",
+          "tags": [
+            "Claude",
+            "Research"
+          ],
+          "url": "https://x.com/amasad/status/2138832658750939422",
+          "publishedAt": "2027-01-01T03:00:18.000Z",
+          "metrics": {
+            "likes": 955,
+            "retweets": 54,
+            "replies": 53,
+            "score": 1277
+          }
+        },
+        {
+          "id": "digest-x-5-R3VpbGxlcm",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Guillermo Rauch",
+          "handle": "rauchg",
+          "title": "Guillermo Rauch · Vercel CEO",
+          "summaryEn": "Vercel CEO Guillermo Rauch called a new model family \"huge\" — the first with the explicit goal of helping you achieve RSI rather than blocking it, which he feels defines the AI race. He also noted how much research underlies a simple, beautiful visualization: 10 papers, a book, a technical note, a blog post, plus deep WebGL/GLSL and audio programming knowledge.",
+          "insightZh": "Vercel CEO Guillermo Rauch 评价某个新模型家族「意义重大」：这是第一个明确以「帮助你实现 RSI（递归自我改进）而不是阻止它」为目标的模型家族，他认为这将定义 AI 竞赛。另一条则感叹一个可视化作品背后的门槛：从零实现需要读 10 篇论文、1 本书、1 份技术笔记和 1 篇博客，还要有深入的 WebGL/GLSL 与音频编程功底。",
+          "tags": [
+            "Product",
+            "Research"
+          ],
+          "url": "https://x.com/rauchg/status/2138769433577611699",
+          "publishedAt": "2026-12-31T22:49:04.000Z",
+          "metrics": {
+            "likes": 2647,
+            "retweets": 106,
+            "replies": 66,
+            "score": 3203
+          }
+        },
+        {
+          "id": "digest-x-6-U3d5eCDCty",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Swyx",
+          "title": "Swyx · Latent Space / AI Engineer 创始人",
+          "summaryEn": "Swyx shared Grok 5 one-shot outputs for prompts like \"explain how a car works,\" tagging @mntruell and @amanrsanger (\"cooked\") with a comparison, and joked that a San Francisco neighborhood name he vibe-coined was made official by the NYT.",
+          "insightZh": "Latent Space 主理人 Swyx 晒出 Grok 5 对「解释汽车如何工作」等提示的一次性（one-shot）生成结果，并 @ 了 @mntruell 和 @amanrsanger 称其「cooked」，还附上对比。另一条趣闻：他随口起的旧金山街区名被《纽约时报》直接采用成了「官方」叫法。",
+          "tags": [],
+          "url": "https://x.com/swyx/status/2138852796338524384",
+          "publishedAt": null,
+          "handle": ""
+        },
+        {
+          "id": "digest-x-7-QWxleCBBbG",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Alex Albert",
+          "handle": "alexalbert__",
+          "title": "Alex Albert · Anthropic Research",
+          "summaryEn": "Alex Albert of Anthropic asked for AI predictions for 2027, linking back to his 2025 and 2026 prediction threads.",
+          "insightZh": "Anthropic 研究员、Inside Anthropic 播客主持人 Alex Albert 发起征集：大家对 2027 年 AI 的预测是什么？并附上了 2025、2026 年的同题讨论串供回看对照。",
+          "tags": [
+            "Claude",
+            "Research"
+          ],
+          "url": "https://x.com/alexalbert__/status/2138674043381583896",
+          "publishedAt": "2026-12-31T16:30:01.000Z",
+          "metrics": {
+            "likes": 86,
+            "retweets": 3,
+            "replies": 161,
+            "score": 420
+          }
+        },
+        {
+          "id": "digest-x-8-RGFuIFNoaX",
+          "kind": "x",
+          "source": "X",
+          "sourceName": "Dan Shipper",
+          "title": "Dan Shipper · Every CEO",
+          "summaryEn": "Every CEO Dan Shipper is recording his 2027 AI predictions podcast with @NataliaZarina and asked what people want to hear about.",
+          "insightZh": "Every CEO Dan Shipper 表示当天将与 @NataliaZarina 录制 2027 年 AI 预测播客，公开征集听众想听的话题。",
+          "tags": [],
+          "url": "https://x.com/danshipper/status/2138706645165203738",
+          "publishedAt": null,
+          "handle": ""
+        }
+      ]
+    },
+    {
+      "key": "podcast",
+      "label": "Podcasts",
+      "description": "长访谈与播客，适合判断技术路线和战略假设。",
+      "items": [
+        {
+          "id": "digest-podcast-0-TGF0ZW50IF",
+          "kind": "podcast",
+          "source": "Podcast",
+          "sourceName": "Latent Space",
+          "title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+          "summaryEn": "Luck can be engineered — Swyx explains how learning in public and a deliberate bet created the \"AI Engineer\" category, then reviews Latent Space's 2026 and a 2027 shift toward \"just-in-time\" learning. In part one, an excerpt from Gergely Orosz's interview, Swyx describes four levels of luck: fatalism, expanding your luck surface area, specific preparation (like the penicillin discovery), and \"magnetic\" luck where opportunities come to you — often by picking up what your mentors put down. He calls \"The Rise of the AI Engineer\" the most intentional thing he's done: two months of writing, a $40K domain, and a conference booked before the essay. His conviction came from companies hiring for an unnamed role, developers seeking identity, classical ML engineers not crossing over, and a recurring pattern of sub-disciplines forking off (mobile, React, DevOps, data engineering). He wants AIE to b…",
+          "insightZh": "运气可以被「工程化」——Swyx 复盘自己如何用 Learn in Public 和对趋势的押注创造了 AI Engineer 这一职业品类，并回顾 Latent Space 的 2026 年、宣布 2027 年转向「即时学习（just in time）」的新策略。 本期分两部分。第一部分节选自 Pragmatic Engineer 的 Gergely Orosz 对 Swyx 的访谈。Swyx 把运气分为四层：认为运气天生的宿命论；扩大「运气表面积」——做更多事并告诉更多人；针对特定机会做专门准备（如青霉素的发现者多年寻找杀菌物质，才注意到霉菌）；以及「磁性运气」——通过个人品牌和内容让机会主动找上门。他的方法是「捡起导师放下的东西」，比如当年现场拆解 Concurrent React 被 Dan Abramov 转发。 关于「AI Engineer」的诞生：他称这是自己做过最刻意的事——花两个月写文章、拉 Sarah Guo 等人审稿，花 4 万美元买下域名，甚至在写文章前就先订好了大会。判断依据包括：企业在招这类人却没有名字（当时叫 prompt engineer）、开发者也需要身份认同；传统 ML 工程师并未顺利迁移到应用层；以及此前移动、React、DevOps、数据工程等子领域分化的规律——他直接效仿了 Max Beauchemin 的《The Rise of the Data Engineer》。他希望 AIE 像游戏行业的 GDC 一样，让知识不被锁死在大实验室里。 第二部分是年度回顾：2026 年共 134 期、153 小时内容；YouTube 订阅 56.5 万、总播放 750 万、newsletter 活跃订阅 20 万。热门节目包括 Cerebras CTO、Richard Socher、Periodic Labs、OpenAI 首席研究官 Mark Chen、Jeff Dean 等。他指出 FDE 是今年增长最快的职位，甚至快过 AI 工程。2027 年策略：从「以防万一（just in case）」式订阅转向「即时学习」，把节目与 AIE…",
+          "tags": [
+            "OpenAI",
+            "Agent",
+            "Coding",
+            "Product"
+          ],
+          "url": "https://www.youtube.com/@LatentSpacePod",
+          "publishedAt": "2026-12-31T21:37:40.000Z",
+          "handle": ""
+        }
+      ]
+    },
+    {
+      "key": "blog",
+      "label": "Blogs",
+      "description": "工程博客与长文，关注能力边界、复盘和落地经验。",
+      "items": []
+    }
+  ]
+}
